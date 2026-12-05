@@ -205,6 +205,7 @@
     <div class="logo">AMHT <span>Admin</span></div>
     <nav id="topbar-nav">
       <button class="tab-btn active" data-tab="disputes"><span>Disputes</span> <span class="badge" id="badge-disputes">0</span></button>
+      <button class="tab-btn" data-tab="reports"><span>Reports</span> <span class="badge" id="badge-reports">0</span></button>
       <button class="tab-btn" data-tab="applications"><span>Applications</span> <span class="badge" id="badge-applications">0</span></button>
       <button class="tab-btn" data-tab="guides"><span>Guides</span> <span class="badge" id="badge-guides">0</span></button>
       <button class="tab-btn" data-tab="dupes"><span>Duplicates</span> <span class="badge" id="badge-dupes">0</span></button>
@@ -233,6 +234,13 @@
       <div style="display:flex;align-items:center;justify-content:space-between;margin-bottom:16px;"><p class="section-title" style="margin:0;">Guide Submissions</p><button class="act act-ghost" id="toggle-all-guides" style="font-size:12px;padding:6px 12px;">Show all statuses</button></div>
       <div id="content-list"></div>
       <div id="empty-content" class="empty-state" hidden><strong>All caught up</strong>No pending guide submissions.</div>
+    </div>
+    <div class="tab-panel" id="tab-reports">
+      <div style="display:flex;align-items:center;justify-content:space-between;margin-bottom:16px;"><p class="section-title" style="margin:0;">Player Reports</p><button class="act act-ghost" id="toggle-all-reports" style="font-size:12px;padding:6px 12px;">Show resolved too</button></div>
+      <p style="font-size:12px;color:var(--muted);margin:0 0 14px;line-height:1.6;">Listings, builder profiles and registry entries reported by players. "Take down" uses the normal soft delete (listing or build marked removed, builder hidden from Find a Builder) and resolves every open report on the same item.</p>
+      <div id="reports-error" class="empty-state" hidden></div>
+      <div id="reports-list"></div>
+      <div id="empty-reports" class="empty-state" hidden><strong>No open reports</strong>Nothing waiting for review.</div>
     </div>
     <div class="tab-panel" id="tab-dupes">
       <p class="section-title">Duplicate Listings</p>
@@ -357,6 +365,10 @@
       renderRegistryDupes(registryDupesRes.ok ? (registryDupesData.entries || []) : []);
       renderTrades(tradesRes.ok ? (tradesData.trades || []) : []);
       renderTradeRecords(tradeRecordsRes.ok ? (tradeRecordsData.records || []) : []);
+
+      // Reports fetched separately too: until migration-032 runs, the endpoint
+      // errors, and that must not lock the admin out of everything else.
+      loadReports();
 
       // Values fetched separately so it can't crash the main load
       fetch("/.netlify/functions/admin-values-list", { headers: { "X-Admin-Password": pw } })
@@ -579,6 +591,94 @@
       });
     });
   }
+
+  // ── Reports ──
+  let showAllReports = false;
+  const REPORT_REASONS = {
+    crosstrading: "Crosstrading", proxy_trading: "Proxy trading", misrepresented_clone: "Misrepresented clone status",
+    scam_or_no_show: "Scam or no-show", personal_info: "Personal info", inappropriate_content: "Inappropriate content", other: "Other",
+  };
+  const REPORT_TYPES = { listing: "Listing", builder: "Builder profile", registry: "Registry entry" };
+  const TAKE_DOWN_LABEL = { listing: "Remove listing", builder: "Hide builder", registry: "Remove build" };
+
+  async function loadReports() {
+    const errEl = document.getElementById("reports-error");
+    try {
+      const res = await fetch(`/.netlify/functions/admin-reports${showAllReports ? "?all=1" : ""}`, { headers: { "X-Admin-Password": getAdminPassword() } });
+      const data = await res.json();
+      if (!res.ok) throw new Error(data.error || "Couldn't load reports");
+      errEl.hidden = true;
+      renderReports(data.reports || []);
+    } catch (err) {
+      errEl.innerHTML = `<strong>Reports unavailable</strong>${escapeHtml(err.message)}`;
+      errEl.hidden = false;
+      document.getElementById("reports-list").innerHTML = "";
+      document.getElementById("empty-reports").hidden = true;
+    }
+  }
+
+  function renderReports(reports) {
+    const container = document.getElementById("reports-list");
+    const empty = document.getElementById("empty-reports");
+    setBadge("badge-reports", reports.filter(r => r.status === "open").length);
+    if (!reports.length) { empty.hidden = false; container.innerHTML = ""; return; }
+    empty.hidden = true;
+    container.innerHTML = reports.map(r => {
+      const t = r.target;
+      const open = r.status === "open";
+      return `
+      <div class="admin-card" id="report-${r.id}">
+        <div style="display:flex;gap:14px;align-items:flex-start;">
+          ${t.photo ? `<img src="${escapeHtml(t.photo)}" alt="" style="width:72px;height:72px;object-fit:cover;border-radius:10px;flex-shrink:0;">` : ""}
+          <div style="flex:1;min-width:0;">
+            <div style="display:flex;flex-wrap:wrap;gap:6px;align-items:center;margin-bottom:6px;">
+              <span class="tag-pill warn">${escapeHtml(REPORT_REASONS[r.reason] || r.reason)}</span>
+              <span class="tag-pill">${escapeHtml(REPORT_TYPES[t.type] || t.type)}</span>
+              ${t.status ? `<span class="tag-pill">${escapeHtml(t.status)}</span>` : ""}
+              ${r.owner_reports > 1 ? `<span class="tag-pill warn">${r.owner_reports} reports on this owner</span>` : ""}
+              ${!open ? `<span class="tag-pill">${escapeHtml(r.status)}</span>` : ""}
+            </div>
+            <div style="font-weight:700;color:var(--ink);">${escapeHtml(t.title)} <a href="${escapeHtml(t.url)}" target="_blank" style="font-size:12px;color:var(--accent);text-decoration:none;font-weight:600;">View →</a></div>
+            <div style="font-size:12px;color:var(--muted);margin-top:2px;">${t.owner_name ? `by ${escapeHtml(t.owner_name)} · ` : ""}reported ${new Date(r.created_at).toLocaleString()}</div>
+            ${t.excerpt ? `<div style="font-size:12.5px;color:var(--ink);margin-top:8px;white-space:pre-wrap;max-height:120px;overflow:auto;background:var(--surface-2);padding:8px 10px;border-radius:8px;">${escapeHtml(t.excerpt)}</div>` : ""}
+            ${r.details ? `<div style="font-size:13px;color:var(--ink);margin-top:8px;"><strong>Reporter:</strong> ${escapeHtml(r.details)}</div>` : ""}
+            ${open ? `
+            <div style="display:flex;gap:8px;flex-wrap:wrap;margin-top:12px;">
+              <button class="act act-danger" style="font-size:12px;padding:6px 12px;" onclick="resolveReport('${r.id}','actioned',true)">${TAKE_DOWN_LABEL[t.type] || "Take down"}</button>
+              <button class="act act-ghost" style="font-size:12px;padding:6px 12px;" onclick="resolveReport('${r.id}','actioned',false)">Handled elsewhere</button>
+              <button class="act act-ghost" style="font-size:12px;padding:6px 12px;" onclick="resolveReport('${r.id}','dismissed',false)">Dismiss</button>
+            </div>` : ""}
+          </div>
+        </div>
+      </div>`;
+    }).join("");
+  }
+
+  async function resolveReport(reportId, action, remove) {
+    if (remove && !confirm("Take this down? Listings and builds are marked removed (soft delete); builders are hidden from Find a Builder.")) return;
+    const card = document.getElementById(`report-${reportId}`);
+    card?.querySelectorAll("button").forEach(b => { b.disabled = true; });
+    try {
+      const res = await fetch("/.netlify/functions/admin-reports", {
+        method: "POST",
+        headers: { "Content-Type": "application/json", "X-Admin-Password": getAdminPassword() },
+        body: JSON.stringify({ report_id: reportId, action, remove }),
+      });
+      const data = await res.json();
+      if (!res.ok) throw new Error(data.error || "Update failed");
+      await loadReports();
+    } catch (err) {
+      alert("Error: " + err.message);
+      card?.querySelectorAll("button").forEach(b => { b.disabled = false; });
+    }
+  }
+  window.resolveReport = resolveReport;
+
+  document.getElementById("toggle-all-reports").addEventListener("click", async () => {
+    showAllReports = !showAllReports;
+    document.getElementById("toggle-all-reports").textContent = showAllReports ? "Open only" : "Show resolved too";
+    await loadReports();
+  });
 
   // ── Dupes ──
   function renderDupes(groups) {

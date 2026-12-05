@@ -80,6 +80,7 @@
   import { api, getStoredProfile, THEME_LABELS, QUICK_REPLIES, setCanonical, avatarImg, cardPhoto } from "../js/api.js?v=8";
   import { buildCardHtml, mountHearts, markSavedHearts } from "../js/cards.js?v=2";
   import { mountItemPicker } from "../js/item-picker.js";
+  import { mountReportLink } from "../js/report.js";
 
   const params = new URLSearchParams(location.search);
   const builderId = params.get("id");
@@ -196,6 +197,10 @@
         </div>
       </div>
     `;
+
+    // Bios are free text with no pre-review, so every profile but your own
+    // gets a report path, same as listings.
+    if (!isSelf) mountReportLink(content, { target: "builder", id: builder.id, noun: "builder profile" });
 
     // Hearts on the portfolio builds; fill in the ones this viewer has hearted.
     const portfolioGrid = document.getElementById("portfolio-grid");

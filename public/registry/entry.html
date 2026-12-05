@@ -80,6 +80,7 @@
 <script type="module">
   import { api, getStoredProfile, getToken, THEME_LABELS, sendToSignIn, setCanonical, avatarImg, cardPhoto, buildCategory } from "../js/api.js?v=8";
   import { heartButtonHtml, heartTallyHtml, mountHearts, buildCardHtml } from "../js/cards.js?v=2";
+  import { mountReportLink } from "../js/report.js";
 
   const DISPUTE_TYPE_LABELS = {
     i_am_original:      "Claims to be the original creator",
@@ -342,6 +343,10 @@
         </div>
       </div>
     `;
+
+    // Disputes cover who built it first; this covers everything else (personal
+    // info in the text, inappropriate photos). Not shown on your own entry.
+    if (!isSelf) mountReportLink(content, { target: "registry", id: entry.id, noun: "build" });
 
     document.title = `${entry.title} — Adopt Me Build Registry | AdoptMeHouseTrading.com`;
     const metaDesc = document.querySelector('meta[name="description"]');

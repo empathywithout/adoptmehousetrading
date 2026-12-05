@@ -414,19 +414,31 @@ alter table trade_chat_messages enable row level security;
 -- involved, via the service-role functions, same as commission_requests.
 
 
+-- One target per report: a listing, a builder profile or a registry entry
+-- (migration-032). Reviewed in the admin dashboard's Reports tab.
 create table reports (
   id uuid primary key default gen_random_uuid(),
-  listing_id uuid not null references listings(id) on delete cascade,
-  reason text not null check (reason in (
+  listing_id uuid references listings(id) on delete cascade,
+  builder_profile_id uuid references profiles(id) on delete cascade,
+  registry_entry_id uuid references build_registry(id) on delete cascade,
+  reason text not null constraint reports_reason_check check (reason in (
     'crosstrading',        -- Robux/real-money/outside-Adopt-Me trades — against Roblox/Adopt Me ToS
     'proxy_trading',       -- posting/trading on behalf of someone who isn't the account owner
     'misrepresented_clone',-- claimed original but is a clone, or vice versa
     'scam_or_no_show',
+    'personal_info',       -- real name, age, school, socials or Roblox username in public text
+    'inappropriate_content',
     'other'
   )),
   details text,
-  created_at timestamptz not null default now()
+  status text not null default 'open' constraint reports_status_check
+    check (status in ('open', 'actioned', 'dismissed')),
+  resolved_at timestamptz,
+  created_at timestamptz not null default now(),
+  constraint reports_one_target check (num_nonnulls(listing_id, builder_profile_id, registry_entry_id) = 1)
 );
+
+create index if not exists reports_open_idx on reports (created_at desc) where status = 'open';
 
 -- Data API grants: Supabase's newer default is that new tables in the public
 -- schema are NOT automatically exposed to the Data API (PostgREST) — you
