@@ -32,7 +32,7 @@ async function handlerImpl(event) {
   const listingIds = [...new Set(trades.map(t => t.listing_id))];
   const { data: listings } = await db
     .from("listings")
-    .select("id, category, house_id, title, value_amount, value_unit, is_cloned, profile_id, photos")
+    .select("id, category, house_id, title, value_amount, value_unit, is_cloned, build_type, profile_id, photos")
     .in("id", listingIds);
 
   const listingMap = {};

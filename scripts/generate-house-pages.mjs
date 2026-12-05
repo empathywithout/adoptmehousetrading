@@ -72,7 +72,17 @@ const UNIT_LABELS = { shark: "Shark", frost: "Frost", rp: "Ride Pot" };
 // Cards reuse the Browse page's styles (see scripts/lib/cards.mjs).
 function siteDataSection(house, stats) {
   const d = stats?.byHouse?.[house.id];
-  if (!d || (!d.tradeCount && !d.listingCount)) return "";
+
+  // No verified trades yet: say so instead of leaving the section out, so a
+  // reader never mistakes the asking prices above for trade values. Only
+  // when the stats query worked; a failed build shouldn't claim zero trades.
+  const noTradesHtml = stats?.ok && !d?.tradeCount ? `
+  <div class="content-section">
+    <h2>Verified ${escapeHtml(house.name)} Trades</h2>
+    <p>No verified trades for this house yet. Any asking prices on this page come from live listings, not completed trades. When both players confirm a ${escapeHtml(house.name)} trade on this site, it shows up here.</p>
+  </div>` : "";
+
+  if (!d || (!d.tradeCount && !d.listingCount)) return noTradesHtml;
 
   const fallbackImage = house.image;
 
@@ -108,7 +118,18 @@ function siteDataSection(house, stats) {
     <p class="sd-more" style="margin-top:14px;"><a href="../listings/index.html">Browse all live listings &rarr;</a></p>
   </div>` : "";
 
-  return tradesHtml + listingsHtml;
+  return (tradesHtml || noTradesHtml) + listingsHtml;
+}
+
+// Whether a house page carries enough of this site's own evidence to show
+// ads: at least one verified trade, or an asking range (3+ listings in one
+// unit). Pages with only shared facts stay ad-free under AdSense's low-value
+// content rules. Emitted as <body data-ad-eligible>; any ad slot added to
+// house pages must check document.body.dataset.adEligible === "true".
+// Recomputed every build, so a page qualifies the day the evidence arrives.
+function houseAdEligible(house, stats) {
+  const d = stats?.byHouse?.[house.id];
+  return Boolean(stats?.ok && d && (d.tradeCount > 0 || d.askStats?.length > 0));
 }
 
 function escapeHtml(str) {
@@ -170,7 +191,7 @@ function jsonLdScript(data) {
   return `<script type="application/ld+json">${JSON.stringify(data)}</script>`;
 }
 
-function layout({ title, description, path: routePath, depth, body, jsonLd = [], canonicalPath }) {
+function layout({ title, description, path: routePath, depth, body, jsonLd = [], canonicalPath, adEligible }) {
   const rootPrefix = depth === 0 ? "" : "../".repeat(depth);
   const canonical = `${SITE_URL}/${canonicalPath !== undefined ? canonicalPath : routePath === "home" ? "" : `${routePath}.html`}`;
   const allJsonLd = [siteJsonLd(), ...jsonLd];
@@ -190,7 +211,7 @@ function layout({ title, description, path: routePath, depth, body, jsonLd = [],
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@500;700;800&family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="${rootPrefix}css/style.css?v=5">
+<link rel="stylesheet" href="${rootPrefix}css/style.css?v=6">
 ${allJsonLd.map(jsonLdScript).join("\n")}
 <!-- Google tag (gtag.js) -->
 <script async src="https://www.googletagmanager.com/gtag/js?id=G-REW2CFBX6H"></script>
@@ -203,7 +224,7 @@ ${allJsonLd.map(jsonLdScript).join("\n")}
 </script>
   <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-1156955048210674" crossorigin="anonymous"></script>
 </head>
-<body>
+<body${adEligible === undefined ? "" : ` data-ad-eligible="${adEligible}"`}>
 <header class="site-nav">
   <div class="wrap">
     <a class="brand" href="${rootPrefix}index.html">
@@ -964,6 +985,7 @@ function buildHousePage(house, stats) {
 </div>`;
 
   return layout({
+    adEligible: houseAdEligible(house, stats),
     title: `${house.name} Value & Trade Guide — AdoptMeHouseTrading.com`,
     description: metaDesc,
     path: `houses/${house.id}`,

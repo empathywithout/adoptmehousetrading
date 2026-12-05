@@ -10,7 +10,7 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="preload" href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@500;700;800&family=Inter:wght@400;500;600;700;800&display=swap" as="style" onload="this.onload=null;this.rel='stylesheet'">
 <noscript><link href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@500;700;800&family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet"></noscript>
-<link rel="stylesheet" href="css/style.css?v=5">
+<link rel="stylesheet" href="css/style.css?v=6">
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://adoptmehousetrading.com/"},{"@type":"ListItem","position":2,"name":"Recent Trades","item":"https://adoptmehousetrading.com/recent-trades.html"}]}</script>
 <!-- Google tag (gtag.js) -->
 <script async src="https://www.googletagmanager.com/gtag/js?id=G-REW2CFBX6H"></script>
@@ -72,7 +72,7 @@
   </div>
   <div class="filter-pills" id="type-pills"></div>
   <p class="hint" style="margin-bottom:20px;max-width:640px;">
-    Real Adopt Me house trades, verified by both sides — not a value team's opinion. Each one shown here was confirmed independently by both the house lister and the person who offered on it, and feeds our item value list directly. Thin right now since it grows with actual trade volume, not editorial judgment.
+    Real Adopt Me house trades, not a value team's opinion. Each one was confirmed separately by the house lister and the player who offered, after the swap happened in game. Every card shows what the house was traded for and what the lister asked, so you can compare builds like yours. Tap a card for photos.<span id="trades-count"></span>
   </p>
   <div id="empty-state" class="form-card" hidden>
     <span class="card-heading">No verified trades yet</span>
@@ -121,13 +121,33 @@
     return new Date(iso).toLocaleDateString();
   }
 
+  // Filter by how the house was built, the thing that most changes what a
+  // build trades for. (These used to be listing types, but trades-list never
+  // sent listing_type, so every filter but All came up empty, and Commission
+  // listings were removed in migration 020.)
+  const BUILD_GROUP = {
+    original: "original", glitch_original: "glitch", glitch_cloned: "glitch",
+    speedbuild: "speedbuild", cloned: "cloned",
+  };
+  const BUILD_LABEL = {
+    original: "Original", glitch_original: "Glitch original", glitch_cloned: "Glitch clone",
+    speedbuild: "Speedbuild", cloned: "Cloned",
+  };
+  const UNIT_LABELS = { shark: "Shark", frost: "Frost", rp: "Ride Pot" };
   const FILTERS = [
     { key: "all", label: "All" },
-    { key: "house_trade", label: "House Trade" },
-    { key: "looking_for", label: "Looking For" },
-    { key: "commission", label: "Commission" },
+    { key: "original", label: "Original" },
+    { key: "glitch", label: "Glitch" },
+    { key: "speedbuild", label: "Speedbuild" },
+    { key: "cloned", label: "Cloned" },
   ];
   let activeFilter = "all";
+
+  if (trades.length) {
+    const oldest = trades[trades.length - 1].created_at;
+    document.getElementById("trades-count").textContent =
+      ` ${trades.length} verified trades since ${new Date(oldest).toLocaleDateString("en-US", { month: "long", day: "numeric", year: "numeric" })}.`;
+  }
 
   const pillsEl = document.getElementById("type-pills");
   pillsEl.innerHTML = FILTERS.map((f) => `<button data-key="${f.key}" class="${f.key === "all" ? "active" : ""}">${f.label}</button>`).join("");
@@ -149,7 +169,7 @@
 
   function renderTrades(keepPage = false) {
     if (!keepPage) shown = PAGE_SIZE;
-    const filtered = trades.filter((t) => activeFilter === "all" || t.listings?.listing_type === activeFilter || (!t.listings?.listing_type && activeFilter === "house_trade"));
+    const filtered = trades.filter((t) => activeFilter === "all" || BUILD_GROUP[t.listings?.build_type] === activeFilter);
 
     moreBtn.style.display = (filtered.length <= shown) ? "none" : "";
 
@@ -191,7 +211,12 @@
           </div>
           <!-- Card body -->
           <div style="padding:12px 14px;">
-            <div style="font-size:14px;font-weight:800;color:var(--ink);margin-bottom:8px;">${house ? escapeHtml(house.name) : listing?.title ? escapeHtml(listing.title) : "Unknown house"}</div>
+            <div style="font-size:14px;font-weight:800;color:var(--ink);margin-bottom:2px;">${house ? `<a href="houses/${encodeURIComponent(house.id)}.html" style="color:inherit;text-decoration:none;">${escapeHtml(house.name)}</a>` : listing?.title ? escapeHtml(listing.title) : "Unknown house"}</div>
+            <div style="font-size:11px;color:var(--muted);margin-bottom:8px;">${[
+              BUILD_LABEL[listing?.build_type],
+              listing?.value_amount != null ? `asked ${escapeHtml(listing.value_amount)} ${escapeHtml(UNIT_LABELS[listing.value_unit] || listing.value_unit || "")}` : "no asking price",
+            ].filter(Boolean).join(" · ")}</div>
+            <div style="font-size:10px;font-weight:700;letter-spacing:0.06em;text-transform:uppercase;color:var(--muted);margin-bottom:4px;">Traded for</div>
             <!-- Pet chips -->
             <div style="display:flex;flex-wrap:wrap;gap:6px;margin-bottom:10px;">
               ${items.slice(0, 4).map(it => {
@@ -247,6 +272,7 @@
 
   // Wire up trade card clicks
   list.addEventListener("click", (e) => {
+    if (e.target.closest("a")) return; // house name links to its value page
     const card = e.target.closest("[data-trade-id]");
     if (!card) return;
     const trade = trades.find(t => t.id === card.dataset.tradeId);
@@ -310,7 +336,7 @@
           </div>
           <div style="margin-bottom:16px;">
             <div style="font-size:21px;font-weight:800;color:#fff;line-height:1.2;">${house ? escapeHtml(house.name) : escapeHtml(listing.title || "Unknown house")}</div>
-            ${listing.build_type ? `<div style="font-size:12px;color:rgba(255,255,255,0.45);margin-top:4px;">${escapeHtml(buildTypeLabel[listing.build_type] || listing.build_type)}</div>` : ""}
+            ${listing.build_type ? `<div style="font-size:12px;color:rgba(255,255,255,0.45);margin-top:4px;">${escapeHtml(BUILD_LABEL[listing.build_type] || buildTypeLabel[listing.build_type] || listing.build_type)}</div>` : ""}
           </div>
           ${items.length ? `
             <div style="margin-bottom:16px;">

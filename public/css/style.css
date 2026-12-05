@@ -116,6 +116,16 @@ img { max-width: 100%; display: block; }
   margin: 0 auto;
   padding: 0 24px;
 }
+/* About 30 pages set the vertical spacing inline on their .wrap with the
+   shorthand (style="padding: 40px 0 80px"), and the shorthand's 0 wiped out
+   the side padding: invisible on wide screens, where .wrap is centred, but
+   headings and text ran into the screen edge on phones (Browse, Find a
+   Builder, Registry, every guide). Side padding is kept here instead, so the
+   inline styles only control top and bottom. */
+.wrap {
+  padding-left: 24px !important;
+  padding-right: 24px !important;
+}
 
 /* ---------- Nav ---------- */
 
@@ -2620,7 +2630,7 @@ a.site-data-list .sd-main:hover, .site-data-list a.sd-main:hover { color: var(--
 @media (max-width: 640px) {
 
   /* ── Global ── */
-  .wrap { padding: 0 16px; }
+  .wrap { padding: 0 16px; padding-left: 16px !important; padding-right: 16px !important; }
 
   /* ── Nav: collapse to brand + hamburger ── */
   .site-nav .wrap { height: 56px; gap: 10px; }
