@@ -11,6 +11,13 @@
 //   - an offerer whose own offer was accepted, viewing the lister's info
 // Everyone else — anonymous visitors, other offerers, the lister looking
 // at a still-pending offer — only ever sees display_name.
+//
+// Offer messages are free text, so they're private too: only the lister
+// and the person who sent that offer get `message`. Everyone else still
+// sees the offer's items and status, which is what makes the offer list
+// useful as public evidence, but not what one player wrote to another.
+// Players were typing Roblox usernames into these messages, which undid
+// the username rule above for anyone reading the listing.
 
 import { supabaseAdmin, requireProfile, json, safeHandler } from "./_lib/supabase.js";
 
@@ -60,6 +67,9 @@ async function handlerImpl(event) {
     const listerViewingAccepted = viewerIsLister && offer.status === "accepted";
     if (!(viewerIsThisOfferer || listerViewingAccepted) && offer.profiles) {
       offer.profiles.rbx_username = null;
+    }
+    if (!(viewerIsThisOfferer || viewerIsLister)) {
+      offer.message = null;
     }
   }
 

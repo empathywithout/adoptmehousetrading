@@ -187,8 +187,11 @@ export const HOUSE_PLACEHOLDER_ICON =
 // Canned quick-reply phrases for offer/commission messages — the same
 // kind of quick-insert chips Elvebredd and similar Adopt Me trading sites
 // offer, so people aren't starting every message from a blank textarea.
+// No "what's your Roblox username?" chip: usernames are shared automatically
+// once an offer is accepted, and asking for one in a message invited players
+// to post it before then.
 export const QUICK_REPLIES = [
-  "Interested! What's your Roblox username?",
+  "Interested!",
   "Can you add more to sweeten the deal?",
   "Deal! Let's trade in-game.",
   "Still available?",

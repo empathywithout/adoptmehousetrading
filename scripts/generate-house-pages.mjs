@@ -28,6 +28,15 @@ const FACTS_FILE = path.join(process.cwd(), "data", "house-facts.json");
 const houseFacts = existsSync(FACTS_FILE) ? JSON.parse(readFileSync(FACTS_FILE, "utf-8")) : {};
 const FACTS_CHECKED = "October 30, 2026";
 
+// The day this build pulled listings and trades from the database. Printed on
+// every house page instead of "about once a day", so a build that stops
+// running (rebuild-site is a silent no-op without BUILD_HOOK_URL) shows up as
+// an old date rather than quietly stale numbers. Declared up here, before any
+// page is rendered, so nothing reaches it in its temporal dead zone.
+const DATA_AS_OF = new Date().toLocaleDateString("en-US", {
+  month: "long", day: "numeric", year: "numeric", timeZone: "America/New_York",
+});
+
 // Dated house news (data/house-updates.json), newest first. Used on the homepage.
 const UPDATES_FILE = path.join(process.cwd(), "data", "house-updates.json");
 const houseUpdates = existsSync(UPDATES_FILE)
@@ -715,7 +724,7 @@ function askStatsSection(house, stats) {
       <thead><tr><th>Unit</th><th>Listings</th><th>Lowest</th><th>Middle</th><th>Highest</th></tr></thead>
       <tbody>${rows}</tbody>
     </table>
-    <p class="hint">Updated each time the site rebuilds, about once a day.</p>
+    <p class="hint">Asking prices as of ${DATA_AS_OF}.</p>
   </div>`;
 }
 
@@ -736,7 +745,7 @@ function activitySection(house, stats) {
   return `
   <div class="content-section">
     <h2>Activity for the ${escapeHtml(house.name)} on this site</h2>
-    <p>What players are doing with this house here right now. These counts come from live listings, saves and confirmed trades, and update about once a day.</p>
+    <p>What players are doing with this house here right now. These counts come from live listings, saves and confirmed trades, as of ${DATA_AS_OF}.</p>
     <div class="spec-grid">
       ${tiles.map(([label, val]) => `<div class="spec-item"><span class="spec-label">${escapeHtml(label)}</span><span class="spec-val">${escapeHtml(val)}</span></div>`).join("\n      ")}
     </div>
