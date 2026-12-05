@@ -3576,3 +3576,22 @@ a.nav-bell { text-decoration: none; display: inline-flex; align-items: center; }
 .more-builds-links { display: flex; gap: 8px; flex-wrap: wrap; }
 .more-builds-links a { padding: 7px 14px; border-radius: 999px; background: var(--accent-soft); color: var(--accent); font-weight: 700; font-size: 13.5px; text-decoration: none; }
 .more-builds-links a:hover { background: var(--accent); color: var(--white); }
+
+/* ── Listing page order on phones and tablets ─────────────────────
+   The blocks above move the whole sidebar (lister, value, Make an Offer)
+   ahead of the main column so it lands before the offers list. That also
+   put it ahead of the title and photos, so a visitor met an offer button
+   before seeing the build. Here the main column's children join the flex
+   column directly (display: contents keeps the DOM, so every selector that
+   targets them still matches; scoped to the listing page's own class because house, builder and registry pages share .detail-grid), giving: title, photos, description and
+   tags, then the sidebar, then the offers tabs. */
+@media (max-width: 860px) {
+  .listing-detail-grid { gap: 0; }
+  .listing-detail-grid > div:first-child { display: contents; }
+  .listing-detail-grid > div:first-child > * { order: 0; }
+  .listing-detail-grid > .sidebar-sticky { order: 1; margin: 20px 0; }
+  .listing-detail-grid > div:first-child > .detail-tabs,
+  .listing-detail-grid > div:first-child > #tab-offers,
+  .listing-detail-grid > div:first-child > #tab-items { order: 2; }
+  .listing-detail-grid > div:first-child > .detail-tabs { margin-top: 4px !important; }
+}

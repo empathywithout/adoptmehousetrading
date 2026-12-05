@@ -30,7 +30,8 @@ const staticRoutes = [
   { path: "registry/index.html", priority: "0.6", changefreq: "daily" },
   { path: "guides/index.html", priority: "0.6", changefreq: "daily" },
   ...guideFiles.map((f) => ({ path: `guides/${f}`, priority: "0.7", changefreq: "monthly" })),
-  { path: "list-a-house.html", priority: "0.5", changefreq: "monthly" },
+  // list-a-house.html left out: it's a form, not content, so it adds nothing
+  // for search or for an AdSense reviewer.
   { path: "rules.html", priority: "0.3", changefreq: "monthly" },
   { path: "about.html", priority: "0.3", changefreq: "monthly" },
   { path: "contact.html", priority: "0.3", changefreq: "monthly" },

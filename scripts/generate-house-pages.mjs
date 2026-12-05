@@ -211,7 +211,7 @@ function layout({ title, description, path: routePath, depth, body, jsonLd = [],
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@500;700;800&family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="${rootPrefix}css/style.css?v=6">
+<link rel="stylesheet" href="${rootPrefix}css/style.css?v=7">
 ${allJsonLd.map(jsonLdScript).join("\n")}
 <!-- Google tag (gtag.js) -->
 <script async src="https://www.googletagmanager.com/gtag/js?id=G-REW2CFBX6H"></script>
@@ -319,6 +319,13 @@ function houseCard(house, context) {
 
 function buildNewsPage() {
   const houseById = Object.fromEntries(houses.map((h) => [h.id, h]));
+  // Each entry is checked against the official patch notes when it's added,
+  // so the page was last checked on whichever is later: the sitewide facts
+  // check or the newest entry. (It said October 30 above a Nov 27 entry.)
+  const newestEntry = houseUpdates.map((u) => u.date).sort().pop();
+  const newsChecked = newestEntry && new Date(newestEntry + "T12:00:00Z") > new Date(FACTS_CHECKED + " 12:00 UTC")
+    ? new Date(newestEntry + "T12:00:00Z").toLocaleDateString("en-US", { month: "long", day: "numeric", year: "numeric", timeZone: "UTC" })
+    : FACTS_CHECKED;
   const years = [...new Set(houseUpdates.map((u) => u.date.slice(0, 4)))];
   const entry = (u) => {
     const d = new Date(u.date + "T12:00:00Z");
@@ -334,7 +341,7 @@ function buildNewsPage() {
   const body = `
 <section class="wrap" style="padding:40px 24px 70px;max-width:800px;">
   <h1 style="font-family:var(--font-display);color:var(--ink);margin:0 0 10px;">Adopt Me House News</h1>
-  <p style="font-size:15px;line-height:1.7;color:var(--ink-soft);margin:0 0 6px;">A running list of when Adopt Me added, changed or removed houses. Entries come from Adopt Me's own update posts and help center, and from the Adopt Me Wiki. Last checked ${FACTS_CHECKED}.</p>
+  <p style="font-size:15px;line-height:1.7;color:var(--ink-soft);margin:0 0 6px;">A running list of when Adopt Me added, changed or removed houses. Entries come from Adopt Me's own update posts and help center, and from the Adopt Me Wiki. Last checked ${newsChecked}.</p>
   <p style="font-size:14px;color:var(--muted);margin:0 0 20px;">Looking for a quick list instead? See <a href="guides/trade-only-houses.html" style="color:var(--accent);">which houses are trade-only</a> or <a href="guides/house-release-timeline.html" style="color:var(--accent);">every house by release date</a>.</p>
   ${years.map((y) => `<h2 style="font-family:var(--font-display);font-size:1.25rem;color:var(--ink);margin:26px 0 0;padding-bottom:6px;border-bottom:2px solid var(--line);">${y}</h2>
   <ul style="list-style:none;padding:0;margin:0;">${houseUpdates.filter((u) => u.date.startsWith(y)).map(entry).join("")}</ul>`).join("\n  ")}
@@ -939,7 +946,7 @@ function buildHousePage(house, stats) {
   <div class="house-detail-meta">
     <div class="meta-pills">
       <span class="avail-pill ${avail}">${availLabel(avail)}</span>
-      ${stats?.byHouse?.[house.id]?.mostWanted ? `<span class="demand-badge wanted" title="One of the five houses people look for and watch most on this site">Most wanted on this site</span>` : ""}
+      ${stats?.byHouse?.[house.id]?.mostWanted ? `<span class="demand-badge wanted" title="One of the five houses people look for and watch most on this site">Most watched on this site</span>` : ""}
     </div>
     <h1>${escapeHtml(house.name)}</h1>
     <div class="spec-grid">
