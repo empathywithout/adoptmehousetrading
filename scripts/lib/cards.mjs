@@ -86,23 +86,56 @@ export function listingCardHtml(l, { href, houseName, fallbackImage, showHouse =
       </article>`;
 }
 
-// A verified trade: both traders confirmed it afterwards. Not a link, since
-// the trade itself has no page of its own.
+// Offer items as players write them: "Neon (FR) Golden Rat", "2× Ride A Pet
+// Potion". Same variant and potion labels as petPrefix() on the Recent Trades
+// page. Long offers (up to 18 items a side) are cut to the first few.
+const VARIANT_LABELS = { regular: "", neon: "Neon", mega_neon: "Mega Neon" };
+const POTION_ABBR = { none: "", ride: "R", fly: "F", fly_ride: "FR" };
+const MAX_ITEMS_SHOWN = 4;
+
+export function itemLabel(it) {
+  const bits = [];
+  if (it.category === "adopt_me_pets") {
+    if (VARIANT_LABELS[it.variant]) bits.push(VARIANT_LABELS[it.variant]);
+    if (POTION_ABBR[it.potion]) bits.push(`(${POTION_ABBR[it.potion]})`);
+  }
+  bits.push(it.name || "item");
+  const qty = Number(it.qty) || 1;
+  return `${qty > 1 ? `${qty}× ` : ""}${bits.join(" ")}`;
+}
+
+export function itemsText(items) {
+  if (!Array.isArray(items) || !items.length) return "";
+  const shown = items.slice(0, MAX_ITEMS_SHOWN).map(itemLabel).join(", ");
+  const rest = items.length - MAX_ITEMS_SHOWN;
+  return rest > 0 ? `${shown} and ${rest} more` : shown;
+}
+
+// A verified trade: both traders confirmed it afterwards. Leads with what the
+// house was traded for, the one thing no other Adopt Me site publishes, then
+// the asking price for comparison. Links to the listing while it still exists
+// (removed listings 404), so the build's full photos are one tap away.
 export function tradeCardHtml(t, { fallbackImage }) {
   const photo = t.photo || fallbackImage || "/images/brand/searchdog.png";
   const hasValue = t.value !== null && t.value !== undefined;
   const when = t.at ? dateText(t.at) : "";
+  const build = BUILD_LABELS[t.buildType]?.[0] || "";
+  const meta = [when && `Traded ${when}`, build].filter(Boolean).join(" · ");
+  const traded = itemsText(t.items);
+  const title = escapeHtml(t.title || "Untitled build");
+  const href = t.listingId ? `/listings/listing.html?id=${encodeURIComponent(t.listingId)}` : "";
   return `
-      <article class="lcard is-static">
+      <article class="lcard${href ? "" : " is-static"}">
         <div class="lcard-photo">
           <img src="${escapeHtml(cardPhoto(photo))}" alt="${escapeHtml(`${(t.title || "").trim() || "Adopt Me house"}, traded on AdoptMeHouseTrading`)}" loading="lazy" decoding="async"${t.photo ? "" : ' class="is-fallback"'}>
           <span class="lcard-build lcard-build--verified">Verified trade</span>
         </div>
         <div class="lcard-body">
-          ${when ? `<p class="lcard-house">Traded ${escapeHtml(when)}</p>` : ""}
-          <h3 class="lcard-title">${escapeHtml(t.title || "Untitled build")}</h3>
+          ${meta ? `<p class="lcard-house">${escapeHtml(meta)}</p>` : ""}
+          <h3 class="lcard-title">${href ? `<a class="lcard-link" href="${escapeHtml(href)}">${title}</a>` : title}</h3>
+          <p class="lcard-traded"><span class="lcard-traded-label">Traded for</span> ${traded ? escapeHtml(traded) : "Items not recorded"}</p>
           ${hasValue
-            ? `<p class="lcard-value"><span class="unit">Asked</span><span class="amount">${escapeHtml(t.value)}</span><span class="unit">${escapeHtml(UNIT_LABELS[t.unit] || t.unit || "")}</span></p>`
+            ? `<p class="lcard-value lcard-value--asked"><span class="unit">Asked</span><span class="amount">${escapeHtml(t.value)}</span><span class="unit">${escapeHtml(UNIT_LABELS[t.unit] || t.unit || "")}</span></p>`
             : `<p class="lcard-value is-open">Asking price not recorded</p>`}
           ${t.lister ? `
           <div class="lcard-foot">

@@ -84,8 +84,20 @@ export async function loadHouseStats() {
     // have to be fetched by id rather than reused from the active set.
     const tradeListingIds = [...new Set(trades.map((t) => t.listing_id).filter(Boolean))];
     const { data: tradeListings } = tradeListingIds.length
-      ? await db.from("listings").select("id, house_id, title, value_amount, value_unit, profile_id, photos").in("id", tradeListingIds)
+      ? await db.from("listings").select("id, house_id, title, value_amount, value_unit, profile_id, photos, build_type, status").in("id", tradeListingIds)
       : { data: [] };
+
+    // What each house actually changed hands for: the items in the accepted
+    // offer. The asking price alone says what the lister hoped for, not what
+    // the trade was. A failed lookup only loses the "Traded for" line, never
+    // the build.
+    const tradeOfferIds = [...new Set(trades.map((t) => t.offer_id).filter(Boolean))];
+    const { data: tradeOffers, error: offersErr } = tradeOfferIds.length
+      ? await db.from("offers").select("id, items").in("id", tradeOfferIds)
+      : { data: [] };
+    if (offersErr) console.warn("[house-stats] offer items query failed:", JSON.stringify(offersErr));
+    const itemsByOffer = {};
+    for (const o of tradeOffers || []) itemsByOffer[o.id] = Array.isArray(o.items) ? o.items : [];
 
     const profileIds = [...new Set([
       ...activeListings.map((l) => l.profile_id),
@@ -125,6 +137,8 @@ export async function loadHouseStats() {
           value: l.value_amount ?? null,
           unit: l.value_unit || null,
           lister: nameOf[l.profile_id] || null,
+          items: itemsByOffer[t.offer_id] || [],
+          buildType: l.build_type || null,
         });
       }
       if (b.trades.length < MAX_TRADES_PER_HOUSE) {
@@ -136,6 +150,10 @@ export async function loadHouseStats() {
           unit: l.value_unit || null,
           lister: nameOf[l.profile_id] || null,
           photo: Array.isArray(l.photos) ? l.photos[0] || null : null,
+          items: itemsByOffer[t.offer_id] || [],
+          buildType: l.build_type || null,
+          // Removed listings 404, so only link the ones that still exist.
+          listingId: l.status === "removed" ? null : l.id,
         });
       }
     }

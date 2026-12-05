@@ -3161,6 +3161,29 @@ a.site-data-list .sd-main:hover, .site-data-list a.sd-main:hover { color: var(--
 .lcard-value .unit { font-size: 13px; font-weight: 500; color: var(--ink-soft); }
 .lcard-value.is-open { font-size: 13px; line-height: 24px; font-weight: 500; color: var(--muted); }
 
+/* Verified trade cards: what the house was traded for leads, the asking
+   price follows smaller, so the two are never read as the same number. */
+.lcard-traded {
+  margin: 0;
+  font-size: 13.5px;
+  line-height: 1.4;
+  font-weight: 600;
+  color: var(--ink);
+  display: -webkit-box;
+  -webkit-line-clamp: 3;
+  -webkit-box-orient: vertical;
+  overflow: hidden;
+}
+.lcard-traded-label {
+  display: block;
+  font-size: 11px;
+  font-weight: 600;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  color: var(--muted);
+}
+.lcard-value--asked .amount { font-size: 16px; color: var(--ink-soft); }
+
 .lcard-chips { display: flex; flex-wrap: wrap; gap: 6px; }
 .lcard-chip {
   padding: 3px 9px;
@@ -3319,6 +3342,7 @@ a.site-data-list .sd-main:hover, .site-data-list a.sd-main:hover { color: var(--
   .lcard-body { padding: 10px 11px 12px; gap: 6px; }
   .lcard-title { font-size: 16px; }
   .lcard-value .amount { font-size: 20px; }
+  .lcard-value--asked .amount { font-size: 15px; }
   .lcard-house { font-size: 10.5px; }
   .lcard-chip { font-size: 11px; padding: 2px 7px; }
   .lcard-chip:nth-child(n+2) { display: none; }

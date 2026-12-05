@@ -22,7 +22,7 @@
 import { readFileSync, writeFileSync, existsSync } from "fs";
 import path from "path";
 
-import { escapeHtml, cardPhoto, UNIT_LABELS, listingCardHtml } from "./cards.mjs";
+import { escapeHtml, cardPhoto, UNIT_LABELS, listingCardHtml, itemsText } from "./cards.mjs";
 
 // Real data has ~40 house types with listings. A wall of links looks broken and
 // adds nothing a crawler needs, so only the busiest are shown.
@@ -87,10 +87,12 @@ export function recentTradesHtml(trades, houseById) {
     .map((t) => {
       const house = houseById[t.houseId];
       const ask = money(t.value, t.unit);
+      const traded = itemsText(t.items);
       return `
         <div class="trade-card" style="padding:12px 14px;">
           <div style="font-size:14px;font-weight:800;color:var(--ink);margin-bottom:6px;">${house ? escapeHtml(house.name) : escapeHtml(t.title || "Adopt Me house")}</div>
           <p class="hint" style="margin:0 0 4px;">${t.title ? escapeHtml(t.title) : "Verified house trade"}</p>
+          ${traded ? `<p style="margin:0 0 4px;font-size:13px;color:var(--ink);"><strong>Traded for</strong> ${escapeHtml(traded)}</p>` : ""}
           <p class="hint" style="margin:0;">Verified by both traders${ask ? ` · asking ${escapeHtml(ask)}` : ""}${t.lister ? ` · listed by ${escapeHtml(t.lister)}` : ""}${t.at ? ` · ${escapeHtml(longDate(t.at))}` : ""}</p>
         </div>`;
     })
