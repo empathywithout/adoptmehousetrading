@@ -3183,6 +3183,9 @@ a.site-data-list .sd-main:hover, .site-data-list a.sd-main:hover { color: var(--
   color: var(--muted);
 }
 .lcard-value--asked .amount { font-size: 16px; color: var(--ink-soft); }
+/* Second photo badge (build type on verified trade cards), bottom-left so it
+   never overlaps the Verified trade badge. */
+.lcard-build--bottom { top: auto; bottom: 10px; }
 
 .lcard-chips { display: flex; flex-wrap: wrap; gap: 6px; }
 .lcard-chip {

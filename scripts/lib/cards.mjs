@@ -119,8 +119,10 @@ export function tradeCardHtml(t, { fallbackImage }) {
   const photo = t.photo || fallbackImage || "/images/brand/searchdog.png";
   const hasValue = t.value !== null && t.value !== undefined;
   const when = t.at ? dateText(t.at) : "";
-  const build = BUILD_LABELS[t.buildType]?.[0] || "";
-  const meta = [when && `Traded ${when}`, build].filter(Boolean).join(" · ");
+  // Build type rides on the photo, same badge style as listing cards, because
+  // the one-line date row truncates on 5-up desktop grids.
+  const build = BUILD_LABELS[t.buildType] || null;
+  const meta = when ? `Traded ${when}` : "";
   const traded = itemsText(t.items);
   const title = escapeHtml(t.title || "Untitled build");
   const href = t.listingId ? `/listings/listing.html?id=${encodeURIComponent(t.listingId)}` : "";
@@ -129,6 +131,7 @@ export function tradeCardHtml(t, { fallbackImage }) {
         <div class="lcard-photo">
           <img src="${escapeHtml(cardPhoto(photo))}" alt="${escapeHtml(`${(t.title || "").trim() || "Adopt Me house"}, traded on AdoptMeHouseTrading`)}" loading="lazy" decoding="async"${t.photo ? "" : ' class="is-fallback"'}>
           <span class="lcard-build lcard-build--verified">Verified trade</span>
+          ${build ? `<span class="lcard-build lcard-build--${build[1]} lcard-build--bottom">${escapeHtml(build[0])}</span>` : ""}
         </div>
         <div class="lcard-body">
           ${meta ? `<p class="lcard-house">${escapeHtml(meta)}</p>` : ""}
