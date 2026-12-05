@@ -2,7 +2,7 @@
 // body: { context_type: "offer" | "commission", context_id, preset_key }
 // -> { message }
 
-import { supabaseAdmin, requireProfile, notify, json, safeHandler } from "./_lib/supabase.js";
+import { supabaseAdmin, requireProfile, notify, json, safeHandler, ageCheckResponse } from "./_lib/supabase.js";
 
 const VALID_PRESETS = [
   "ready_now",
@@ -31,6 +31,8 @@ async function handlerImpl(event) {
   if (!profile) {
     return json(401, { error: "Not signed in" });
   }
+  const ageBlock = ageCheckResponse(profile);
+  if (ageBlock) return ageBlock;
 
   let body;
   try {

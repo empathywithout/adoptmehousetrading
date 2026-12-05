@@ -10,7 +10,7 @@
 // Images are stored in Cloudflare R2 (free egress) rather than Supabase
 // Storage. Auth uses AWS Signature V4 against R2's S3-compatible endpoint.
 
-import { requireProfile, json, safeHandler } from "./_lib/supabase.js";
+import { requireProfile, json, safeHandler, ageCheckResponse } from "./_lib/supabase.js";
 import { createHash, createHmac } from "crypto";
 
 const ALLOWED_TYPES = ["image/png", "image/jpeg", "image/webp"];
@@ -121,6 +121,8 @@ async function handlerImpl(event) {
   if (!profile) {
     return json(401, { error: "Create a profile first" });
   }
+  const ageBlock = ageCheckResponse(profile);
+  if (ageBlock) return ageBlock;
 
   let body;
   try {

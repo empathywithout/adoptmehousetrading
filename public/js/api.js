@@ -56,6 +56,7 @@ export const api = {
   signup: (payload) => request("auth-signup", { method: "POST", body: payload }),
   login: (identifier, password) => request("auth-login", { method: "POST", body: { identifier, password } }),
   me: () => request("profile-me", { auth: true }),
+  ageCheck: (birth_month, birth_year) => request("profile-age-check", { method: "POST", auth: true, body: { birth_month, birth_year } }),
   dashboard: () => request("profile-dashboard", { auth: true }),
 
   createListing: (listing) => request("listings-create", { method: "POST", body: listing, auth: true }),

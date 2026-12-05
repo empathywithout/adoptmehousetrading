@@ -20,7 +20,7 @@
 // Still not perceptual hashing: this matches identical stored files, which
 // is the pattern actually present in the data.
 
-import { supabaseAdmin, requireProfile, json, safeHandler } from "./_lib/supabase.js";
+import { supabaseAdmin, requireProfile, json, safeHandler, ageCheckResponse } from "./_lib/supabase.js";
 import { invalidate } from "./_lib/cache.js";
 import { findDuplicate, findRepost, normalizeTitle } from "./_lib/duplicates.js";
 import { fingerprintPhotos, ensureEntryHashes, isComplete } from "./_lib/photo-fingerprint.js";
@@ -67,6 +67,8 @@ async function handlerImpl(event) {
   if (!profile) {
     return json(401, { error: "Create a profile first" });
   }
+  const ageBlock = ageCheckResponse(profile);
+  if (ageBlock) return ageBlock;
 
   let body;
   try {

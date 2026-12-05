@@ -2,7 +2,7 @@
 // body: { listing_id, items: [{category,id,name,image}], message }
 // -> { offer }
 
-import { supabaseAdmin, requireProfile, notify, json, safeHandler } from "./_lib/supabase.js";
+import { supabaseAdmin, requireProfile, notify, json, safeHandler, ageCheckResponse } from "./_lib/supabase.js";
 
 async function handlerImpl(event) {
   if (event.httpMethod !== "POST") {
@@ -13,6 +13,8 @@ async function handlerImpl(event) {
   if (!profile) {
     return json(401, { error: "Create a profile first" });
   }
+  const ageBlock = ageCheckResponse(profile);
+  if (ageBlock) return ageBlock;
 
   let body;
   try {

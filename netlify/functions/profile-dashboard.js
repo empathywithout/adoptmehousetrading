@@ -184,6 +184,8 @@ async function handlerImpl(event) {
       rbx_username: profile.rbx_username,
       rbx_avatar_url: profile.rbx_avatar_url,
       is_builder: profile.is_builder || false,
+      // false until an account made before the 13+ check answers it once
+      age_checked: Boolean(profile.age_checked_at),
       builder_bio: profile.builder_bio || null,
       commission_status: profile.commission_status || "closed",
       portfolio_photos: profile.portfolio_photos || [],

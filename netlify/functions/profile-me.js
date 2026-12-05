@@ -22,6 +22,8 @@ async function handlerImpl(event) {
       rbx_avatar_url: profile.rbx_avatar_url,
       is_data_team_member: profile.is_data_team_member || false,
       is_builder: profile.is_builder || false,
+      // false until an account made before the 13+ check answers it once
+      age_checked: Boolean(profile.age_checked_at),
     },
   });
 }

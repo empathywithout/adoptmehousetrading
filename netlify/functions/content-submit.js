@@ -2,7 +2,7 @@
 // body: { category, title, body, video_url, cover_photo, house_id, related_registry_entry_id }
 // -> { submission }
 
-import { supabaseAdmin, requireProfile, json, safeHandler } from "./_lib/supabase.js";
+import { supabaseAdmin, requireProfile, json, safeHandler, ageCheckResponse } from "./_lib/supabase.js";
 
 const VALID_CATEGORIES = ["theme_build", "budget_build", "building_technique", "trading_guide"];
 
@@ -25,6 +25,8 @@ async function handlerImpl(event) {
   if (!profile) {
     return json(401, { error: "Not signed in" });
   }
+  const ageBlock = ageCheckResponse(profile);
+  if (ageBlock) return ageBlock;
 
   let requestBody;
   try {

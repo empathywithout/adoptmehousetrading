@@ -2,7 +2,7 @@
 // body: { is_builder, builder_bio, commission_status, builder_themes, featured_registry_entry_id }
 // -> { profile }
 
-import { supabaseAdmin, requireProfile, json, safeHandler } from "./_lib/supabase.js";
+import { supabaseAdmin, requireProfile, json, safeHandler, ageCheckResponse } from "./_lib/supabase.js";
 import { invalidate } from "./_lib/cache.js";
 
 const VALID_THEMES = [
@@ -46,6 +46,8 @@ async function handlerImpl(event) {
   if (!profile) {
     return json(401, { error: "Not signed in" });
   }
+  const ageBlock = ageCheckResponse(profile);
+  if (ageBlock) return ageBlock;
 
   let body;
   try {

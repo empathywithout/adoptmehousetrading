@@ -59,6 +59,15 @@ async function handlerImpl(event) {
     return json(401, { error: "Incorrect username/email or password" });
   }
 
+  // Closed after the owner told us they're under 13 (profile-age-check.js).
+  // Only said after the password matches, so it reveals nothing to a guesser.
+  if (profile.closed_at) {
+    return json(403, {
+      error: "This account is closed because accounts are for players 13 and up. A parent or guardian can email privacy@adoptmehousetrading.com about it.",
+      code: "account_closed",
+    });
+  }
+
   const token = newSessionToken();
   const { error: sessionErr } = await db.from("sessions").insert({
     profile_id: profile.id,

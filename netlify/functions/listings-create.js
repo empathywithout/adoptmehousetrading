@@ -5,7 +5,7 @@
 // required for houses and ignored for everything else.
 // -> { listing }
 
-import {  supabaseAdmin, requireProfile, json, safeHandler } from "./_lib/supabase.js";
+import {  supabaseAdmin, requireProfile, json, safeHandler, ageCheckResponse } from "./_lib/supabase.js";
 import { invalidate } from "./_lib/cache.js";
 import { validateVideoUrl } from "./_lib/oembed.js";
 import { cleanCategory } from "./_lib/build-categories.js";
@@ -63,6 +63,8 @@ async function handlerImpl(event) {
   if (!profile) {
     return json(401, { error: "Create a profile first" });
   }
+  const ageBlock = ageCheckResponse(profile);
+  if (ageBlock) return ageBlock;
 
   let body;
   try {

@@ -1,4 +1,4 @@
-// POST { password, display_name, rbx_username, rbx_user_id, avatar_url, email? }
+// POST { password, display_name, rbx_username, rbx_user_id, avatar_url, birth_month, birth_year, email? }
 // -> { token, profile: { id, display_name, rbx_username, rbx_avatar_url } }
 //
 // Email is optional. If omitted the user is warned they can't reset their password.
@@ -14,7 +14,13 @@
 // stored so that if a user later renames their Roblox account we can still
 // identify them.
 
+//
+// Accounts are 13+ (COPPA). birth_month/birth_year are checked here, never
+// stored: under 13 gets a 403 before anything is written, and a 13+ account
+// is saved with age_checked_at so it's never asked again. See _lib/age.js.
+
 import { supabaseAdmin, newSessionToken, hashToken, newSecretSalt, hashSecret, json, safeHandler } from "./_lib/supabase.js";
+import { parseBirth, isUnder13, UNDER_13_MESSAGE } from "./_lib/age.js";
 
 async function handlerImpl(event) {
   if (event.httpMethod !== "POST") return json(405, { error: "Method not allowed" });
@@ -23,7 +29,13 @@ async function handlerImpl(event) {
   try { body = JSON.parse(event.body || "{}"); }
   catch { return json(400, { error: "Invalid JSON body" }); }
 
-  const { email, password, display_name, rbx_username, rbx_user_id, avatar_url } = body;
+  const { email, password, display_name, rbx_username, rbx_user_id, avatar_url, birth_month, birth_year } = body;
+
+  // Age first, before any other check, so nothing about an under-13 visitor
+  // is looked up or stored.
+  const birth = parseBirth(birth_month, birth_year);
+  if (!birth) return json(400, { error: "Pick your birth month and year" });
+  if (isUnder13(birth)) return json(403, { error: UNDER_13_MESSAGE, code: "under_13" });
 
   // Password
   if (!password || String(password).length < 8) {
@@ -81,6 +93,7 @@ async function handlerImpl(event) {
       rbx_username,
       rbx_user_id,
       rbx_avatar_url: avatar_url || null,
+      age_checked_at: new Date().toISOString(),
     })
     .select()
     .single();

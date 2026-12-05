@@ -49,7 +49,14 @@ create table profiles (
   commission_status text not null default 'closed' check (commission_status in ('open', 'closed')),
   portfolio_photos jsonb not null default '[]', -- legacy, no longer written to by the UI —
                                        -- portfolio now comes from build_registry (see below)
-  builder_themes jsonb not null default '[]'    -- specialties, same tag set as listing themes
+  builder_themes jsonb not null default '[]',   -- specialties, same tag set as listing themes
+
+  -- 13+ accounts (migration-033). Birth month/year are checked at sign-up
+  -- and never stored; only the outcome is. null age_checked_at = an account
+  -- from before the check, asked once on the profile page.
+  age_checked_at timestamptz,
+  closed_at timestamptz,               -- set when an existing account answered under 13
+  closed_reason text
 );
 
 -- Sessions: a profile can be signed in on multiple devices/browsers at once.

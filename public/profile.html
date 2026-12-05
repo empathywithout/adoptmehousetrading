@@ -73,6 +73,13 @@
       <input type="text" id="username" placeholder="e.g. builds_by_ross" maxlength="20">
       <p class="hint">We'll check this is a real Roblox account and pull your avatar. Kept private — only revealed to accepted trade partners.</p>
 
+      <label class="field-label" for="signup-birth-month">Birthday</label>
+      <div style="display:flex;gap:10px;">
+        <select id="signup-birth-month" style="flex:1;"><option value="">Month</option><option value="1">January</option><option value="2">February</option><option value="3">March</option><option value="4">April</option><option value="5">May</option><option value="6">June</option><option value="7">July</option><option value="8">August</option><option value="9">September</option><option value="10">October</option><option value="11">November</option><option value="12">December</option></select>
+        <select id="signup-birth-year" class="birth-year-select" style="flex:1;"><option value="">Year</option></select>
+      </div>
+      <p class="hint">Only used to check you can have an account. We don't keep your birthday.</p>
+
       <label class="field-label" for="signup-password">Password</label>
       <input type="password" id="signup-password" placeholder="At least 8 characters" autocomplete="new-password">
 
@@ -87,6 +94,15 @@
       </div>
     </div>
 
+    <div id="age-blocked" hidden>
+      <h1>Accounts are for players 13 and up</h1>
+      <p class="subtitle" id="age-blocked-text">You can still browse everything on the site without an account: house values, listings, recent trades, builders and guides.</p>
+      <div class="hero-ctas" style="justify-content:flex-start;margin-top:16px;">
+        <a class="btn btn-primary" href="houses/">Browse house values</a>
+        <a class="btn" href="listings/">See listings</a>
+      </div>
+    </div>
+
     <div id="login-form" hidden>
       <h1>Log in</h1>
       <p class="subtitle">Use your email address or your Roblox username.</p>
@@ -98,6 +114,22 @@
         <button class="btn btn-primary" id="login-btn">Log In</button>
       </div>
       <p class="hint" style="margin-top:12px;"><a href="reset.html" style="color:var(--sign-red);font-weight:700;">Forgot your password?</a> Reset it by verifying your Roblox account.</p>
+    </div>
+  </div>
+
+  <div id="age-check-modal" style="display:none;position:fixed;inset:0;z-index:1000;background:rgba(0,0,0,0.55);align-items:center;justify-content:center;padding:16px;">
+    <div class="form-card" style="max-width:420px;width:100%;margin:0;">
+      <h2 style="margin-top:0;">One quick question</h2>
+      <p class="subtitle">Accounts on AdoptMeHouseTrading are for players 13 and up, so we're asking everyone once. We only keep whether you can have an account, not your birthday.</p>
+      <label class="field-label" for="age-check-month" style="margin-top:0;">Birthday</label>
+      <div style="display:flex;gap:10px;">
+        <select id="age-check-month" style="flex:1;"><option value="">Month</option><option value="1">January</option><option value="2">February</option><option value="3">March</option><option value="4">April</option><option value="5">May</option><option value="6">June</option><option value="7">July</option><option value="8">August</option><option value="9">September</option><option value="10">October</option><option value="11">November</option><option value="12">December</option></select>
+        <select id="age-check-year" class="birth-year-select" style="flex:1;"><option value="">Year</option></select>
+      </div>
+      <div id="age-check-error" class="error-box" hidden style="margin-top:12px;"></div>
+      <div class="hero-ctas" style="justify-content:flex-start;margin-top:18px;">
+        <button class="btn btn-primary" id="age-check-btn">Continue</button>
+      </div>
     </div>
   </div>
 
@@ -458,6 +490,57 @@
     errorBox.hidden = false;
   }
 
+  // ── 13+ accounts ────────────────────────────────────────────────────────
+  // Birth month/year go to the server, which refuses under 13 and never
+  // stores the date (auth-signup.js, profile-age-check.js). After an
+  // under-13 answer this browser remembers it and shows the notice instead
+  // of the sign-up form, so the answer can't just be changed and resent.
+  // Log In stays available.
+  const AGE_BLOCK_KEY = "amht_age_block";
+  function ageBlocked() {
+    try { return localStorage.getItem(AGE_BLOCK_KEY) === "1"; } catch { return false; }
+  }
+  function showAgeBlocked(message) {
+    try { localStorage.setItem(AGE_BLOCK_KEY, "1"); } catch { /* private mode */ }
+    if (message) document.getElementById("age-blocked-text").textContent = message;
+    document.getElementById("signup-form").hidden = true;
+    document.getElementById("age-blocked").hidden = false;
+  }
+  {
+    const thisYear = new Date().getFullYear();
+    const years = [];
+    for (let y = thisYear; y >= thisYear - 100; y--) years.push(`<option value="${y}">${y}</option>`);
+    document.querySelectorAll(".birth-year-select").forEach((sel) => sel.insertAdjacentHTML("beforeend", years.join("")));
+  }
+  if (ageBlocked()) showAgeBlocked();
+
+  const ageModal = document.getElementById("age-check-modal");
+  function showAgeCheck() { ageModal.style.display = "flex"; }
+  document.getElementById("age-check-btn").addEventListener("click", async () => {
+    const errEl = document.getElementById("age-check-error");
+    errEl.hidden = true;
+    const month = document.getElementById("age-check-month").value;
+    const year = document.getElementById("age-check-year").value;
+    if (!month || !year) { errEl.textContent = "Pick your birth month and year."; errEl.hidden = false; return; }
+    const btn = document.getElementById("age-check-btn");
+    btn.disabled = true;
+    try {
+      const res = await api.ageCheck(Number(month), Number(year));
+      ageModal.style.display = "none";
+      if (res.closed) {
+        clearSession();
+        signedInView.hidden = true;
+        signedOutView.hidden = false;
+        showAgeBlocked(res.message);
+      }
+    } catch (err) {
+      errEl.textContent = err.message;
+      errEl.hidden = false;
+    } finally {
+      btn.disabled = false;
+    }
+  });
+
   // Mirrors EXPIRE_DAYS in netlify/functions/_lib/listings.js, which is the
   // single server-side source; a browser page can't import a Netlify
   // function, so this copy is unavoidable. Function declarations (hoisted)
@@ -551,6 +634,7 @@
 
     document.getElementById("dashboard-error").hidden = true;
     document.getElementById("dashboard-content").hidden = false;
+    if (dash.profile.age_checked === false) showAgeCheck();
 
     document.getElementById("username-display").textContent = dash.profile.display_name;
     document.getElementById("rbx-username-display").textContent = dash.profile.rbx_username;
@@ -1312,7 +1396,8 @@
   document.getElementById("auth-mode-toggle").querySelectorAll("button").forEach((btn) => {
     btn.addEventListener("click", () => {
       document.getElementById("auth-mode-toggle").querySelectorAll("button").forEach((b) => b.classList.toggle("active", b === btn));
-      document.getElementById("signup-form").hidden = btn.dataset.mode !== "signup";
+      document.getElementById("signup-form").hidden = btn.dataset.mode !== "signup" || ageBlocked();
+      document.getElementById("age-blocked").hidden = btn.dataset.mode !== "signup" || !ageBlocked();
       document.getElementById("login-form").hidden = btn.dataset.mode !== "login";
       errorBox.hidden = true;
     });
@@ -1325,8 +1410,23 @@
     const email = document.getElementById("signup-email").value.trim();
     const password = document.getElementById("signup-password").value;
 
+    const birthMonth = document.getElementById("signup-birth-month").value;
+    const birthYear = document.getElementById("signup-birth-year").value;
+
     if (!displayName) return showError("Choose a display name.");
     if (!username) return showError("Enter your Roblox username.");
+    if (!birthMonth || !birthYear) return showError("Pick your birth month and year.");
+    // Same rule as _lib/age.js (13 from the month after the 13th birthday
+    // month), checked here first so nothing about an under-13 visitor, not
+    // even the Roblox lookup, leaves the browser. The server checks again.
+    {
+      const now = new Date();
+      const y13 = Number(birthYear) + 13, cy = now.getUTCFullYear(), cm = now.getUTCMonth() + 1;
+      if (cy < y13 || (cy === y13 && cm <= Number(birthMonth))) {
+        errorBox.hidden = true;
+        return showAgeBlocked();
+      }
+    }
     if (password.length < 8) return showError("Password must be at least 8 characters.");
     // Email is optional but must be valid if provided
     if (email && !/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email)) {
@@ -1342,10 +1442,13 @@
         rbx_username: rbx.rbx_username,
         rbx_user_id: rbx.rbx_user_id,
         avatar_url: rbx.avatar_url,
+        birth_month: Number(birthMonth),
+        birth_year: Number(birthYear),
       });
       saveSession(token, profile);
       await render();
     } catch (err) {
+      if (err.code === "under_13") { errorBox.hidden = true; showAgeBlocked(err.message); return; }
       showError(err.message);
     }
   });

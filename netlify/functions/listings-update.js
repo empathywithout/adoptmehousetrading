@@ -6,7 +6,7 @@
 // are intentionally NOT editable — changing them would invalidate existing
 // offers which were made based on those facts.
 
-import { supabaseAdmin, requireProfile, notify, json, safeHandler } from "./_lib/supabase.js";
+import { supabaseAdmin, requireProfile, notify, json, safeHandler, ageCheckResponse } from "./_lib/supabase.js";
 import { invalidate } from "./_lib/cache.js";
 import { validateVideoUrl } from "./_lib/oembed.js";
 
@@ -49,6 +49,8 @@ async function handlerImpl(event) {
 
   const profile = await requireProfile(event);
   if (!profile) return json(401, { error: "Sign in required" });
+  const ageBlock = ageCheckResponse(profile);
+  if (ageBlock) return ageBlock;
 
   const listing_id = event.queryStringParameters?.id;
   if (!listing_id) return json(400, { error: "Missing listing id" });

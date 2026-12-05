@@ -630,7 +630,9 @@ export async function requireProfile(event) {
         // continuously. The trade is that an approval can take up to the
         // cache TTL below (5 minutes) to take effect, which is fine for an
         // action an admin performs a handful of times a week.
-        return typeof cached === "string" ? JSON.parse(cached) : cached;
+        const cachedProfile = typeof cached === "string" ? JSON.parse(cached) : cached;
+        if (cachedProfile?.closed_at) return null;
+        return cachedProfile;
       }
     } catch (err) {
       console.warn("Session cache read failed (non-fatal):", err.message);
@@ -656,6 +658,8 @@ export async function requireProfile(event) {
 
   if (profileErr) throw new DbUnavailableError(profileErr);
   if (!profileData) return null;
+  // Closed accounts (see closeProfile) can't act, even with a live token.
+  if (profileData.closed_at) return null;
 
   if (redis) {
     try {
@@ -673,6 +677,52 @@ export async function requireProfile(event) {
     .then(() => {});
 
   return profileData;
+}
+
+// ─── Age check (COPPA) ────────────────────────────────────────────────────────
+//
+// Accounts are for players 13 and up. New sign-ups give a birth month and
+// year and are refused under 13 (auth-signup.js). Accounts made before that
+// have age_checked_at = null and are asked once on the profile page
+// (profile-age-check.js). Until they answer, endpoints that publish content
+// or share details with other players return this 403, and the client shows
+// the question. Removing, cancelling and confirming stay open so nobody is
+// stuck mid-trade.
+export function ageCheckResponse(profile) {
+  if (profile?.age_checked_at) return null;
+  return json(403, {
+    error: "Please confirm your birthday on your profile page before posting.",
+    code: "age_check_required",
+  });
+}
+
+// Drop every cached session for a profile (requireProfile caches the whole
+// profile row per token for 5 minutes). Call after changing anything
+// requireProfile's callers rely on, or the old row keeps being served.
+export async function forgetProfileSessions(db, profileId) {
+  const redis = getRedis();
+  if (!redis) return;
+  const { data: sessions } = await db.from("sessions").select("token_hash").eq("profile_id", profileId);
+  for (const s of sessions || []) {
+    try { await redis.del(`session:${s.token_hash}`); }
+    catch (err) { console.warn("Session cache delete failed (non-fatal):", err.message); }
+  }
+}
+
+// Close an account whose owner says they are under 13: hide what they posted
+// with the same soft deletes the site already uses, take them off Find a
+// Builder, withdraw their pending offers, and sign them out everywhere. The
+// rows stay (soft delete) so disputes and trade history still make sense; a
+// parent can ask privacy@ for full deletion.
+export async function closeProfile(db, profileId, reason) {
+  await forgetProfileSessions(db, profileId);
+  await db.from("profiles").update({
+    closed_at: new Date().toISOString(), closed_reason: reason, is_builder: false,
+  }).eq("id", profileId);
+  await db.from("listings").update({ status: "removed" }).eq("profile_id", profileId).eq("status", "active");
+  await db.from("build_registry").update({ status: "removed" }).eq("profile_id", profileId).neq("status", "removed");
+  await db.from("offers").update({ status: "withdrawn" }).eq("offering_profile_id", profileId).eq("status", "pending");
+  await db.from("sessions").delete().eq("profile_id", profileId);
 }
 
 export function requireAdmin(event) {

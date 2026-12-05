@@ -6,7 +6,7 @@
 // house_id and build_type are locked after submission — they form part
 // of the provenance claim and shouldn't be retroactively changeable.
 
-import { supabaseAdmin, requireProfile, json, safeHandler } from "./_lib/supabase.js";
+import { supabaseAdmin, requireProfile, json, safeHandler, ageCheckResponse } from "./_lib/supabase.js";
 import { invalidate } from "./_lib/cache.js";
 
 const VALID_THEMES = [
@@ -26,6 +26,8 @@ async function handlerImpl(event) {
   if (!profile) {
     return json(401, { error: "Create a profile first" });
   }
+  const ageBlock = ageCheckResponse(profile);
+  if (ageBlock) return ageBlock;
 
   let body;
   try {

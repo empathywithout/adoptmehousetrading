@@ -126,6 +126,11 @@ function siteDataSection(house, stats) {
 // unit). Pages with only shared facts stay ad-free under AdSense's low-value
 // content rules. Emitted as <body data-ad-eligible>; any ad slot added to
 // house pages must check document.body.dataset.adEligible === "true".
+// Every ad unit on this site must also carry data-tag-for-age-treatment="1"
+// on its <ins class="adsbygoogle">: the audience is mixed and accounts are
+// 13+, but signed-out visitors aren't age-checked, so all ads are served as
+// child-directed (non-personalized). Google:
+// https://support.google.com/adsense/answer/3248194
 // Recomputed every build, so a page qualifies the day the evidence arrives.
 function houseAdEligible(house, stats) {
   const d = stats?.byHouse?.[house.id];

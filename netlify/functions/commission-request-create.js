@@ -2,7 +2,7 @@
 // body: { builder_profile_id, description, themes, offered_items, offered_value_amount, offered_value_unit }
 // -> { request }
 
-import { supabaseAdmin, requireProfile, notify, json, safeHandler } from "./_lib/supabase.js";
+import { supabaseAdmin, requireProfile, notify, json, safeHandler, ageCheckResponse } from "./_lib/supabase.js";
 
 const VALID_THEMES = [
   "cottagecore",
@@ -26,6 +26,8 @@ async function handlerImpl(event) {
   if (!profile) {
     return json(401, { error: "Create a profile first" });
   }
+  const ageBlock = ageCheckResponse(profile);
+  if (ageBlock) return ageBlock;
 
   let body;
   try {
