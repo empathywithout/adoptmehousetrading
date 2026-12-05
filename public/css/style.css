@@ -3586,9 +3586,12 @@ a.nav-bell { text-decoration: none; display: inline-flex; align-items: center; }
    targets them still matches; scoped to the listing page's own class because house, builder and registry pages share .detail-grid), giving: title, photos, description and
    tags, then the sidebar, then the offers tabs. */
 @media (max-width: 860px) {
-  .listing-detail-grid { gap: 0; }
+  /* align-items: stretch, because .detail-grid's start alignment let the
+     photo gallery size itself to its thumbnail strip (694px on a 390px
+     phone) once it became a direct flex item. */
+  .listing-detail-grid { gap: 0; align-items: stretch; }
   .listing-detail-grid > div:first-child { display: contents; }
-  .listing-detail-grid > div:first-child > * { order: 0; }
+  .listing-detail-grid > div:first-child > * { order: 0; min-width: 0; max-width: 100%; }
   .listing-detail-grid > .sidebar-sticky { order: 1; margin: 20px 0; }
   .listing-detail-grid > div:first-child > .detail-tabs,
   .listing-detail-grid > div:first-child > #tab-offers,
