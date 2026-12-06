@@ -228,7 +228,7 @@ ${allJsonLd.map(jsonLdScript).join("\n")}
 
   gtag('config', 'G-REW2CFBX6H');
 </script>
-  <script src="/js/ad-age.js?v=1"></script>
+  <script src="/js/ad-age.js?v=2"></script>
   <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-1156955048210674" crossorigin="anonymous"></script>
 </head>
 <body${adEligible === undefined ? "" : ` data-ad-eligible="${adEligible}"`}>

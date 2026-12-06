@@ -50,7 +50,7 @@
     bar.setAttribute("role", "dialog");
     bar.setAttribute("aria-label", "Age question for ads");
     bar.style.cssText = "position:fixed;left:12px;right:12px;bottom:12px;z-index:9999;max-width:560px;margin:0 auto;" +
-      "background:var(--surface,#fff);color:var(--text,#111);border:1px solid var(--line,#ddd);border-radius:12px;" +
+      "background:var(--surface,#fff);color:var(--ink,#111);border:1px solid var(--line,#ddd);border-radius:12px;" +
       "box-shadow:0 8px 30px rgba(0,0,0,.18);padding:14px 16px;font:14px/1.45 inherit;";
     bar.innerHTML =
       '<div style="display:flex;justify-content:space-between;gap:12px;align-items:flex-start;">' +
