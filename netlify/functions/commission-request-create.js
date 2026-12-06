@@ -3,6 +3,7 @@
 // -> { request }
 
 import { supabaseAdmin, requireProfile, notify, json, safeHandler, ageCheckResponse } from "./_lib/supabase.js";
+import { youngerPlayerBlock } from "./_lib/younger.js";
 
 const VALID_THEMES = [
   "cottagecore",
@@ -28,6 +29,8 @@ async function handlerImpl(event) {
   }
   const ageBlock = ageCheckResponse(profile);
   if (ageBlock) return ageBlock;
+  const youngerBlock = youngerPlayerBlock(profile);
+  if (youngerBlock) return youngerBlock;
 
   let body;
   try {

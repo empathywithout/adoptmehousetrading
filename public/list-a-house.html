@@ -224,11 +224,13 @@
 </footer>
 
 <script type="module">
-  import { api, getStoredProfile, CATEGORY_LABELS, THEME_LABELS, HOUSE_PLACEHOLDER_ICON, BUILD_CATEGORIES, buildCategory } from "./js/api.js?v=8";
+  import { api, getStoredProfile, CATEGORY_LABELS, THEME_LABELS, HOUSE_PLACEHOLDER_ICON, BUILD_CATEGORIES, buildCategory, applyYoungerPlayerForm } from "./js/api.js?v=9";
   import { attachUnicodeEditor } from "./js/unicode-editor.js";
   import { mountItemPicker } from "./js/item-picker.js";
 
   const profile = getStoredProfile();
+  // Under 13: no typed title, description, theme note or video link.
+  applyYoungerPlayerForm({ fields: ["description", "franchise-note-field", "video-tour-field"], titleId: "title", noteBefore: "title" });
   let includedItemsPicker = null;
   let uploadedPhotos = []; // dynamic — no cap, min 1
   let houses = [];

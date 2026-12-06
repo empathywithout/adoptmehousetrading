@@ -127,9 +127,9 @@ function siteDataSection(house, stats) {
 // content rules. Emitted as <body data-ad-eligible>; any ad slot added to
 // house pages must check document.body.dataset.adEligible === "true".
 // Every ad unit on this site must also carry data-tag-for-age-treatment="1"
-// on its <ins class="adsbygoogle">: the audience is mixed and accounts are
-// 13+, but signed-out visitors aren't age-checked, so all ads are served as
-// child-directed (non-personalized). Google:
+// on its <ins class="adsbygoogle">: the audience is mixed, under-13 players
+// have (younger-player) accounts, and signed-out visitors aren't age-checked,
+// so all ads are served as child-directed (non-personalized). Google:
 // https://support.google.com/adsense/answer/3248194
 // Recomputed every build, so a page qualifies the day the evidence arrives.
 function houseAdEligible(house, stats) {
@@ -515,7 +515,7 @@ ${news ? `<section class="wrap" style="padding-bottom:0;">
 </section>
 
 <script type="module">
-  import { loadReputation } from "./js/api.js?v=8";
+  import { loadReputation } from "./js/api.js?v=9";
   import { listingCardHtml, mountHearts } from "./js/cards.js?v=2";
 
   try {

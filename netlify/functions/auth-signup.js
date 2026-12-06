@@ -15,12 +15,15 @@
 // identify them.
 
 //
-// Accounts are 13+ (COPPA). birth_month/birth_year are checked here, never
-// stored: under 13 gets a 403 before anything is written, and a 13+ account
-// is saved with age_checked_at so it's never asked again. See _lib/age.js.
+// Age (COPPA). birth_month/birth_year are checked here and never stored.
+// Under 13 still gets an account, in younger-player mode (_lib/younger.js):
+// no email is kept, the display name is a random "TraderNNNNN" (nothing
+// typed, and their Roblox username stays private), and the account is flagged younger_player. Every account is saved
+// with age_checked_at so it's never asked again. See _lib/age.js.
 
 import { supabaseAdmin, newSessionToken, hashToken, newSecretSalt, hashSecret, json, safeHandler } from "./_lib/supabase.js";
-import { parseBirth, isUnder13, UNDER_13_MESSAGE } from "./_lib/age.js";
+import { parseBirth, isUnder13 } from "./_lib/age.js";
+import { youngerPlayerDisplayName } from "./_lib/younger.js";
 
 async function handlerImpl(event) {
   if (event.httpMethod !== "POST") return json(405, { error: "Method not allowed" });
@@ -31,11 +34,9 @@ async function handlerImpl(event) {
 
   const { email, password, display_name, rbx_username, rbx_user_id, avatar_url, birth_month, birth_year } = body;
 
-  // Age first, before any other check, so nothing about an under-13 visitor
-  // is looked up or stored.
   const birth = parseBirth(birth_month, birth_year);
   if (!birth) return json(400, { error: "Pick your birth month and year" });
-  if (isUnder13(birth)) return json(403, { error: UNDER_13_MESSAGE, code: "under_13" });
+  const younger = isUnder13(birth);
 
   // Password
   if (!password || String(password).length < 8) {
@@ -44,7 +45,7 @@ async function handlerImpl(event) {
 
   // Display name
   const cleanDisplayName = String(display_name || "").trim();
-  if (cleanDisplayName.length < 2 || cleanDisplayName.length > 24) {
+  if (!younger && (cleanDisplayName.length < 2 || cleanDisplayName.length > 24)) {
     return json(400, { error: "Display name must be 2–24 characters" });
   }
 
@@ -54,7 +55,7 @@ async function handlerImpl(event) {
   }
 
   // Email: optional but must be valid if provided
-  const cleanEmail = email ? String(email).trim().toLowerCase() : null;
+  const cleanEmail = !younger && email ? String(email).trim().toLowerCase() : null;
   if (cleanEmail && !/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(cleanEmail)) {
     return json(400, { error: "Enter a valid email address" });
   }
@@ -66,7 +67,9 @@ async function handlerImpl(event) {
     cleanEmail
       ? db.from("profiles").select("id").eq("email", cleanEmail).maybeSingle()
       : Promise.resolve({ data: null }),
-    db.from("profiles").select("id").eq("display_name", cleanDisplayName).maybeSingle(),
+    younger
+      ? Promise.resolve({ data: null })
+      : db.from("profiles").select("id").eq("display_name", cleanDisplayName).maybeSingle(),
     // Ignoring case, same as login (see _lib/profile-lookup.js), so one Roblox
     // account can't end up with two profiles that differ only in capitals.
     db.from("profiles").select("id").eqIgnoreCase("rbx_username", rbx_username).limit(1),
@@ -75,7 +78,7 @@ async function handlerImpl(event) {
   if (emailCheck.data) {
     return json(409, { error: "An account with that email already exists — try logging in instead" });
   }
-  if (nameCheck.data) {
+  if (nameCheck.data && !younger) {
     return json(409, { error: "That display name is taken — try another" });
   }
   if (rbxCheck.data?.length) {
@@ -89,11 +92,12 @@ async function handlerImpl(event) {
       email: cleanEmail,          // null if not provided — column is now nullable
       password_hash: hashSecret(password, salt),
       password_salt: salt,
-      display_name: cleanDisplayName,
+      display_name: younger ? await youngerPlayerDisplayName(db) : cleanDisplayName,
       rbx_username,
       rbx_user_id,
       rbx_avatar_url: avatar_url || null,
       age_checked_at: new Date().toISOString(),
+      younger_player: younger,
     })
     .select()
     .single();
@@ -120,6 +124,7 @@ async function handlerImpl(event) {
       display_name: profile.display_name,
       rbx_username: profile.rbx_username,
       rbx_avatar_url: profile.rbx_avatar_url,
+      younger_player: Boolean(profile.younger_player),
     },
   });
 }

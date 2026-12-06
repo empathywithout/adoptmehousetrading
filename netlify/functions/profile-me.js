@@ -24,6 +24,7 @@ async function handlerImpl(event) {
       is_builder: profile.is_builder || false,
       // false until an account made before the 13+ check answers it once
       age_checked: Boolean(profile.age_checked_at),
+      younger_player: Boolean(profile.younger_player),
     },
   });
 }

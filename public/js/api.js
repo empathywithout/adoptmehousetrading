@@ -26,6 +26,68 @@ export function clearSession() {
   localStorage.removeItem("amht_notifs_cache");
 }
 
+// ── Younger players (under 13) ─────────────────────────────────────────
+// Restricted accounts: they list and trade with the pickers, photos and
+// preset chat, but can't type text other players see. The server enforces
+// this (netlify/functions/_lib/younger.js); these helpers just hide the
+// boxes so nobody types into a field that gets thrown away.
+export const YOUNGER_PLAYER_NOTE =
+  "Players under 13 can list, trade and use trade chat, but can't type their own text on the site. That keeps personal info off it. Your title is filled in from the house.";
+
+export function isYoungerPlayer() {
+  return Boolean(getStoredProfile()?.younger_player);
+}
+
+// The stored profile can be older than the flag (an account answers the
+// age question after signing in), so ask the server once per page.
+let youngerCheck = null;
+export function checkYoungerPlayer() {
+  if (!getToken()) return Promise.resolve(false);
+  if (!youngerCheck) {
+    youngerCheck = api.me()
+      .then(({ profile }) => {
+        const stored = getStoredProfile();
+        if (stored) localStorage.setItem(PROFILE_KEY, JSON.stringify({ ...stored, younger_player: Boolean(profile.younger_player) }));
+        return Boolean(profile.younger_player);
+      })
+      .catch(() => isYoungerPlayer());
+  }
+  return youngerCheck;
+}
+
+// Hide free-text fields for a younger player. `fields` are element ids;
+// each one's <label for> is hidden too. `titleId` gets a stand-in value so
+// the page's own "title is required" check passes (the server sets the real
+// title). The note goes before `noteBefore`.
+export async function applyYoungerPlayerForm({ fields = [], titleId = null, noteBefore = null, note = YOUNGER_PLAYER_NOTE } = {}) {
+  if (!(await checkYoungerPlayer())) return false;
+  if (titleId) {
+    const t = document.getElementById(titleId);
+    if (t) t.value = "Set automatically";
+  }
+  for (const id of [titleId, ...fields].filter(Boolean)) {
+    const el = document.getElementById(id);
+    if (!el) continue;
+    el.hidden = true;
+    el.style.display = "none";
+    // Hints that belong to the field, right before or after it.
+    for (const dir of ["previousElementSibling", "nextElementSibling"]) {
+      let sib = el[dir];
+      while (sib && sib.classList.contains("hint")) { sib.style.display = "none"; sib = sib[dir]; }
+    }
+    document.querySelectorAll(`label[for="${id}"]`).forEach((l) => { l.hidden = true; l.style.display = "none"; });
+  }
+  const anchor = noteBefore && document.getElementById(noteBefore);
+  if (anchor && !document.getElementById("younger-player-note")) {
+    const p = document.createElement("p");
+    p.id = "younger-player-note";
+    p.className = "hint";
+    p.textContent = note;
+    anchor.insertAdjacentElement("beforebegin", p);
+  }
+  return true;
+}
+
 async function request(path, { method = "GET", body, auth = false } = {}) {
   const headers = {};
   if (body) headers["Content-Type"] = "application/json";

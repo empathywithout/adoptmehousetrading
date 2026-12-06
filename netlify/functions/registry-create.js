@@ -21,6 +21,7 @@
 // is the pattern actually present in the data.
 
 import { supabaseAdmin, requireProfile, json, safeHandler, ageCheckResponse } from "./_lib/supabase.js";
+import { isYoungerPlayer, youngerPlayerTitle } from "./_lib/younger.js";
 import { invalidate } from "./_lib/cache.js";
 import { findDuplicate, findRepost, normalizeTitle } from "./_lib/duplicates.js";
 import { fingerprintPhotos, ensureEntryHashes, isComplete } from "./_lib/photo-fingerprint.js";
@@ -80,8 +81,11 @@ async function handlerImpl(event) {
   const { category, title, description, themes, photos, house_id, included_items, build_type } = body;
   const cleanCat = cleanCategory(category);
 
-  if (!title?.trim()) {
-    return json(400, { error: "Give your build a title" });
+  // Younger players don't type a title; it comes from the house or category.
+  const younger = isYoungerPlayer(profile);
+  const finalTitle = younger ? await youngerPlayerTitle(cleanCat, house_id, null) : title;
+  if (!finalTitle?.trim()) {
+    return json(400, { error: younger ? "Pick a house from the list" : "Give your build a title" });
   }
   const cleanPhotos = Array.isArray(photos) ? photos.filter((p) => typeof p === "string" && p.startsWith("http")) : [];
   if (cleanPhotos.length < 1) {
@@ -180,8 +184,8 @@ async function handlerImpl(event) {
     .from("build_registry")
     .insert({
       profile_id: profile.id,
-      title: String(title).slice(0, 120),
-      description: description ? String(description).slice(0, 2000) : null,
+      title: String(finalTitle).slice(0, 120),
+      description: !younger && description ? String(description).slice(0, 2000) : null,
       photos: cleanPhotos,
       themes: cleanThemes,
       included_items: cleanIncludedItems,

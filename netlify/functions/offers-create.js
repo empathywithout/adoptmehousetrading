@@ -3,6 +3,7 @@
 // -> { offer }
 
 import { supabaseAdmin, requireProfile, notify, json, safeHandler, ageCheckResponse } from "./_lib/supabase.js";
+import { isYoungerPlayer, youngerPlayerTitle } from "./_lib/younger.js";
 
 async function handlerImpl(event) {
   if (event.httpMethod !== "POST") {
@@ -23,7 +24,9 @@ async function handlerImpl(event) {
     return json(400, { error: "Invalid JSON body" });
   }
 
-  const { listing_id, items, message } = body;
+  const { listing_id, items } = body;
+  // Younger players pick items only; typed offer messages are dropped.
+  const message = isYoungerPlayer(profile) ? null : body.message;
 
   if (!listing_id) {
     return json(400, { error: "listing_id is required" });

@@ -20,7 +20,7 @@
 // use, so the browser shares one copy of api.js. Bump both when either changes
 // its exports (see the /js/* cache note in netlify.toml).
 
-import { THEME_LABELS, BUILD_CATEGORIES, buildCategory, cardPhoto, avatarImg, sendToSignIn, reputationLine } from "./api.js?v=8";
+import { THEME_LABELS, BUILD_CATEGORIES, buildCategory, cardPhoto, avatarImg, sendToSignIn, reputationLine } from "./api.js?v=9";
 
 export const UNIT_LABELS = { shark: "Shark", frost: "Frost", rp: "Ride Pot" };
 

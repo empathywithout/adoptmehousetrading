@@ -681,8 +681,8 @@ export async function requireProfile(event) {
 
 // ─── Age check (COPPA) ────────────────────────────────────────────────────────
 //
-// Accounts are for players 13 and up. New sign-ups give a birth month and
-// year and are refused under 13 (auth-signup.js). Accounts made before that
+// New sign-ups give a birth month and year (auth-signup.js); under 13 gets a
+// restricted younger-player account (_lib/younger.js). Accounts made before that
 // have age_checked_at = null and are asked once on the profile page
 // (profile-age-check.js). Until they answer, endpoints that publish content
 // or share details with other players return this 403, and the client shows
@@ -714,6 +714,8 @@ export async function forgetProfileSessions(db, profileId) {
 // Builder, withdraw their pending offers, and sign them out everywhere. The
 // rows stay (soft delete) so disputes and trade history still make sense; a
 // parent can ask privacy@ for full deletion.
+// Not used by the age check any more (under 13 gets younger-player mode);
+// kept for closing an account by hand.
 export async function closeProfile(db, profileId, reason) {
   await forgetProfileSessions(db, profileId);
   await db.from("profiles").update({

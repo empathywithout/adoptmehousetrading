@@ -6,6 +6,7 @@
 // -> { listing }
 
 import {  supabaseAdmin, requireProfile, json, safeHandler, ageCheckResponse } from "./_lib/supabase.js";
+import { isYoungerPlayer, youngerPlayerTitle } from "./_lib/younger.js";
 import { invalidate } from "./_lib/cache.js";
 import { validateVideoUrl } from "./_lib/oembed.js";
 import { cleanCategory } from "./_lib/build-categories.js";
@@ -100,8 +101,11 @@ async function handlerImpl(event) {
   if (isHouse && !house_id) {
     return json(400, { error: "house_id is required" });
   }
-  if (!title) {
-    return json(400, { error: "title is required" });
+  // Younger players don't type a title; it comes from the house or category.
+  const younger = isYoungerPlayer(profile);
+  const finalTitle = younger ? await youngerPlayerTitle(cleanCat, cleanHouseId, cleanType) : title;
+  if (!finalTitle) {
+    return json(400, { error: younger ? "Pick a house from the list" : "title is required" });
   }
 
   const cleanLookingFor = Array.isArray(looking_for)
@@ -118,7 +122,7 @@ async function handlerImpl(event) {
     return json(400, { error: minPhotos === 1 ? "At least 1 photo is required" : `At least ${minPhotos} photos are required` });
   }
 
-  const cleanVideoUrl = video_url && /^https?:\/\//.test(video_url) ? String(video_url).slice(0, 500) : null;
+  const cleanVideoUrl = !younger && video_url && /^https?:\/\//.test(video_url) ? String(video_url).slice(0, 500) : null;
   const videoErr = await validateVideoUrl(cleanVideoUrl);
   if (videoErr) return json(400, { error: videoErr });
 
@@ -160,7 +164,7 @@ async function handlerImpl(event) {
       : null;
 
   const cleanThemes = Array.isArray(themes) ? themes.filter((t) => VALID_THEMES.includes(t)) : [];
-  const cleanThemeNote = theme_note ? String(theme_note).slice(0, 100) : null;
+  const cleanThemeNote = !younger && theme_note ? String(theme_note).slice(0, 100) : null;
 
   const db = supabaseAdmin();
 
@@ -197,8 +201,8 @@ async function handlerImpl(event) {
       included_items: cleanIncludedItems,
       themes: cleanThemes,
       theme_note: cleanThemeNote,
-      title: String(title).slice(0, 120),
-      description: description ? String(description).slice(0, 2000) : null,
+      title: String(finalTitle).slice(0, 120),
+      description: !younger && description ? String(description).slice(0, 2000) : null,
       photos: cleanPhotos,
       video_url: cleanVideoUrl,
       looking_for: cleanLookingFor,

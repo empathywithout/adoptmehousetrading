@@ -3,6 +3,7 @@
 // -> { submission }
 
 import { supabaseAdmin, requireProfile, json, safeHandler, ageCheckResponse } from "./_lib/supabase.js";
+import { youngerPlayerBlock } from "./_lib/younger.js";
 
 const VALID_CATEGORIES = ["theme_build", "budget_build", "building_technique", "trading_guide"];
 
@@ -27,6 +28,8 @@ async function handlerImpl(event) {
   }
   const ageBlock = ageCheckResponse(profile);
   if (ageBlock) return ageBlock;
+  const youngerBlock = youngerPlayerBlock(profile);
+  if (youngerBlock) return youngerBlock;
 
   let requestBody;
   try {

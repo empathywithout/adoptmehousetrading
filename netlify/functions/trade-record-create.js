@@ -6,6 +6,7 @@
 // Data Team members only.
 
 import { supabaseAdmin, requireProfile, json, safeHandler, ageCheckResponse } from "./_lib/supabase.js";
+import { youngerPlayerBlock } from "./_lib/younger.js";
 
 const VALID_SOURCES = ["site_confirmed", "own_trade", "witnessed", "reddit", "discord"];
 const VALID_CONFIDENCE = ["high", "medium", "low"];
@@ -40,6 +41,8 @@ async function handlerImpl(event) {
   if (!profile) return json(401, { error: "Not signed in" });
   const ageBlock = ageCheckResponse(profile);
   if (ageBlock) return ageBlock;
+  const youngerBlock = youngerPlayerBlock(profile);
+  if (youngerBlock) return youngerBlock;
   if (!profile.is_data_team_member) return json(403, { error: "Data Team members only" });
 
   let body;

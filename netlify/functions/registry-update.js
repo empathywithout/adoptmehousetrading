@@ -7,6 +7,7 @@
 // of the provenance claim and shouldn't be retroactively changeable.
 
 import { supabaseAdmin, requireProfile, json, safeHandler, ageCheckResponse } from "./_lib/supabase.js";
+import { isYoungerPlayer, youngerPlayerTitle } from "./_lib/younger.js";
 import { invalidate } from "./_lib/cache.js";
 
 const VALID_THEMES = [
@@ -46,7 +47,7 @@ async function handlerImpl(event) {
   const db = supabaseAdmin();
   const { data: existing, error: fetchErr } = await db
     .from("build_registry")
-    .select("id, profile_id, status, photos")
+    .select("id, profile_id, status, photos, category, house_id, title")
     .eq("id", id)
     .single();
 
@@ -60,7 +61,12 @@ async function handlerImpl(event) {
     return json(400, { error: "Only active entries can be edited" });
   }
 
-  if (!title?.trim()) {
+  // Younger players don't type: title from the house/category, text dropped.
+  const younger = isYoungerPlayer(profile);
+  const finalTitle = younger
+    ? (await youngerPlayerTitle(existing.category, existing.house_id, null)) || existing.title
+    : title;
+  if (!finalTitle?.trim()) {
     return json(400, { error: "Give your build a title" });
   }
 
@@ -94,8 +100,8 @@ async function handlerImpl(event) {
   const { data: entry, error } = await db
     .from("build_registry")
     .update({
-      title: String(title).slice(0, 120),
-      description: description ? String(description).slice(0, 2000) : null,
+      title: String(finalTitle).slice(0, 120),
+      description: !younger && description ? String(description).slice(0, 2000) : null,
       photos: cleanPhotos,
       themes: cleanThemes,
       included_items: cleanIncludedItems,

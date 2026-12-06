@@ -51,12 +51,13 @@ create table profiles (
                                        -- portfolio now comes from build_registry (see below)
   builder_themes jsonb not null default '[]',   -- specialties, same tag set as listing themes
 
-  -- 13+ accounts (migration-033). Birth month/year are checked at sign-up
+  -- Age check (migration-033, -034). Birth month/year are checked at sign-up
   -- and never stored; only the outcome is. null age_checked_at = an account
   -- from before the check, asked once on the profile page.
   age_checked_at timestamptz,
-  closed_at timestamptz,               -- set when an existing account answered under 13
-  closed_reason text
+  closed_at timestamptz,               -- account closed by hand (closeProfile)
+  closed_reason text,
+  younger_player boolean not null default false  -- under 13: restricted mode, see _lib/younger.js
 );
 
 -- Sessions: a profile can be signed in on multiple devices/browsers at once.

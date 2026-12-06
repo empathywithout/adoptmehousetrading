@@ -78,7 +78,7 @@
 </footer>
 
 <script type="module">
-  import { api, getStoredProfile, CATEGORY_LABELS, THEME_LABELS, QUICK_REPLIES, buildCategory, loadReputation, reputationHtml, sendToSignIn, setCanonical, avatarImg } from "../js/api.js?v=8";
+  import { api, getStoredProfile, CATEGORY_LABELS, THEME_LABELS, QUICK_REPLIES, buildCategory, loadReputation, reputationHtml, sendToSignIn, setCanonical, avatarImg, applyYoungerPlayerForm } from "../js/api.js?v=9";
   import { heartButtonHtml, heartTallyHtml, mountHearts } from "../js/cards.js?v=2";
   import { mountChatPanel } from "../js/chat.js";
   import { mountItemPicker } from "../js/item-picker.js";
@@ -609,6 +609,12 @@
 
   function initOfferBuilder(listing) {
     const picker = mountItemPicker(document.getElementById("offer-builder"), "");
+    // Under 13: items only, no typed message.
+    applyYoungerPlayerForm({
+      fields: ["offer-message", "offer-quick-replies"],
+      noteBefore: "offer-message",
+      note: "Players under 13 offer with items only. You can use trade chat once your offer is accepted.",
+    });
 
     const quickRepliesEl = document.getElementById("offer-quick-replies");
     const messageBox = document.getElementById("offer-message");

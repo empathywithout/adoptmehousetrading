@@ -186,7 +186,7 @@
 </footer>
 
 <script type="module">
-  import { api, getStoredProfile, THEME_LABELS, CATEGORY_LABELS, buildCategory } from "../js/api.js?v=8";
+  import { api, getStoredProfile, THEME_LABELS, CATEGORY_LABELS, buildCategory, applyYoungerPlayerForm } from "../js/api.js?v=9";
   import { mountItemPicker } from "../js/item-picker.js";
   import { attachUnicodeEditor } from "../js/unicode-editor.js";
   attachUnicodeEditor(document.getElementById('edit-description'));
@@ -275,6 +275,8 @@
     document.getElementById("edit-video").value = listing.video_url || "";
     document.getElementById("edit-bucks").value = listing.bucks_invested ?? "";
     document.getElementById("edit-theme-note").value = listing.theme_note || "";
+    // Under 13: no typed title, description, theme note or video link.
+    applyYoungerPlayerForm({ fields: ["edit-description", "theme-note-field", "edit-video"], titleId: "edit-title", noteBefore: "edit-title" });
 
     // Unit toggle
     activeUnit = listing.value_unit || "shark";

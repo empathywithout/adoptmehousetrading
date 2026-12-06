@@ -10,6 +10,7 @@
 // A human reviews via the admin dashboard — nothing resolves automatically.
 
 import { supabaseAdmin, requireProfile, notify, json, safeHandler, ageCheckResponse } from "./_lib/supabase.js";
+import { youngerPlayerBlock } from "./_lib/younger.js";
 
 const VALID_DISPUTE_TYPES = ["i_am_original", "this_is_speedbuild", "this_is_clone", "other"];
 
@@ -20,6 +21,8 @@ async function handlerImpl(event) {
   if (!profile) return json(401, { error: "Create a profile first" });
   const ageBlock = ageCheckResponse(profile);
   if (ageBlock) return ageBlock;
+  const youngerBlock = youngerPlayerBlock(profile);
+  if (youngerBlock) return youngerBlock;
 
   let body;
   try { body = JSON.parse(event.body || "{}"); }

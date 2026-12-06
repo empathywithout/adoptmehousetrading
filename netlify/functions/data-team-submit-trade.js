@@ -8,6 +8,7 @@
 // rather than blended into one falsely-precise number.
 
 import { supabaseAdmin, requireProfile, json, safeHandler, ageCheckResponse } from "./_lib/supabase.js";
+import { youngerPlayerBlock } from "./_lib/younger.js";
 
 async function handlerImpl(event) {
   if (event.httpMethod !== "POST") {
@@ -20,6 +21,8 @@ async function handlerImpl(event) {
   }
   const ageBlock = ageCheckResponse(profile);
   if (ageBlock) return ageBlock;
+  const youngerBlock = youngerPlayerBlock(profile);
+  if (youngerBlock) return youngerBlock;
   if (!profile.is_data_team_member) {
     return json(403, { error: "Data Team members only" });
   }

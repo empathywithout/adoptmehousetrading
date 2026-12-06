@@ -161,10 +161,12 @@
 </footer>
 
 <script type="module">
-  import { api, getStoredProfile, THEME_LABELS, HOUSE_PLACEHOLDER_ICON, BUILD_CATEGORIES, buildCategory } from "../js/api.js?v=8";
+  import { api, getStoredProfile, THEME_LABELS, HOUSE_PLACEHOLDER_ICON, BUILD_CATEGORIES, buildCategory, applyYoungerPlayerForm } from "../js/api.js?v=9";
   import { mountItemPicker } from "../js/item-picker.js";
 
   const profile = getStoredProfile();
+  // Under 13: no typed title or description; a house build needs a house picked.
+  applyYoungerPlayerForm({ fields: ["description"], titleId: "title", noteBefore: "title" });
   const uploadedPhotos = [];
   let houses = [];
   let selectedHouseId = null;

@@ -7,6 +7,7 @@
 // offers which were made based on those facts.
 
 import { supabaseAdmin, requireProfile, notify, json, safeHandler, ageCheckResponse } from "./_lib/supabase.js";
+import { isYoungerPlayer, youngerPlayerTitle } from "./_lib/younger.js";
 import { invalidate } from "./_lib/cache.js";
 import { validateVideoUrl } from "./_lib/oembed.js";
 
@@ -60,7 +61,7 @@ async function handlerImpl(event) {
   // Verify ownership and that listing is still active
   const { data: existing, error: fetchErr } = await db
     .from("listings")
-    .select("id, profile_id, status, listing_type, photos, title, value_amount, value_unit, looking_for")
+    .select("id, profile_id, status, listing_type, category, house_id, photos, title, value_amount, value_unit, looking_for")
     .eq("id", listing_id)
     .maybeSingle();
 
@@ -78,7 +79,11 @@ async function handlerImpl(event) {
   const cleanBuildType = build_type && VALID_BUILD_TYPES.includes(build_type) ? build_type : undefined;
 
   // Validate
-  const cleanTitle = String(title || "").trim();
+  // Younger players don't type: title from the house/category, text dropped.
+  const younger = isYoungerPlayer(profile);
+  const cleanTitle = younger
+    ? (await youngerPlayerTitle(existing.category, existing.house_id, existing.listing_type)) || existing.title
+    : String(title || "").trim();
   if (cleanTitle.length < 3 || cleanTitle.length > 120) {
     return json(400, { error: "Title must be 3–120 characters" });
   }
@@ -96,10 +101,10 @@ async function handlerImpl(event) {
   const cleanBucksInvested = bucks_invested !== undefined && !isNaN(Number(bucks_invested))
     ? Number(bucks_invested) : null;
   const cleanThemes = Array.isArray(themes) ? themes.filter((t) => VALID_THEMES.includes(t)) : [];
-  const cleanThemeNote = String(theme_note || "").trim().slice(0, 200) || null;
+  const cleanThemeNote = younger ? null : String(theme_note || "").trim().slice(0, 200) || null;
   const cleanLookingFor = Array.isArray(looking_for)
     ? looking_for.filter((c) => VALID_CATEGORIES.includes(c)) : [];
-  const cleanVideoUrl = video_url && /^https?:\/\//.test(String(video_url).trim())
+  const cleanVideoUrl = !younger && video_url && /^https?:\/\//.test(String(video_url).trim())
     ? String(video_url).trim().slice(0, 500) : null;
   const videoErr = await validateVideoUrl(cleanVideoUrl);
   if (videoErr) return json(400, { error: videoErr });
@@ -117,7 +122,7 @@ async function handlerImpl(event) {
     .from("listings")
     .update({
       title: cleanTitle,
-      description: String(description || "").trim().slice(0, 2000) || null,
+      description: younger ? null : String(description || "").trim().slice(0, 2000) || null,
       photos: cleanPhotos,
       value_amount: cleanValueAmount,
       value_unit: cleanValueUnit,
