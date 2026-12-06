@@ -22,6 +22,7 @@
 
   gtag('config', 'G-REW2CFBX6H');
 </script>
+  <script src="/js/ad-age.js?v=1"></script>
   <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-1156955048210674" crossorigin="anonymous"></script>
 </head>
 <body>
@@ -79,6 +80,13 @@
     <h2>Younger players</h2>
     <p>Anyone can browse the site without an account: house values, listings, recent trades, builders and guides. When you sign up we ask for your birth month and year. We don't store your birthday, only whether you're under 13. Accounts made before we asked get the same question once.</p>
     <p>Players under 13 get a younger player account. They can list houses and builds using the house and item pickers and photos, make offers with items, and use trade chat, which only sends preset messages. They can't type anything other players see: no titles or descriptions, no offer messages, no builder profile, no guides and no disputes. They get a random display name, and we don't take an email address from them. Their Roblox username is used to sign in and, like everyone's, is only shown to a trade partner after an offer is accepted.</p>
+    <p>The first time you visit, we ask whether you're 13 or older. That answer only decides which kind of ads you see: if you say you're under 13, close the question, or have a younger player account, you only get ads that aren't personalized. Your answer is saved in your browser and never sent to us. <button type="button" class="btn" id="reset-age-answer" style="margin-left:4px;">Change my answer</button></p>
+    <script>
+      document.getElementById("reset-age-answer").addEventListener("click", function () {
+        try { localStorage.removeItem("amht_age_gate"); } catch (e) {}
+        location.reload();
+      });
+    </script>
     <p>Whatever your age, don't put personal information (your real name, where you live, your school, photos of yourself) anywhere on the site. If a parent or guardian wants to see, change or delete a child's account, or thinks a child has shared personal information here, email <a href="mailto:privacy@adoptmehousetrading.com" style="color:var(--accent);">privacy@adoptmehousetrading.com</a> (no Discord or Reddit account needed) and we'll take care of it.</p>
   </div>
 

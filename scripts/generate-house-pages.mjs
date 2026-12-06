@@ -126,11 +126,12 @@ function siteDataSection(house, stats) {
 // unit). Pages with only shared facts stay ad-free under AdSense's low-value
 // content rules. Emitted as <body data-ad-eligible>; any ad slot added to
 // house pages must check document.body.dataset.adEligible === "true".
-// Every ad unit on this site must also carry data-tag-for-age-treatment="1"
-// on its <ins class="adsbygoogle">: the audience is mixed, under-13 players
-// have (younger-player) accounts, and signed-out visitors aren't age-checked,
-// so all ads are served as child-directed (non-personalized). Google:
-// https://support.google.com/adsense/answer/3248194
+// Ad age treatment is per visitor: public/js/ad-age.js asks "13 or older?"
+// once per browser and serves non-personalized ads to under-13 answers,
+// dismissals and younger-player accounts. Any hand-placed
+// <ins class="adsbygoogle"> must add data-tag-for-age-treatment="1" when
+// window.amhtAdsUnder13 is true. Google:
+// https://support.google.com/adsense/answer/9009582
 // Recomputed every build, so a page qualifies the day the evidence arrives.
 function houseAdEligible(house, stats) {
   const d = stats?.byHouse?.[house.id];
@@ -227,6 +228,7 @@ ${allJsonLd.map(jsonLdScript).join("\n")}
 
   gtag('config', 'G-REW2CFBX6H');
 </script>
+  <script src="/js/ad-age.js?v=1"></script>
   <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-1156955048210674" crossorigin="anonymous"></script>
 </head>
 <body${adEligible === undefined ? "" : ` data-ad-eligible="${adEligible}"`}>
