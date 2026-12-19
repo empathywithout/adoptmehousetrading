@@ -31,11 +31,23 @@
     try { return JSON.parse(localStorage.getItem("amht_profile") || "null"); } catch (e) { return null; }
   }
 
+  // Pages marked noindex (a removed or missing listing, build or builder
+  // gets a 404 + noindex from netlify/edge-functions/detail-pages.js) are
+  // error pages: AdSense doesn't allow ads there, so they stay paused.
+  function isNoindex() {
+    var m = document.querySelector('meta[name="robots"]');
+    return Boolean(m && /noindex/i.test(m.getAttribute("content") || ""));
+  }
+
   function apply(answer) {
     var under13 = answer !== "13plus";
     window.amhtAdsUnder13 = under13;
     if (under13) ads.requestNonPersonalizedAds = 1;
-    ads.pauseAdRequests = 0;
+    var go = function () { if (!isNoindex()) ads.pauseAdRequests = 0; };
+    // The robots tag can come after this script in <head>, so decide once
+    // the document is parsed.
+    if (document.readyState === "loading") document.addEventListener("DOMContentLoaded", go);
+    else go();
   }
 
   var answer = readAnswer();
@@ -45,6 +57,7 @@
 
   function ask() {
     if (document.getElementById("amht-age-gate")) return;
+    if (isNoindex()) return; // no ads on this page, so no need to ask
     var bar = document.createElement("div");
     bar.id = "amht-age-gate";
     bar.setAttribute("role", "dialog");

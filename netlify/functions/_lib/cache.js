@@ -3,6 +3,7 @@
 // Falls back gracefully if Redis is unavailable — never blocks a request.
 
 import { Redis } from "@upstash/redis";
+import { gzipSync, gunzipSync } from "node:zlib";
 
 let _redis = null;
 
@@ -13,6 +14,24 @@ function getRedis() {
   if (!url || !token) return null;
   _redis = new Redis({ url, token });
   return _redis;
+}
+
+// Cached response bodies are stored gzipped + base64 with a "gz1:" prefix.
+// listings-list returns every active listing (~1,900 light rows) in one
+// body, read back on every Browse/home visit; stored as plain JSON that
+// blew through Upstash's 10 GB/month free bandwidth (Dec 2026 suspension).
+// Listing JSON is repetitive, so gzip cuts each read to a fraction.
+// Plain-JSON entries written before this change still read fine.
+const GZ_PREFIX = "gz1:";
+function packBody(body) {
+  return GZ_PREFIX + gzipSync(Buffer.from(body, "utf8")).toString("base64");
+}
+function unpackBody(stored) {
+  if (typeof stored === "string" && stored.startsWith(GZ_PREFIX)) {
+    return gunzipSync(Buffer.from(stored.slice(GZ_PREFIX.length), "base64")).toString("utf8");
+  }
+  // Legacy entry: Upstash auto-parses JSON, so re-stringify objects.
+  return typeof stored === "string" ? stored : JSON.stringify(stored);
 }
 
 // Wrap a handler with cache-aside logic.
@@ -31,7 +50,7 @@ export async function withCache(keyFn, ttl, computeFn, event) {
         return {
           statusCode: 200,
           headers: { "Content-Type": "application/json", "X-Cache": "HIT" },
-          body: typeof cached === "string" ? cached : JSON.stringify(cached),
+          body: unpackBody(cached),
         };
       }
     } catch (err) {
@@ -43,7 +62,7 @@ export async function withCache(keyFn, ttl, computeFn, event) {
 
   if (redis && response.statusCode === 200) {
     try {
-      await redis.set(key, response.body, { ex: ttl });
+      await redis.set(key, packBody(response.body), { ex: ttl });
     } catch (err) {
       console.warn("Cache write failed (non-fatal):", err.message);
     }
