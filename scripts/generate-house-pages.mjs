@@ -758,7 +758,7 @@ function askStatsSection(house, stats) {
   return `
   <div class="content-section">
     <h2>What people are asking for the ${escapeHtml(house.name)} on this site</h2>
-    <p>These are asking prices from live listings, set by the players who posted them. They are not confirmed trade values, and a build's decorations and theme change what someone asks. Shark, Frost and Ride Pot are listed separately because there is no fixed rate between them.</p>
+    <p>These are asking prices from live listings, set by the players who posted them. They are not confirmed trade values, and a build's decorations and theme change what someone asks. Joke prices far outside the usual range are left out. Shark, Frost and Ride Pot are listed separately because there is no fixed rate between them.</p>
     <table class="rp-table">
       <thead><tr><th>Unit</th><th>Listings</th><th>Lowest</th><th>Middle</th><th>Highest</th></tr></thead>
       <tbody>${rows}</tbody>

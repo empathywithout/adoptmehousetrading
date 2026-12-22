@@ -31,6 +31,24 @@ const TOP_WANTED_HOUSES = 5;
 const MIN_WANTED_FOR_BADGE = 5;
 const RECENT_TRADE_DAYS = 90;
 
+// Players post joke prices (0, 3333333, 14101414101 Shark), and one of those
+// makes a "lowest to highest" range meaningless. The median barely moves for
+// a few of them, so anything more than JOKE_ASK_FACTOR times above or below
+// it is dropped, along with zero and negative asks.
+const JOKE_ASK_FACTOR = 10;
+export function summarizeAsks(vals) {
+  const mid = (v) => {
+    const m = Math.floor(v.length / 2);
+    return v.length % 2 ? v[m] : (v[m - 1] + v[m]) / 2;
+  };
+  const real = vals.filter((v) => v > 0).sort((x, y) => x - y);
+  if (!real.length) return null;
+  const center = mid(real);
+  const v = real.filter((x) => x <= center * JOKE_ASK_FACTOR && x >= center / JOKE_ASK_FACTOR);
+  if (v.length < MIN_ASKS_FOR_RANGE) return null;
+  return { n: v.length, min: v[0], median: mid(v), max: v[v.length - 1] };
+}
+
 export function emptyStats() {
   return { byHouse: {}, browse: null, recentTrades: [], ok: false, reason: "not loaded" };
 }
@@ -223,13 +241,8 @@ export async function loadHouseStats() {
     // units are left out and the page just does not show the table.
     for (const d of Object.values(byHouse)) {
       d.askStats = Object.entries(d.asks)
-        .filter(([, vals]) => vals.length >= MIN_ASKS_FOR_RANGE)
-        .map(([unit, vals]) => {
-          const v = [...vals].sort((x, y) => x - y);
-          const mid = Math.floor(v.length / 2);
-          const median = v.length % 2 ? v[mid] : (v[mid - 1] + v[mid]) / 2;
-          return { unit, n: v.length, min: v[0], median, max: v[v.length - 1] };
-        })
+        .map(([unit, vals]) => ({ unit, ...summarizeAsks(vals) }))
+        .filter((a) => a.n)
         .sort((x, y) => y.n - x.n);
       delete d.asks;
     }

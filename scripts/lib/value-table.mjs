@@ -74,7 +74,7 @@ export function valueTableHtml(houses, stats, { asOf }) {
   @media (max-width:640px) { .vt { font-size:13px; } .vt th, .vt td { padding:9px 8px; overflow-wrap:anywhere; } .vt thead th { white-space:normal; overflow-wrap:normal; } }
   </style>
   <h2 style="margin:20px 0 6px;">What houses are trading for</h2>
-  <p class="hint" style="margin-bottom:12px;">Asking prices come from live listings here. Last trade is what a house actually went for, confirmed by both players, from ${totalTrades} verified ${totalTrades === 1 ? "trade" : "trades"}. The build inside changes the price a lot, so use these as a starting point. As of ${escapeHtml(asOf)}.</p>
+  <p class="hint" style="margin-bottom:12px;">Asking prices come from live listings here, with joke prices left out. Last trade is what a house actually went for, confirmed by both players, from ${totalTrades} verified ${totalTrades === 1 ? "trade" : "trades"}. The build inside changes the price a lot, so use these as a starting point. As of ${escapeHtml(asOf)}.</p>
   <div class="vt-wrap"><table class="vt">
     <thead><tr><th scope="col">House</th><th scope="col">Middle asking price</th><th scope="col">Last verified trade</th></tr></thead>
     <tbody>
