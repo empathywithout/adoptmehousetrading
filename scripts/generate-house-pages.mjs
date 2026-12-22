@@ -8,6 +8,7 @@
 import { readFileSync, writeFileSync, mkdirSync, existsSync } from "fs";
 import path from "path";
 import { loadHouseStats } from "./lib/house-stats.mjs";
+import { valueTableHtml } from "./lib/value-table.mjs";
 import { injectSnapshots } from "./lib/page-snapshots.mjs";
 import { listingCardHtml, tradeCardHtml } from "./lib/cards.mjs";
 
@@ -565,7 +566,8 @@ ${news ? `<section class="wrap" style="padding-bottom:0;">
 
 // ---------- Browse page ----------
 
-function buildBrowsePage() {
+function buildBrowsePage(stats) {
+  const valueTable = valueTableHtml(houses, stats, { asOf: DATA_AS_OF });
   const body = `
 <style>
 .values-search-bar { display:flex; gap:10px; margin-bottom:16px; flex-wrap:wrap; align-items:center; }
@@ -591,11 +593,13 @@ function buildBrowsePage() {
 </style>
 <section class="wrap">
   <div class="section-head" style="margin-top:40px;">
-    <h1>All Adopt Me Houses (${houses.length})</h1>
+    <h1>Adopt Me House Values</h1>
     <a href="../listings/index.html">Looking to trade? Browse live listings →</a>
   </div>
-  <p class="hint" style="margin-bottom:8px;">Every house in Adopt Me, with availability status and trade notes. Click any house for how to get it, what it looks like, and how trading it works.</p>
-  <p class="hint" style="margin-bottom:16px;font-size:13px;">Note: house values in Adopt Me are <strong>build-specific</strong> — the same house type can trade for very different amounts depending on decoration quality and theme. <a href="../guides/index.html" style="color:var(--accent);">Read our trading guides</a> to understand how to evaluate a house's real trade value. &nbsp;<span style="display:inline-flex;gap:6px;align-items:center;flex-wrap:wrap;"><span class="avail-tag obtainable" style="position:static;">Obtainable</span> = buyable now &nbsp; <span class="avail-tag robux" style="position:static;">Robux</span> = paid gamepass &nbsp; <span class="avail-tag limited" style="position:static;">Limited</span> = trade only</span></p>
+  <p style="margin:0 0 8px;color:var(--ink-soft);line-height:1.6;">Adopt Me doesn't set trade values for houses, so ${valueTable ? "this page shows what players here are really asking and trading" : "check live listings and verified trades to see what players really pay"}. Below that is every house in the game, with its Bucks price and whether you can still buy it.</p>
+  ${valueTable}
+  <h2 style="margin:36px 0 6px;">All ${houses.length} Adopt Me houses</h2>
+  <p class="hint" style="margin-bottom:16px;font-size:13px;">Pick a house to see how to get it, what it looks like and its live listings. The same house can trade for very different amounts depending on the build. New to this? Read <a href="../guides/how-to-trade-houses.html" style="color:var(--accent);">how to trade houses</a>.</p>
   <div class="values-search-bar">
     <input type="search" id="house-search" placeholder="Search houses..." aria-label="Search houses">
     <select id="house-sort" style="padding:10px 14px;border:1.5px solid var(--line);border-radius:10px;font-size:14px;background:var(--surface);color:var(--ink);cursor:pointer;font-family:var(--font-body);font-weight:600;">
@@ -680,8 +684,8 @@ function buildBrowsePage() {
 </script>`;
 
   return layout({
-    title: `Adopt Me House Values: All ${houses.length} Houses, Prices and Trade Status`,
-    description: `All ${houses.length} Adopt Me houses with Bucks and Robux prices, release dates, floors and trade status. See which houses you can still buy and which are trade-only.`,
+    title: `Adopt Me House Values (${new Date().getFullYear()}): Real Trades and Asking Prices`,
+    description: `See what Adopt Me houses really trade for: asking prices from live listings and trades confirmed by both players, plus Bucks prices for all ${houses.length} houses.`,
     path: "houses/index",
     depth: 1,
     jsonLd: [breadcrumbJsonLd([{ name: "Home", path: "" }, { name: "Values", path: "houses/index.html" }])],
@@ -1034,7 +1038,7 @@ async function main() {
 
   writeFileSync(path.join(process.cwd(), "public", "index.html"), buildHomepage(stats));
   writeFileSync(path.join(process.cwd(), "public", "house-news.html"), buildNewsPage());
-  writeFileSync(path.join(OUT_HOUSES_DIR, "index.html"), buildBrowsePage());
+  writeFileSync(path.join(OUT_HOUSES_DIR, "index.html"), buildBrowsePage(stats));
 
   let enriched = 0;
   for (const house of houses) {

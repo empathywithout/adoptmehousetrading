@@ -41,6 +41,11 @@
     <priority>0.6</priority>
   </url>
   <url>
+    <loc>https://adoptmehousetrading.com/guides/adopt-me-house-trading-server.html</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
     <loc>https://adoptmehousetrading.com/guides/expandable-houses.html</loc>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>

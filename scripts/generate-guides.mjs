@@ -83,8 +83,10 @@ function buildGuide({ file, title, description, h1, pill, sections, ctaTitle, ct
   swap(/<span class="current">[\s\S]*?<\/span>/, `<span class="current">${esc(h1)}</span>`, "breadcrumb");
   swap(/<span class="pill"[^>]*>[\s\S]*?<\/span>/, `<span class="pill" style="margin-bottom:12px;display:inline-block;">${esc(pill)}</span>`, "pill");
   { const re = /(<h1 style="[^"]*">)[\s\S]*?(<\/h1>)/; if (!re.test(h)) throw new Error("guide template changed: could not find h1"); h = h.replace(re, (_, open, close) => `${open}${esc(h1)}${close}`); }
-  swap(/<span>Updated October 2026<\/span>/, `<span>Updated October 2026</span>`, "date");
+  swap(/<span>Updated [A-Z][a-z]+ \d{4}<\/span>/, `<span>Updated October 2026</span>`, "date");
   swap(/<span>\d+ min read<\/span>/, `<span>${minutes} min read</span>`, "read time");
+  // The short answer at the top belongs to the trading guide only.
+  swap(/<!-- quick-answer -->[\s\S]*?<!-- \/quick-answer -->\s*/, "", "quick answer");
   swap(/<div class="guide-toc">[\s\S]*?<\/div><!-- \/\.guide-body -->/, `${toc}\n\n    <div class="guide-body">\n\n      ${bodyHtml}\n\n      <p class="hint">${sourcesNote} Checked ${CHECKED}. The game can change these, so check in game before you plan a trade around them.</p>\n\n    </div><!-- /.guide-body -->`, "body");
   swap(/<div class="guide-cta">[\s\S]*?<\/div>(?=\s*<div style="margin-top:48px)/, `<div class="guide-cta">
       <h3>${esc(ctaTitle)}</h3>

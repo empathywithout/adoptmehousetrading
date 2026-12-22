@@ -178,7 +178,7 @@ async function renderEntry(origin, id) {
   const summary = `${e.title} is a ${kind} registered by ${by} in the Adopt Me Build Registry on ${dateText(e.created_at)}${hearts ? `, with ${hearts} heart${hearts === 1 ? "" : "s"}` : ""}.`;
 
   const body = `
-    <nav class="breadcrumb"><a href="/registry/${isHouse ? "" : `?category=${cat.key}`}">Build Registry</a> &nbsp;/&nbsp; <span class="current">${esc(e.title)}</span></nav>
+    <nav class="breadcrumb"><a href="/registry/index.html${isHouse ? "" : `?category=${cat.key}`}">Build Registry</a> &nbsp;/&nbsp; <span class="current">${esc(e.title)}</span></nav>
     <article>
       <h1 style="margin:6px 0 8px;">${esc(e.title)}</h1>
       <p class="hint">Registered ${esc(dateText(e.created_at))} by ${esc(by)}${status ? ` · ${esc(status)}` : ""}</p>
@@ -216,7 +216,7 @@ async function renderBuilder(origin, id) {
   const summary = `${b.display_name} builds in Adopt Me${styles.length ? `, specialising in ${styles.slice(0, 4).join(", ").toLowerCase()}` : ""}. ${count} registered build${count === 1 ? "" : "s"}${hearts ? ` and ${hearts} heart${hearts === 1 ? "" : "s"}` : ""}. ${open ? "Open for commissions." : "Commissions currently closed."}`;
 
   const body = `
-    <nav class="breadcrumb"><a href="/commissions/">Find a Builder</a> &nbsp;/&nbsp; <span class="current">${esc(b.display_name)}</span></nav>
+    <nav class="breadcrumb"><a href="/commissions/index.html">Find a Builder</a> &nbsp;/&nbsp; <span class="current">${esc(b.display_name)}</span></nav>
     <article>
       <h1 style="margin:6px 0 8px;">${esc(b.display_name)}</h1>
       <p class="hint">Adopt Me builder · ${open ? "Open for commissions" : "Commissions closed"}</p>
