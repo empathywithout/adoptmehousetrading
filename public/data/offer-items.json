@@ -11537,7 +11537,10 @@
     "source": "Fossil Isle Excavation",
     "image": "/images/toys/Ammonite-Frisbee-Uncommon-from-Fossil-Isle-Excavation.png",
     "value": null,
-    "valueUnit": null
+    "valueUnit": null,
+    "aliases": [
+      "Ammonite Flying Disc"
+    ]
   },
   {
     "id": "anchor-balloon",
@@ -12207,7 +12210,10 @@
     "source": "Desert Weather Map",
     "image": "/images/toys/Cactus-Friend-Uncommon-from-Desert-Weather-Map.png",
     "value": null,
-    "valueUnit": null
+    "valueUnit": null,
+    "aliases": [
+      "Cactus Friend Plushie"
+    ]
   },
   {
     "id": "cactus-grappling-hook",
@@ -12777,7 +12783,10 @@
     "source": "Christmas 2019",
     "image": "/images/toys/Christmas-Star-Frisbee-Uncommon-from-Christmas-2019.png",
     "value": null,
-    "valueUnit": null
+    "valueUnit": null,
+    "aliases": [
+      "Christmas Star Flying Disc"
+    ]
   },
   {
     "id": "cinnamon-bun-throw-toy",
@@ -12917,7 +12926,10 @@
     "source": "Gifts",
     "image": "/images/toys/Cookie-Frisbee-Uncommon-from-Gifts.png",
     "value": null,
-    "valueUnit": null
+    "valueUnit": null,
+    "aliases": [
+      "Cookie Flying Disc"
+    ]
   },
   {
     "id": "cookie-plate-propeller",
@@ -12947,7 +12959,10 @@
     "source": "Pet Shop",
     "image": "/images/toys/Cool-Frisbee-Uncommon-from-Pet-Shop.png",
     "value": null,
-    "valueUnit": null
+    "valueUnit": null,
+    "aliases": [
+      "Cool Flying Disc"
+    ]
   },
   {
     "id": "cork-gun-grapple",
@@ -13067,7 +13082,10 @@
     "source": "Gifts",
     "image": "/images/toys/Crown-Frisbee-Rare-from-Gifts.png",
     "value": null,
-    "valueUnit": null
+    "valueUnit": null,
+    "aliases": [
+      "Crown Flying Disc"
+    ]
   },
   {
     "id": "crystal-ball-rattle",
@@ -13257,7 +13275,10 @@
     "source": "Gifts",
     "image": "/images/toys/Dog-Food-Frisbee-Common-from-Gifts.png",
     "value": null,
-    "valueUnit": null
+    "valueUnit": null,
+    "aliases": [
+      "Dog Food Flying Disc"
+    ]
   },
   {
     "id": "dog-leash",
@@ -13287,7 +13308,10 @@
     "source": "Lunar New Year Gift Boxes",
     "image": "/images/toys/Doltokki-Kite-Rare-from-Lunar-New-Year-Gift-Boxes.png",
     "value": null,
-    "valueUnit": null
+    "valueUnit": null,
+    "aliases": [
+      "Daltokki Kite"
+    ]
   },
   {
     "id": "donut-frisbee",
@@ -13297,7 +13321,10 @@
     "source": "Gifts",
     "image": "/images/toys/Donut-Frisbee-Rare-from-Gifts.png",
     "value": null,
-    "valueUnit": null
+    "valueUnit": null,
+    "aliases": [
+      "Donut Flying Disc"
+    ]
   },
   {
     "id": "donut-rattle",
@@ -13337,7 +13364,10 @@
     "source": "Winter 2024",
     "image": "/images/toys/Drone-Balloon-Ultra-Rare-from-Winter-2024.png",
     "value": null,
-    "valueUnit": null
+    "valueUnit": null,
+    "aliases": [
+      "Drone Toy"
+    ]
   },
   {
     "id": "drone-propeller",
@@ -13937,7 +13967,10 @@
     "source": "Spring Festival 2020",
     "image": "/images/toys/Flower-Frisbee-Uncommon-from-Spring-Festival-2020.png",
     "value": null,
-    "valueUnit": null
+    "valueUnit": null,
+    "aliases": [
+      "Flower Flying Disc"
+    ]
   },
   {
     "id": "flower-mirror-chew-toy",
@@ -14007,7 +14040,10 @@
     "source": "Pet Shop",
     "image": "/images/toys/Football-Pet-Toy-Rare-from-Pet-Shop.png",
     "value": null,
-    "valueUnit": null
+    "valueUnit": null,
+    "aliases": [
+      "Football Throw Toy"
+    ]
   },
   {
     "id": "fortune-wheel-flying-disc",
@@ -14037,7 +14073,10 @@
     "source": "Pet Shop",
     "image": "/images/toys/Frisbee-Uncommon-from-Pet-Shop.png",
     "value": null,
-    "valueUnit": null
+    "valueUnit": null,
+    "aliases": [
+      "Flying Disc"
+    ]
   },
   {
     "id": "frog-in-a-pitcher-leash",
@@ -14117,7 +14156,10 @@
     "source": "Pet Shop",
     "image": "/images/toys/Fun-Frisbee-Uncommon-from-Pet-Shop.png",
     "value": null,
-    "valueUnit": null
+    "valueUnit": null,
+    "aliases": [
+      "Fun Flying Disc"
+    ]
   },
   {
     "id": "futuristic-grapple",
@@ -14637,7 +14679,10 @@
     "source": "Halloween 2021",
     "image": "/images/toys/Halloween-Orange-Pumpkin-Voodoo-Doll-Rare-from-Halloween-2021.png",
     "value": null,
-    "valueUnit": null
+    "valueUnit": null,
+    "aliases": [
+      "Halloween Orange Pumpkin DIY Doll"
+    ]
   },
   {
     "id": "halloween-slime-mega-neon-paint",
@@ -14897,7 +14942,10 @@
     "source": "Monkey Fairground",
     "image": "/images/toys/Hypnotic-Frisbee-Uncommon-from-Monkey-Fairground.png",
     "value": null,
-    "valueUnit": null
+    "valueUnit": null,
+    "aliases": [
+      "Hypnotic Flying Disc"
+    ]
   },
   {
     "id": "ice-club-rattle",
@@ -15927,7 +15975,10 @@
     "source": "Halloween 2025",
     "image": "/images/toys/Noob-Voodoo-Doll-Chew-Toy-Ultra-Rare-from-Halloween-2025.png",
     "value": null,
-    "valueUnit": null
+    "valueUnit": null,
+    "aliases": [
+      "Noob Doll DIY Chew Toy"
+    ]
   },
   {
     "id": "noodle-cup-throw-toy",
@@ -16087,7 +16138,10 @@
     "source": "Gifts",
     "image": "/images/toys/Panda-Frisbee-Uncommon-from-Gifts.png",
     "value": null,
-    "valueUnit": null
+    "valueUnit": null,
+    "aliases": [
+      "Panda Flying Disc"
+    ]
   },
   {
     "id": "panda-pal",
@@ -18547,7 +18601,10 @@
     "source": "Gifts",
     "image": "/images/toys/Water-Soaking-Grappling-Hook-Rare-from-Gifts.png",
     "value": null,
-    "valueUnit": null
+    "valueUnit": null,
+    "aliases": [
+      "Water Soaker Grappling Hook"
+    ]
   },
   {
     "id": "water-wings",
@@ -18737,7 +18794,10 @@
     "source": "Christmas 2019",
     "image": "/images/toys/Wreath-Frisbee-Rare-from-Christmas-2019.png",
     "value": null,
-    "valueUnit": null
+    "valueUnit": null,
+    "aliases": [
+      "Wreath Flying Disc"
+    ]
   },
   {
     "id": "wrench-chew-toy",
@@ -18837,7 +18897,10 @@
     "source": "Hat Shop",
     "image": "/images/pet_wear/1st-Place-Ribbon-Uncommon-from-Hat-Shop.png",
     "value": null,
-    "valueUnit": null
+    "valueUnit": null,
+    "aliases": [
+      "#1 Ribbon"
+    ]
   },
   {
     "id": "2022-birthday-5-badge",
@@ -22677,7 +22740,10 @@
     "source": "Accessory Chest",
     "image": "/images/pet_wear/Fun-Collared-Cape-Rare-from-Accessory-Chest.png",
     "value": null,
-    "valueUnit": null
+    "valueUnit": null,
+    "aliases": [
+      "Fur Collared Cape"
+    ]
   },
   {
     "id": "funky-disco-boots",
@@ -24437,7 +24503,10 @@
     "source": "Hat Shop",
     "image": "/images/pet_wear/LGBTQ-Pin-Common-from-Hat-Shop.png",
     "value": null,
-    "valueUnit": null
+    "valueUnit": null,
+    "aliases": [
+      "LGBTQ Pride Pin"
+    ]
   },
   {
     "id": "life-preserver",
@@ -25947,7 +26016,10 @@
     "source": "Rain Weather Update",
     "image": "/images/pet_wear/Rainy-Cloud-Earrings-Common-from-Rain-Weather-Update.png",
     "value": null,
-    "valueUnit": null
+    "valueUnit": null,
+    "aliases": [
+      "Rainy Clouds Earrings"
+    ]
   },
   {
     "id": "rake-wings",
@@ -26457,7 +26529,10 @@
     "source": "Accessory Chest",
     "image": "/images/pet_wear/Safety-Pin-Beannie-Uncommon-from-Accessory-Chest.png",
     "value": null,
-    "valueUnit": null
+    "valueUnit": null,
+    "aliases": [
+      "Safety Pin Beanie"
+    ]
   },
   {
     "id": "safety-scissors",
@@ -26607,7 +26682,10 @@
     "source": "Summer Festival 2025",
     "image": "/images/pet_wear/Sea-Monster-Friend-Rare-from-Summer-Festival-2025.png",
     "value": null,
-    "valueUnit": null
+    "valueUnit": null,
+    "aliases": [
+      "Sea Monster Friend Hat"
+    ]
   },
   {
     "id": "secret-agent-tie",

@@ -7,7 +7,10 @@
     "source": "Hat Shop",
     "image": "/images/pet_wear/1st-Place-Ribbon-Uncommon-from-Hat-Shop.png",
     "value": null,
-    "valueUnit": null
+    "valueUnit": null,
+    "aliases": [
+      "#1 Ribbon"
+    ]
   },
   {
     "id": "2022-birthday-5-badge",
@@ -3847,7 +3850,10 @@
     "source": "Accessory Chest",
     "image": "/images/pet_wear/Fun-Collared-Cape-Rare-from-Accessory-Chest.png",
     "value": null,
-    "valueUnit": null
+    "valueUnit": null,
+    "aliases": [
+      "Fur Collared Cape"
+    ]
   },
   {
     "id": "funky-disco-boots",
@@ -5607,7 +5613,10 @@
     "source": "Hat Shop",
     "image": "/images/pet_wear/LGBTQ-Pin-Common-from-Hat-Shop.png",
     "value": null,
-    "valueUnit": null
+    "valueUnit": null,
+    "aliases": [
+      "LGBTQ Pride Pin"
+    ]
   },
   {
     "id": "life-preserver",
@@ -7117,7 +7126,10 @@
     "source": "Rain Weather Update",
     "image": "/images/pet_wear/Rainy-Cloud-Earrings-Common-from-Rain-Weather-Update.png",
     "value": null,
-    "valueUnit": null
+    "valueUnit": null,
+    "aliases": [
+      "Rainy Clouds Earrings"
+    ]
   },
   {
     "id": "rake-wings",
@@ -7627,7 +7639,10 @@
     "source": "Accessory Chest",
     "image": "/images/pet_wear/Safety-Pin-Beannie-Uncommon-from-Accessory-Chest.png",
     "value": null,
-    "valueUnit": null
+    "valueUnit": null,
+    "aliases": [
+      "Safety Pin Beanie"
+    ]
   },
   {
     "id": "safety-scissors",
@@ -7777,7 +7792,10 @@
     "source": "Summer Festival 2025",
     "image": "/images/pet_wear/Sea-Monster-Friend-Rare-from-Summer-Festival-2025.png",
     "value": null,
-    "valueUnit": null
+    "valueUnit": null,
+    "aliases": [
+      "Sea Monster Friend Hat"
+    ]
   },
   {
     "id": "secret-agent-tie",

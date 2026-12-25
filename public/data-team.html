@@ -499,7 +499,7 @@ function setupSide(s) {
       items = (offerItemsCatalog || []).filter(it => it.category === cat);
     }
 
-    if (q) items = items.filter(it => it.name.toLowerCase().includes(q));
+    if (q) items = items.filter(it => [it.name, ...(it.aliases || [])].some(n => n.toLowerCase().includes(q)));
 
     const RARITY_ORDER = { Legendary: 0, Rare: 1, Uncommon: 2, Common: 3 };
     items = [...items].sort((a, b) => {

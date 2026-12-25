@@ -7,6 +7,7 @@
 
 import { readdirSync, writeFileSync, readFileSync, mkdirSync, existsSync } from "fs";
 import path from "path";
+import { ITEM_ALIASES } from "./lib/item-aliases.mjs";
 
 const IMAGES_ROOT = path.join(process.cwd(), "public", "images");
 const DATA_DIR = path.join(process.cwd(), "data");
@@ -116,6 +117,13 @@ function parseCategory(categoryKey) {
         }
       }
     }
+  }
+
+  // Other names players may search for (see lib/item-aliases.mjs)
+  const itemsById = Object.fromEntries(items.map((i) => [i.id, i]));
+  for (const [id, aliases] of Object.entries(ITEM_ALIASES[categoryKey] || {})) {
+    if (itemsById[id]) itemsById[id].aliases = aliases;
+    else console.warn(`WARNING [${categoryKey}]: alias for unknown item "${id}"`);
   }
 
   return items;

@@ -18,6 +18,16 @@ export const PET_CATEGORY = "adopt_me_pets";
 export const VARIANT_LABELS = { regular: "Regular", neon: "Neon", mega_neon: "Mega Neon" };
 export const POTION_LABELS = { none: "No Potion", ride: "Ride", fly: "Fly", fly_ride: "Fly + Ride" };
 
+// Matches an item by our name or by its current official name (it.aliases).
+// Returns null for no match, else { alias } where alias is set only when the
+// official name is what matched, so the tile can show the name they typed.
+export function matchItem(it, search) {
+  const q = search.trim().toLowerCase();
+  if (it.name.toLowerCase().includes(q)) return { alias: null };
+  const alias = (it.aliases || []).find((a) => a.toLowerCase().includes(q));
+  return alias ? { alias } : null;
+}
+
 export function mountItemPicker(container, prefix = "") {
   const categories = Object.keys(CATEGORY_LABELS);
   const catalogsByCategory = {};
@@ -78,14 +88,15 @@ export function mountItemPicker(container, prefix = "") {
   }
 
   function renderResults() {
-    const search = el("item-search").value.toLowerCase();
+    const search = el("item-search").value;
     const items = (catalogsByCategory[activeCategory] || [])
-      .filter((it) => it.name.toLowerCase().includes(search))
+      .filter((it) => matchItem(it, search))
       .slice(0, 60);
 
     el("item-results").innerHTML = items
       .map((it) => {
         const existing = findSelected(it.id, it.category);
+        const { alias } = matchItem(it, search);
         const valueRanges = findValueRanges({ ...it, variant: null, potion: null });
         const valueHtml = valueRanges
           .map((v) => {
@@ -101,7 +112,7 @@ export function mountItemPicker(container, prefix = "") {
                         ? `<span class="result-qty-badge" data-remove-one="${it.id}" data-remove-cat="${it.category}" title="Click to remove one">${existing.qty}<span class="badge-x">×</span></span>`
                         : ""
                     }
-                    <img src="${it.image}" alt="" loading="lazy">${escapeHtml(it.name)}
+                    <img src="${it.image}" alt="" loading="lazy">${escapeHtml(it.name)}${alias ? `<small style="display:block;color:var(--muted)">aka ${escapeHtml(alias)}</small>` : ""}
                     ${valueHtml}
                   </div>`;
       })
@@ -123,7 +134,9 @@ export function mountItemPicker(container, prefix = "") {
         } else if (existing) {
           existing.qty = Math.min(MAX_QTY, existing.qty + 1);
         } else {
-          const entry = { ...item, qty: 1 };
+          // aliases only exist for searching, so keep them out of saved offers
+          const { aliases, ...picked } = item;
+          const entry = { ...picked, qty: 1 };
           if (item.category === PET_CATEGORY) {
             entry.variant = "regular";
             entry.potion = "none";
