@@ -9555,7 +9555,7 @@
     "name": "Ghoul Mobile",
     "rarity": "Rare",
     "source": "Halloween 2026",
-    "image": "/images/vehicles/Ghoul-Mobile-Rare-from-Halloween-2026.svg",
+    "image": "/images/vehicles/Ghoul-Mobile-Rare-from-Halloween-2026.png",
     "value": null,
     "valueUnit": null
   },
@@ -9635,7 +9635,7 @@
     "name": "Glyptodon Van",
     "rarity": "Ultra Rare",
     "source": "Summer Camp 2026",
-    "image": "/images/vehicles/Glyptodon-Van-Ultra-Rare-from-Summer-Camp-2026.svg",
+    "image": "/images/vehicles/Glyptodon-Van-Ultra-Rare-from-Summer-Camp-2026.png",
     "value": null,
     "valueUnit": null
   },
@@ -10755,7 +10755,7 @@
     "name": "Ruddy Duck Waddler",
     "rarity": "Ultra Rare",
     "source": "Summer Camp 2026",
-    "image": "/images/vehicles/Ruddy-Duck-Waddler-Ultra-Rare-from-Summer-Camp-2026.svg",
+    "image": "/images/vehicles/Ruddy-Duck-Waddler-Ultra-Rare-from-Summer-Camp-2026.png",
     "value": null,
     "valueUnit": null
   },
@@ -16535,7 +16535,7 @@
     "name": "Prop Whip",
     "rarity": "Uncommon",
     "source": "Halloween 2026",
-    "image": "/images/toys/Prop-Whip-Uncommon-from-Halloween-2026.svg",
+    "image": "/images/toys/Prop-Whip-Uncommon-from-Halloween-2026.png",
     "value": null,
     "valueUnit": null
   },
@@ -18930,6 +18930,36 @@
     "valueUnit": null
   },
   {
+    "id": "2d-backpack",
+    "category": "pet_wear",
+    "name": "2D Backpack",
+    "rarity": "Ultra Rare",
+    "source": "2D Box",
+    "image": "/images/pet_wear/2D-Backpack-Ultra-Rare-from-2D-Box.png",
+    "value": null,
+    "valueUnit": null
+  },
+  {
+    "id": "2d-bowtie",
+    "category": "pet_wear",
+    "name": "2D Bowtie",
+    "rarity": "Rare",
+    "source": "2D Box",
+    "image": "/images/pet_wear/2D-Bowtie-Rare-from-2D-Box.png",
+    "value": null,
+    "valueUnit": null
+  },
+  {
+    "id": "2d-crown",
+    "category": "pet_wear",
+    "name": "2D Crown",
+    "rarity": "Ultra Rare",
+    "source": "2D Box",
+    "image": "/images/pet_wear/2D-Crown-Ultra-Rare-from-2D-Box.png",
+    "value": null,
+    "valueUnit": null
+  },
+  {
     "id": "2d-glasses",
     "category": "pet_wear",
     "name": "2D Glasses",
@@ -18946,6 +18976,16 @@
     "rarity": "Uncommon",
     "source": "2D Box",
     "image": "/images/pet_wear/2D-Top-Hat-Uncommon-from-2D-Box.png",
+    "value": null,
+    "valueUnit": null
+  },
+  {
+    "id": "2d-wings",
+    "category": "pet_wear",
+    "name": "2D Wings",
+    "rarity": "Rare",
+    "source": "2D Box",
+    "image": "/images/pet_wear/2D-Wings-Rare-from-2D-Box.png",
     "value": null,
     "valueUnit": null
   },
@@ -19115,7 +19155,7 @@
     "name": "AR Glasses",
     "rarity": "Rare",
     "source": "Stray Case Update 2026",
-    "image": "/images/pet_wear/AR-Glasses-Rare-from-Stray-Case-Update-2026.svg",
+    "image": "/images/pet_wear/AR-Glasses-Rare-from-Stray-Case-Update-2026.png",
     "value": null,
     "valueUnit": null
   },
@@ -19205,7 +19245,7 @@
     "name": "Back Luggage",
     "rarity": "Uncommon",
     "source": "Halloween 2026",
-    "image": "/images/pet_wear/Back-Luggage-Uncommon-from-Halloween-2026.svg",
+    "image": "/images/pet_wear/Back-Luggage-Uncommon-from-Halloween-2026.png",
     "value": null,
     "valueUnit": null
   },
@@ -19215,7 +19255,7 @@
     "name": "Back Paddle",
     "rarity": "Common",
     "source": "Summer Camp 2026",
-    "image": "/images/pet_wear/Back-Paddle-Common-from-Summer-Camp-2026.svg",
+    "image": "/images/pet_wear/Back-Paddle-Common-from-Summer-Camp-2026.png",
     "value": null,
     "valueUnit": null
   },
@@ -19485,7 +19525,7 @@
     "name": "Bellhop Hat",
     "rarity": "Uncommon",
     "source": "Halloween 2026",
-    "image": "/images/pet_wear/Bellhop-Hat-Uncommon-from-Halloween-2026.svg",
+    "image": "/images/pet_wear/Bellhop-Hat-Uncommon-from-Halloween-2026.png",
     "value": null,
     "valueUnit": null
   },
@@ -19545,7 +19585,7 @@
     "name": "Birthday Cake Hat",
     "rarity": "Uncommon",
     "source": "Birthday 2026 Event",
-    "image": "/images/pet_wear/Birthday-Cake-Hat-Uncommon-from-Birthday-2026-Event.svg",
+    "image": "/images/pet_wear/Birthday-Cake-Hat-Uncommon-from-Birthday-2026-Event.png",
     "value": null,
     "valueUnit": null
   },
@@ -19685,7 +19725,7 @@
     "name": "Black Water Boots",
     "rarity": "Uncommon",
     "source": "Halloween 2026",
-    "image": "/images/pet_wear/Black-Water-Boots-Uncommon-from-Halloween-2026.svg",
+    "image": "/images/pet_wear/Black-Water-Boots-Uncommon-from-Halloween-2026.png",
     "value": null,
     "valueUnit": null
   },
@@ -19945,7 +19985,7 @@
     "name": "Bunch Of Balloons",
     "rarity": "Rare",
     "source": "Birthday 2026 Event",
-    "image": "/images/pet_wear/Bunch-Of-Balloons-Rare-from-Birthday-2026-Event.svg",
+    "image": "/images/pet_wear/Bunch-Of-Balloons-Rare-from-Birthday-2026-Event.png",
     "value": null,
     "valueUnit": null
   },
@@ -19975,7 +20015,7 @@
     "name": "Bunting Collar",
     "rarity": "Common",
     "source": "Birthday 2026 Event",
-    "image": "/images/pet_wear/Bunting-Collar-Common-from-Birthday-2026-Event.svg",
+    "image": "/images/pet_wear/Bunting-Collar-Common-from-Birthday-2026-Event.png",
     "value": null,
     "valueUnit": null
   },
@@ -22935,7 +22975,7 @@
     "name": "Glyptodon Shell Shoes",
     "rarity": "Uncommon",
     "source": "Summer Camp 2026",
-    "image": "/images/pet_wear/Glyptodon-Shell-Shoes-Uncommon-from-Summer-Camp-2026.svg",
+    "image": "/images/pet_wear/Glyptodon-Shell-Shoes-Uncommon-from-Summer-Camp-2026.png",
     "value": null,
     "valueUnit": null
   },
@@ -22945,7 +22985,7 @@
     "name": "Glyptodons Here Helmet",
     "rarity": "Common",
     "source": "Summer Camp 2026",
-    "image": "/images/pet_wear/Glyptodons-Here-Helmet-Common-from-Summer-Camp-2026.svg",
+    "image": "/images/pet_wear/Glyptodons-Here-Helmet-Common-from-Summer-Camp-2026.png",
     "value": null,
     "valueUnit": null
   },
@@ -23156,6 +23196,16 @@
     "rarity": "Common",
     "source": "Accessory Chest",
     "image": "/images/pet_wear/Grape-Earrings-Common-from-Accessory-Chest.png",
+    "value": null,
+    "valueUnit": null
+  },
+  {
+    "id": "grassy-crown",
+    "category": "pet_wear",
+    "name": "Grassy Crown",
+    "rarity": "Uncommon",
+    "source": "Cat Cafe 2026",
+    "image": "/images/pet_wear/Grassy-Crown-Uncommon-from-Cat-Cafe-2026.png",
     "value": null,
     "valueUnit": null
   },
@@ -24025,7 +24075,7 @@
     "name": "Jumpscare Badge",
     "rarity": "Common",
     "source": "Halloween 2026",
-    "image": "/images/pet_wear/Jumpscare-Badge-Common-from-Halloween-2026.svg",
+    "image": "/images/pet_wear/Jumpscare-Badge-Common-from-Halloween-2026.png",
     "value": null,
     "valueUnit": null
   },
@@ -24400,6 +24450,16 @@
     "valueUnit": null
   },
   {
+    "id": "lightning-crown",
+    "category": "pet_wear",
+    "name": "Lightning Crown",
+    "rarity": "Uncommon",
+    "source": "Cat Cafe 2026",
+    "image": "/images/pet_wear/Lightning-Crown-Uncommon-from-Cat-Cafe-2026.png",
+    "value": null,
+    "valueUnit": null
+  },
+  {
     "id": "lion-s-mane",
     "category": "pet_wear",
     "name": "Lion's Mane",
@@ -24705,7 +24765,7 @@
     "name": "Mechanical Bolt Mask",
     "rarity": "Rare",
     "source": "Halloween 2026",
-    "image": "/images/pet_wear/Mechanical-Bolt-Mask-Rare-from-Halloween-2026.svg",
+    "image": "/images/pet_wear/Mechanical-Bolt-Mask-Rare-from-Halloween-2026.png",
     "value": null,
     "valueUnit": null
   },
@@ -25156,6 +25216,16 @@
     "rarity": "Rare",
     "source": "Accessory Chest",
     "image": "/images/pet_wear/Pancake-Stack-Rare-from-Accessory-Chest.png",
+    "value": null,
+    "valueUnit": null
+  },
+  {
+    "id": "panda-cap",
+    "category": "pet_wear",
+    "name": "Panda Cap",
+    "rarity": "Rare",
+    "source": "Merch Reward",
+    "image": "/images/pet_wear/Panda-Cap-Rare-from-Merch-Reward.png",
     "value": null,
     "valueUnit": null
   },
@@ -26345,7 +26415,7 @@
     "name": "S'mores Earrings",
     "rarity": "Uncommon",
     "source": "Summer Camp 2026",
-    "image": "/images/pet_wear/S'mores-Earrings-Uncommon-from-Summer-Camp-2026.svg",
+    "image": "/images/pet_wear/S'mores-Earrings-Uncommon-from-Summer-Camp-2026.png",
     "value": null,
     "valueUnit": null
   },
@@ -26525,7 +26595,7 @@
     "name": "Secret Agent Tie",
     "rarity": "Uncommon",
     "source": "Stray Case Update 2026",
-    "image": "/images/pet_wear/Secret-Agent-Tie-Uncommon-from-Stray-Case-Update-2026.svg",
+    "image": "/images/pet_wear/Secret-Agent-Tie-Uncommon-from-Stray-Case-Update-2026.png",
     "value": null,
     "valueUnit": null
   },
@@ -26845,7 +26915,7 @@
     "name": "Slothula Fangs",
     "rarity": "Rare",
     "source": "Halloween 2026",
-    "image": "/images/pet_wear/Slothula-Fangs-Rare-from-Halloween-2026.svg",
+    "image": "/images/pet_wear/Slothula-Fangs-Rare-from-Halloween-2026.png",
     "value": null,
     "valueUnit": null
   },
@@ -26865,7 +26935,7 @@
     "name": "Sneaky Newspaper",
     "rarity": "Common",
     "source": "Stray Case Update 2026",
-    "image": "/images/pet_wear/Sneaky-Newspaper-Common-from-Stray-Case-Update-2026.svg",
+    "image": "/images/pet_wear/Sneaky-Newspaper-Common-from-Stray-Case-Update-2026.png",
     "value": null,
     "valueUnit": null
   },
@@ -27245,7 +27315,7 @@
     "name": "Spy Fedora",
     "rarity": "Uncommon",
     "source": "Stray Case Update 2026",
-    "image": "/images/pet_wear/Spy-Fedora-Uncommon-from-Stray-Case-Update-2026.svg",
+    "image": "/images/pet_wear/Spy-Fedora-Uncommon-from-Stray-Case-Update-2026.png",
     "value": null,
     "valueUnit": null
   },
@@ -33615,7 +33685,7 @@
     "name": "Nest Stroller",
     "rarity": "Rare",
     "source": "Halloween 2026",
-    "image": "/images/strollers/Nest-Stroller-Rare-from-Halloween-2026.svg",
+    "image": "/images/strollers/Nest-Stroller-Rare-from-Halloween-2026.png",
     "value": null,
     "valueUnit": null
   },
@@ -33805,7 +33875,7 @@
     "name": "S'mores Stroller",
     "rarity": "Ultra Rare",
     "source": "Summer Camp 2026",
-    "image": "/images/strollers/S'mores-Stroller-Ultra-Rare-from-Summer-Camp-2026.svg",
+    "image": "/images/strollers/S'mores-Stroller-Ultra-Rare-from-Summer-Camp-2026.png",
     "value": null,
     "valueUnit": null
   },

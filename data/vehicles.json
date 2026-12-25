@@ -925,7 +925,7 @@
     "name": "Ghoul Mobile",
     "rarity": "Rare",
     "source": "Halloween 2026",
-    "image": "/images/vehicles/Ghoul-Mobile-Rare-from-Halloween-2026.svg",
+    "image": "/images/vehicles/Ghoul-Mobile-Rare-from-Halloween-2026.png",
     "value": null,
     "valueUnit": null
   },
@@ -1005,7 +1005,7 @@
     "name": "Glyptodon Van",
     "rarity": "Ultra Rare",
     "source": "Summer Camp 2026",
-    "image": "/images/vehicles/Glyptodon-Van-Ultra-Rare-from-Summer-Camp-2026.svg",
+    "image": "/images/vehicles/Glyptodon-Van-Ultra-Rare-from-Summer-Camp-2026.png",
     "value": null,
     "valueUnit": null
   },
@@ -2125,7 +2125,7 @@
     "name": "Ruddy Duck Waddler",
     "rarity": "Ultra Rare",
     "source": "Summer Camp 2026",
-    "image": "/images/vehicles/Ruddy-Duck-Waddler-Ultra-Rare-from-Summer-Camp-2026.svg",
+    "image": "/images/vehicles/Ruddy-Duck-Waddler-Ultra-Rare-from-Summer-Camp-2026.png",
     "value": null,
     "valueUnit": null
   },

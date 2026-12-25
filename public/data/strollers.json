@@ -545,7 +545,7 @@
     "name": "Nest Stroller",
     "rarity": "Rare",
     "source": "Halloween 2026",
-    "image": "/images/strollers/Nest-Stroller-Rare-from-Halloween-2026.svg",
+    "image": "/images/strollers/Nest-Stroller-Rare-from-Halloween-2026.png",
     "value": null,
     "valueUnit": null
   },
@@ -735,7 +735,7 @@
     "name": "S'mores Stroller",
     "rarity": "Ultra Rare",
     "source": "Summer Camp 2026",
-    "image": "/images/strollers/S'mores-Stroller-Ultra-Rare-from-Summer-Camp-2026.svg",
+    "image": "/images/strollers/S'mores-Stroller-Ultra-Rare-from-Summer-Camp-2026.png",
     "value": null,
     "valueUnit": null
   },
