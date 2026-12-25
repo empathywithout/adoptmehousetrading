@@ -1,5 +1,15 @@
 [
   {
+    "id": "2x-bucks-potion",
+    "category": "foods",
+    "name": "2x Bucks Potion",
+    "rarity": "Ultra Rare",
+    "source": "Shop Menu November 2026 (Robux)",
+    "image": "/images/foods/2x-Bucks-Potion-Ultra-Rare-from-Shop-Menu-November-2026-(Robux).svg",
+    "value": null,
+    "valueUnit": null
+  },
+  {
     "id": "anti-gravity-potion",
     "category": "foods",
     "name": "Anti Gravity Potion",
@@ -396,6 +406,16 @@
     "rarity": "Rare",
     "source": "Christmas 2019",
     "image": "/images/foods/Cure-All-Potion-Rare-from-Christmas-2019.png",
+    "value": null,
+    "valueUnit": null
+  },
+  {
+    "id": "cyclone-sponge-bait",
+    "category": "foods",
+    "name": "Cyclone Sponge Bait",
+    "rarity": "Common",
+    "source": "Lightning Dimension",
+    "image": "/images/foods/Cyclone-Sponge-Bait-Common-from-Lightning-Dimension.svg",
     "value": null,
     "valueUnit": null
   },
@@ -1146,6 +1166,16 @@
     "rarity": "Uncommon",
     "source": "Easter 2019",
     "image": "/images/foods/Stars-Egg-Uncommon-from-Easter-2019.png",
+    "value": null,
+    "valueUnit": null
+  },
+  {
+    "id": "storm-chip-cookie-bait",
+    "category": "foods",
+    "name": "Storm Chip Cookie Bait",
+    "rarity": "Common",
+    "source": "Lightning Dimension",
+    "image": "/images/foods/Storm-Chip-Cookie-Bait-Common-from-Lightning-Dimension.svg",
     "value": null,
     "valueUnit": null
   },

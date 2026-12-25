@@ -280,6 +280,16 @@
     "valueUnit": null
   },
   {
+    "id": "aurora-propeller",
+    "category": "toys",
+    "name": "Aurora Propeller",
+    "rarity": "Ultra Rare",
+    "source": "Winter 2026",
+    "image": "/images/toys/Aurora-Propeller-Ultra-Rare-from-Winter-2026.svg",
+    "value": null,
+    "valueUnit": null
+  },
+  {
     "id": "avocado-robinado-plush",
     "category": "toys",
     "name": "Avocado Robinado Plush",
@@ -830,6 +840,16 @@
     "valueUnit": null
   },
   {
+    "id": "camera-chew-toy",
+    "category": "toys",
+    "name": "Camera Chew Toy",
+    "rarity": "Rare",
+    "source": "Winter 2026",
+    "image": "/images/toys/Camera-Chew-Toy-Rare-from-Winter-2026.svg",
+    "value": null,
+    "valueUnit": null
+  },
+  {
     "id": "camper-s-bench",
     "category": "toys",
     "name": "Camper's Bench",
@@ -956,6 +976,16 @@
     "rarity": "Uncommon",
     "source": "Christmas 2021",
     "image": "/images/toys/Candy-Cane-Grappling-Hook-Uncommon-from-Christmas-2021.png",
+    "value": null,
+    "valueUnit": null
+  },
+  {
+    "id": "candy-cane-mega-paint",
+    "category": "toys",
+    "name": "Candy Cane Mega Paint",
+    "rarity": "Legendary",
+    "source": "Winter 2026 (Robux)",
+    "image": "/images/toys/Candy-Cane-Mega-Paint-Legendary-from-Winter-2026-(Robux).svg",
     "value": null,
     "valueUnit": null
   },
@@ -1346,6 +1376,16 @@
     "rarity": "Uncommon",
     "source": "Christmas 2019",
     "image": "/images/toys/Christmas-Star-Frisbee-Uncommon-from-Christmas-2019.png",
+    "value": null,
+    "valueUnit": null
+  },
+  {
+    "id": "cinnamon-bun-throw-toy",
+    "category": "toys",
+    "name": "Cinnamon Bun Throw Toy",
+    "rarity": "Common",
+    "source": "Winter 2026",
+    "image": "/images/toys/Cinnamon-Bun-Throw-Toy-Common-from-Winter-2026.svg",
     "value": null,
     "valueUnit": null
   },
@@ -2110,6 +2150,16 @@
     "valueUnit": null
   },
   {
+    "id": "ezo-flying-squirrel-glider",
+    "category": "toys",
+    "name": "Ezo Flying Squirrel Glider",
+    "rarity": "Ultra Rare",
+    "source": "Winter 2026",
+    "image": "/images/toys/Ezo-Flying-Squirrel-Glider-Ultra-Rare-from-Winter-2026.svg",
+    "value": null,
+    "valueUnit": null
+  },
+  {
     "id": "fairground-pogo",
     "category": "toys",
     "name": "Fairground Pogo",
@@ -2600,6 +2650,16 @@
     "valueUnit": null
   },
   {
+    "id": "frost-phoenix-flyer",
+    "category": "toys",
+    "name": "Frost Phoenix Flyer",
+    "rarity": "Ultra Rare",
+    "source": "Winter 2026",
+    "image": "/images/toys/Frost-Phoenix-Flyer-Ultra-Rare-from-Winter-2026.svg",
+    "value": null,
+    "valueUnit": null
+  },
+  {
     "id": "frostbite-grapple",
     "category": "toys",
     "name": "Frostbite Grapple",
@@ -2776,6 +2836,16 @@
     "rarity": "Uncommon",
     "source": "Pride Update 2023",
     "image": "/images/toys/Gender-Queer-Flag-2023-Uncommon-from-Pride-Update-2023.png",
+    "value": null,
+    "valueUnit": null
+  },
+  {
+    "id": "ghost-blaster-grappling-hook",
+    "category": "toys",
+    "name": "Ghost Blaster Grappling Hook",
+    "rarity": "Rare",
+    "source": "Halloween 2026",
+    "image": "/images/toys/Ghost-Blaster-Grappling-Hook-Rare-from-Halloween-2026.svg",
     "value": null,
     "valueUnit": null
   },
@@ -3300,6 +3370,16 @@
     "valueUnit": null
   },
   {
+    "id": "holly-grappling-hook",
+    "category": "toys",
+    "name": "Holly Grappling Hook",
+    "rarity": "Rare",
+    "source": "Winter 2026",
+    "image": "/images/toys/Holly-Grappling-Hook-Rare-from-Winter-2026.svg",
+    "value": null,
+    "valueUnit": null
+  },
+  {
     "id": "holly-leash",
     "category": "toys",
     "name": "Holly Leash",
@@ -3340,6 +3420,16 @@
     "valueUnit": null
   },
   {
+    "id": "hooray-pink-mega-neon-paint",
+    "category": "toys",
+    "name": "Hooray Pink Mega Neon Paint",
+    "rarity": "Legendary",
+    "source": "Gingerbread Mansion Update (Robux)",
+    "image": "/images/toys/Hooray-Pink-Mega-Neon-Paint-Legendary-from-Gingerbread-Mansion-Update-(Robux).svg",
+    "value": null,
+    "valueUnit": null
+  },
+  {
     "id": "horse-plush",
     "category": "toys",
     "name": "Horse Plush",
@@ -3366,6 +3456,16 @@
     "rarity": "Ultra Rare",
     "source": "Robux",
     "image": "/images/toys/Hotdog-Stand-Ultra-Rare-from-Robux.png",
+    "value": null,
+    "valueUnit": null
+  },
+  {
+    "id": "hotel-bell-throw-toy",
+    "category": "toys",
+    "name": "Hotel Bell Throw Toy",
+    "rarity": "Common",
+    "source": "Halloween 2026",
+    "image": "/images/toys/Hotel-Bell-Throw-Toy-Common-from-Halloween-2026.svg",
     "value": null,
     "valueUnit": null
   },
@@ -4490,6 +4590,16 @@
     "valueUnit": null
   },
   {
+    "id": "orbweaver-glider",
+    "category": "toys",
+    "name": "Orbweaver Glider",
+    "rarity": "Ultra Rare",
+    "source": "Halloween 2026",
+    "image": "/images/toys/Orbweaver-Glider-Ultra-Rare-from-Halloween-2026.svg",
+    "value": null,
+    "valueUnit": null
+  },
+  {
     "id": "ornament-balloon",
     "category": "toys",
     "name": "Ornament Balloon",
@@ -4736,6 +4846,16 @@
     "rarity": "Ultra Rare",
     "source": "Summer Festival 2023",
     "image": "/images/toys/Pineapple-Plush-Ultra-Rare-from-Summer-Festival-2023.png",
+    "value": null,
+    "valueUnit": null
+  },
+  {
+    "id": "pinecone-leash",
+    "category": "toys",
+    "name": "Pinecone Leash",
+    "rarity": "Common",
+    "source": "Winter 2026",
+    "image": "/images/toys/Pinecone-Leash-Common-from-Winter-2026.svg",
     "value": null,
     "valueUnit": null
   },
@@ -5026,6 +5146,16 @@
     "rarity": "Uncommon",
     "source": "Gifts",
     "image": "/images/toys/Princess-Rattle-Uncommon-from-Gifts.png",
+    "value": null,
+    "valueUnit": null
+  },
+  {
+    "id": "prop-whip",
+    "category": "toys",
+    "name": "Prop Whip",
+    "rarity": "Uncommon",
+    "source": "Halloween 2026",
+    "image": "/images/toys/Prop-Whip-Uncommon-from-Halloween-2026.svg",
     "value": null,
     "valueUnit": null
   },
@@ -5530,6 +5660,16 @@
     "valueUnit": null
   },
   {
+    "id": "s-mores-pogo-stick",
+    "category": "toys",
+    "name": "S'mores Pogo Stick",
+    "rarity": "Rare",
+    "source": "Summer Camp 2026",
+    "image": "/images/toys/S'mores-Pogo-Stick-Rare-from-Summer-Camp-2026.svg",
+    "value": null,
+    "valueUnit": null
+  },
+  {
     "id": "sai",
     "category": "toys",
     "name": "Sai",
@@ -5856,6 +5996,16 @@
     "rarity": "Ultra Rare",
     "source": "February 2025",
     "image": "/images/toys/Snow-Cone-Stand-Ultra-Rare-from-February-2025.png",
+    "value": null,
+    "valueUnit": null
+  },
+  {
+    "id": "snow-globe-throw-toy",
+    "category": "toys",
+    "name": "Snow Globe Throw Toy",
+    "rarity": "Common",
+    "source": "Winter 2026",
+    "image": "/images/toys/Snow-Globe-Throw-Toy-Common-from-Winter-2026.svg",
     "value": null,
     "valueUnit": null
   },
@@ -7006,6 +7156,16 @@
     "rarity": "Common",
     "source": "Pool Store 2023 Update",
     "image": "/images/toys/Water-Wings-Common-from-Pool-Store-2023-Update.png",
+    "value": null,
+    "valueUnit": null
+  },
+  {
+    "id": "wheel-of-animals",
+    "category": "toys",
+    "name": "Wheel of Animals",
+    "rarity": "Ultra Rare",
+    "source": "Winter 2026",
+    "image": "/images/toys/Wheel-of-Animals-Ultra-Rare-from-Winter-2026.svg",
     "value": null,
     "valueUnit": null
   },

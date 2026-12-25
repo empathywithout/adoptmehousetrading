@@ -190,6 +190,16 @@
     "valueUnit": null
   },
   {
+    "id": "amethyst-penguin",
+    "category": "adopt_me_pets",
+    "name": "Amethyst Penguin",
+    "rarity": "Legendary",
+    "source": "Gemstone Egg",
+    "image": "/images/adopt_me_pets/Amethyst-Penguin-Legendary-from-Gemstone-Egg.svg",
+    "value": null,
+    "valueUnit": null
+  },
+  {
     "id": "ancient-dragon",
     "category": "adopt_me_pets",
     "name": "Ancient Dragon",
@@ -206,6 +216,16 @@
     "rarity": "Common",
     "source": "Jungle Update 2023",
     "image": "/images/adopt_me_pets/Angelfish-Common-from-Jungle-Update-2023.png",
+    "value": null,
+    "valueUnit": null
+  },
+  {
+    "id": "angelic-mistletroll",
+    "category": "adopt_me_pets",
+    "name": "Angelic Mistletroll",
+    "rarity": "Ultra Rare",
+    "source": "Winter 2026",
+    "image": "/images/adopt_me_pets/Angelic-Mistletroll-Ultra-Rare-from-Winter-2026.svg",
     "value": null,
     "valueUnit": null
   },
@@ -360,6 +380,16 @@
     "valueUnit": null
   },
   {
+    "id": "aurelicorn",
+    "category": "adopt_me_pets",
+    "name": "Aurelicorn",
+    "rarity": "Legendary",
+    "source": "Winter 2026 (Robux)",
+    "image": "/images/adopt_me_pets/Aurelicorn-Legendary-from-Winter-2026-(Robux).svg",
+    "value": null,
+    "valueUnit": null
+  },
+  {
     "id": "aurora-fox",
     "category": "adopt_me_pets",
     "name": "Aurora Fox",
@@ -466,6 +496,16 @@
     "rarity": "Common",
     "source": "Southeast Asia Egg",
     "image": "/images/adopt_me_pets/Bali-Starling-Common-from-Southeast-Asia-Egg.png",
+    "value": null,
+    "valueUnit": null
+  },
+  {
+    "id": "ballet-swan",
+    "category": "adopt_me_pets",
+    "name": "Ballet Swan",
+    "rarity": "Legendary",
+    "source": "Fairytale Castle Update (Robux)",
+    "image": "/images/adopt_me_pets/Ballet-Swan-Legendary-from-Fairytale-Castle-Update-(Robux).svg",
     "value": null,
     "valueUnit": null
   },
@@ -1260,6 +1300,26 @@
     "valueUnit": null
   },
   {
+    "id": "catte",
+    "category": "adopt_me_pets",
+    "name": "Catte",
+    "rarity": "Ultra Rare",
+    "source": "Cat Cafe 2026",
+    "image": "/images/adopt_me_pets/Catte-Ultra-Rare-from-Cat-Cafe-2026.svg",
+    "value": null,
+    "valueUnit": null
+  },
+  {
+    "id": "cattuccino",
+    "category": "adopt_me_pets",
+    "name": "Cattuccino",
+    "rarity": "Rare",
+    "source": "Cat Cafe 2026",
+    "image": "/images/adopt_me_pets/Cattuccino-Rare-from-Cat-Cafe-2026.svg",
+    "value": null,
+    "valueUnit": null
+  },
+  {
     "id": "cerberus",
     "category": "adopt_me_pets",
     "name": "Cerberus",
@@ -1506,6 +1566,16 @@
     "rarity": "Ultra Rare",
     "source": "Golden Seed Ball",
     "image": "/images/adopt_me_pets/Clementine-Owl-Ultra-Rare-from-Golden-Seed-Ball.png",
+    "value": null,
+    "valueUnit": null
+  },
+  {
+    "id": "clockwork-mouse",
+    "category": "adopt_me_pets",
+    "name": "Clockwork Mouse",
+    "rarity": "Common",
+    "source": "Winter 2026",
+    "image": "/images/adopt_me_pets/Clockwork-Mouse-Common-from-Winter-2026.svg",
     "value": null,
     "valueUnit": null
   },
@@ -2410,6 +2480,16 @@
     "valueUnit": null
   },
   {
+    "id": "ezo-flying-squirrel",
+    "category": "adopt_me_pets",
+    "name": "Ezo Flying Squirrel",
+    "rarity": "Ultra Rare",
+    "source": "Winter 2026",
+    "image": "/images/adopt_me_pets/Ezo-Flying-Squirrel-Ultra-Rare-from-Winter-2026.svg",
+    "value": null,
+    "valueUnit": null
+  },
+  {
     "id": "fairy-bat-dragon",
     "category": "adopt_me_pets",
     "name": "Fairy Bat Dragon",
@@ -3006,6 +3086,16 @@
     "rarity": "Ultra Rare",
     "source": "Star Rewards",
     "image": "/images/adopt_me_pets/Ginger-Cat-Ultra-Rare-from-Star-Rewards.png",
+    "value": null,
+    "valueUnit": null
+  },
+  {
+    "id": "gingerbread-friend",
+    "category": "adopt_me_pets",
+    "name": "Gingerbread Friend",
+    "rarity": "Rare",
+    "source": "Winter 2026",
+    "image": "/images/adopt_me_pets/Gingerbread-Friend-Rare-from-Winter-2026.svg",
     "value": null,
     "valueUnit": null
   },
@@ -3710,6 +3800,16 @@
     "valueUnit": null
   },
   {
+    "id": "holly-moth",
+    "category": "adopt_me_pets",
+    "name": "Holly Moth",
+    "rarity": "Rare",
+    "source": "Winter 2026",
+    "image": "/images/adopt_me_pets/Holly-Moth-Rare-from-Winter-2026.svg",
+    "value": null,
+    "valueUnit": null
+  },
+  {
     "id": "honey-badger",
     "category": "adopt_me_pets",
     "name": "Honey Badger",
@@ -4400,6 +4500,16 @@
     "valueUnit": null
   },
   {
+    "id": "lebkuchilla",
+    "category": "adopt_me_pets",
+    "name": "Lebkuchilla",
+    "rarity": "Ultra Rare",
+    "source": "Winter 2026 (Robux)",
+    "image": "/images/adopt_me_pets/Lebkuchilla-Ultra-Rare-from-Winter-2026-(Robux).svg",
+    "value": null,
+    "valueUnit": null
+  },
+  {
     "id": "leopard-cat",
     "category": "adopt_me_pets",
     "name": "Leopard Cat",
@@ -4696,6 +4806,16 @@
     "rarity": "Rare",
     "source": "Halloween 2024",
     "image": "/images/adopt_me_pets/Marabou-Stork-Rare-from-Halloween-2024.png",
+    "value": null,
+    "valueUnit": null
+  },
+  {
+    "id": "matcha-cat",
+    "category": "adopt_me_pets",
+    "name": "Matcha Cat",
+    "rarity": "Legendary",
+    "source": "Cat Cafe 2026",
+    "image": "/images/adopt_me_pets/Matcha-Cat-Legendary-from-Cat-Cafe-2026.svg",
     "value": null,
     "valueUnit": null
   },
@@ -5410,6 +5530,16 @@
     "valueUnit": null
   },
   {
+    "id": "pain-au-chat",
+    "category": "adopt_me_pets",
+    "name": "Pain au Chat",
+    "rarity": "Ultra Rare",
+    "source": "Cat Cafe 2026",
+    "image": "/images/adopt_me_pets/Pain-au-Chat-Ultra-Rare-from-Cat-Cafe-2026.svg",
+    "value": null,
+    "valueUnit": null
+  },
+  {
     "id": "panda",
     "category": "adopt_me_pets",
     "name": "Panda",
@@ -5746,6 +5876,16 @@
     "rarity": "Rare",
     "source": "Christmas 2019 (Christmas Egg)",
     "image": "/images/adopt_me_pets/Polar-Bear-Rare-from-Christmas-2019-(Christmas-Egg).png",
+    "value": null,
+    "valueUnit": null
+  },
+  {
+    "id": "pom-pom-lemming",
+    "category": "adopt_me_pets",
+    "name": "Pom Pom Lemming",
+    "rarity": "Uncommon",
+    "source": "Winter 2026",
+    "image": "/images/adopt_me_pets/Pom-Pom-Lemming-Uncommon-from-Winter-2026.svg",
     "value": null,
     "valueUnit": null
   },
@@ -6206,6 +6346,16 @@
     "rarity": "Rare",
     "source": "Christmas 2019",
     "image": "/images/adopt_me_pets/Reindeer-Rare-from-Christmas-2019.png",
+    "value": null,
+    "valueUnit": null
+  },
+  {
+    "id": "reindeer-dragon",
+    "category": "adopt_me_pets",
+    "name": "Reindeer Dragon",
+    "rarity": "Legendary",
+    "source": "Winter 2026",
+    "image": "/images/adopt_me_pets/Reindeer-Dragon-Legendary-from-Winter-2026.svg",
     "value": null,
     "valueUnit": null
   },
@@ -7120,12 +7270,62 @@
     "valueUnit": null
   },
   {
+    "id": "snowshoe-hare",
+    "category": "adopt_me_pets",
+    "name": "Snowshoe Hare",
+    "rarity": "Rare",
+    "source": "Winter 2026",
+    "image": "/images/adopt_me_pets/Snowshoe-Hare-Rare-from-Winter-2026.svg",
+    "value": null,
+    "valueUnit": null
+  },
+  {
+    "id": "snowy-bear",
+    "category": "adopt_me_pets",
+    "name": "Snowy Bear",
+    "rarity": "Uncommon",
+    "source": "Snow Globe Box",
+    "image": "/images/adopt_me_pets/Snowy-Bear-Uncommon-from-Snow-Globe-Box.svg",
+    "value": null,
+    "valueUnit": null
+  },
+  {
+    "id": "snowy-cookie",
+    "category": "adopt_me_pets",
+    "name": "Snowy Cookie",
+    "rarity": "Legendary",
+    "source": "Snow Globe Box",
+    "image": "/images/adopt_me_pets/Snowy-Cookie-Legendary-from-Snow-Globe-Box.svg",
+    "value": null,
+    "valueUnit": null
+  },
+  {
+    "id": "snowy-fox",
+    "category": "adopt_me_pets",
+    "name": "Snowy Fox",
+    "rarity": "Legendary",
+    "source": "Snow Globe Box",
+    "image": "/images/adopt_me_pets/Snowy-Fox-Legendary-from-Snow-Globe-Box.svg",
+    "value": null,
+    "valueUnit": null
+  },
+  {
     "id": "snowy-mammoth",
     "category": "adopt_me_pets",
     "name": "Snowy Mammoth",
     "rarity": "Ultra Rare",
     "source": "Ice Soup Bait",
     "image": "/images/adopt_me_pets/Snowy-Mammoth-Ultra-Rare-from-Ice-Soup-Bait.png",
+    "value": null,
+    "valueUnit": null
+  },
+  {
+    "id": "snowy-walrus",
+    "category": "adopt_me_pets",
+    "name": "Snowy Walrus",
+    "rarity": "Ultra Rare",
+    "source": "Snow Globe Box",
+    "image": "/images/adopt_me_pets/Snowy-Walrus-Ultra-Rare-from-Snow-Globe-Box.svg",
     "value": null,
     "valueUnit": null
   },
@@ -7290,6 +7490,16 @@
     "valueUnit": null
   },
   {
+    "id": "strawberry-hatchlings",
+    "category": "adopt_me_pets",
+    "name": "Strawberry Hatchlings",
+    "rarity": "Legendary",
+    "source": "Winter 2026 (Robux)",
+    "image": "/images/adopt_me_pets/Strawberry-Hatchlings-Legendary-from-Winter-2026-(Robux).svg",
+    "value": null,
+    "valueUnit": null
+  },
+  {
     "id": "strawberry-penguin",
     "category": "adopt_me_pets",
     "name": "Strawberry Penguin",
@@ -7326,6 +7536,16 @@
     "rarity": "Legendary",
     "source": "Basic Egg",
     "image": "/images/adopt_me_pets/Strawberry-Tortle-Legendary-from-Basic-Egg.png",
+    "value": null,
+    "valueUnit": null
+  },
+  {
+    "id": "stray-cat-dragon",
+    "category": "adopt_me_pets",
+    "name": "Stray Cat Dragon",
+    "rarity": "Legendary",
+    "source": "Halloween 2026",
+    "image": "/images/adopt_me_pets/Stray-Cat-Dragon-Legendary-from-Halloween-2026.svg",
     "value": null,
     "valueUnit": null
   },
@@ -7556,6 +7776,16 @@
     "rarity": "Legendary",
     "source": "Summer Camp 2026",
     "image": "/images/adopt_me_pets/Tealwood-Monster-Legendary-from-Summer-Camp-2026.png",
+    "value": null,
+    "valueUnit": null
+  },
+  {
+    "id": "teddy-bear-friend",
+    "category": "adopt_me_pets",
+    "name": "Teddy Bear Friend",
+    "rarity": "Uncommon",
+    "source": "Winter 2026",
+    "image": "/images/adopt_me_pets/Teddy-Bear-Friend-Uncommon-from-Winter-2026.svg",
     "value": null,
     "valueUnit": null
   },
@@ -9290,6 +9520,16 @@
     "valueUnit": null
   },
   {
+    "id": "ghoul-mobile",
+    "category": "vehicles",
+    "name": "Ghoul Mobile",
+    "rarity": "Rare",
+    "source": "Halloween 2026",
+    "image": "/images/vehicles/Ghoul-Mobile-Rare-from-Halloween-2026.svg",
+    "value": null,
+    "valueUnit": null
+  },
+  {
     "id": "giant-cheetah-mount",
     "category": "vehicles",
     "name": "Giant Cheetah Mount",
@@ -9356,6 +9596,16 @@
     "rarity": "Uncommon",
     "source": "Gifts 2017",
     "image": "/images/vehicles/Glass-Snowboard-Uncommon-from-Gifts-2017.png",
+    "value": null,
+    "valueUnit": null
+  },
+  {
+    "id": "glyptodon-van",
+    "category": "vehicles",
+    "name": "Glyptodon Van",
+    "rarity": "Ultra Rare",
+    "source": "Summer Camp 2026",
+    "image": "/images/vehicles/Glyptodon-Van-Ultra-Rare-from-Summer-Camp-2026.svg",
     "value": null,
     "valueUnit": null
   },
@@ -9806,6 +10056,16 @@
     "rarity": "Legendary",
     "source": "Gifts",
     "image": "/images/vehicles/Micro-Car-Legendary-from-Gifts.png",
+    "value": null,
+    "valueUnit": null
+  },
+  {
+    "id": "mixing-bowl-vehicle",
+    "category": "vehicles",
+    "name": "Mixing Bowl Vehicle",
+    "rarity": "Uncommon",
+    "source": "Winter 2026",
+    "image": "/images/vehicles/Mixing-Bowl-Vehicle-Uncommon-from-Winter-2026.svg",
     "value": null,
     "valueUnit": null
   },
@@ -10456,6 +10716,16 @@
     "rarity": "Legendary",
     "source": "Royal Carriages 2023 (Robux)",
     "image": "/images/vehicles/Royal-Crown-Carriage-Legendary-from-Royal-Carriages-2023-(Robux).png",
+    "value": null,
+    "valueUnit": null
+  },
+  {
+    "id": "ruddy-duck-waddler",
+    "category": "vehicles",
+    "name": "Ruddy Duck Waddler",
+    "rarity": "Ultra Rare",
+    "source": "Summer Camp 2026",
+    "image": "/images/vehicles/Ruddy-Duck-Waddler-Ultra-Rare-from-Summer-Camp-2026.svg",
     "value": null,
     "valueUnit": null
   },
@@ -11360,6 +11630,16 @@
     "valueUnit": null
   },
   {
+    "id": "aurora-propeller",
+    "category": "toys",
+    "name": "Aurora Propeller",
+    "rarity": "Ultra Rare",
+    "source": "Winter 2026",
+    "image": "/images/toys/Aurora-Propeller-Ultra-Rare-from-Winter-2026.svg",
+    "value": null,
+    "valueUnit": null
+  },
+  {
     "id": "avocado-robinado-plush",
     "category": "toys",
     "name": "Avocado Robinado Plush",
@@ -11910,6 +12190,16 @@
     "valueUnit": null
   },
   {
+    "id": "camera-chew-toy",
+    "category": "toys",
+    "name": "Camera Chew Toy",
+    "rarity": "Rare",
+    "source": "Winter 2026",
+    "image": "/images/toys/Camera-Chew-Toy-Rare-from-Winter-2026.svg",
+    "value": null,
+    "valueUnit": null
+  },
+  {
     "id": "camper-s-bench",
     "category": "toys",
     "name": "Camper's Bench",
@@ -12036,6 +12326,16 @@
     "rarity": "Uncommon",
     "source": "Christmas 2021",
     "image": "/images/toys/Candy-Cane-Grappling-Hook-Uncommon-from-Christmas-2021.png",
+    "value": null,
+    "valueUnit": null
+  },
+  {
+    "id": "candy-cane-mega-paint",
+    "category": "toys",
+    "name": "Candy Cane Mega Paint",
+    "rarity": "Legendary",
+    "source": "Winter 2026 (Robux)",
+    "image": "/images/toys/Candy-Cane-Mega-Paint-Legendary-from-Winter-2026-(Robux).svg",
     "value": null,
     "valueUnit": null
   },
@@ -12426,6 +12726,16 @@
     "rarity": "Uncommon",
     "source": "Christmas 2019",
     "image": "/images/toys/Christmas-Star-Frisbee-Uncommon-from-Christmas-2019.png",
+    "value": null,
+    "valueUnit": null
+  },
+  {
+    "id": "cinnamon-bun-throw-toy",
+    "category": "toys",
+    "name": "Cinnamon Bun Throw Toy",
+    "rarity": "Common",
+    "source": "Winter 2026",
+    "image": "/images/toys/Cinnamon-Bun-Throw-Toy-Common-from-Winter-2026.svg",
     "value": null,
     "valueUnit": null
   },
@@ -13190,6 +13500,16 @@
     "valueUnit": null
   },
   {
+    "id": "ezo-flying-squirrel-glider",
+    "category": "toys",
+    "name": "Ezo Flying Squirrel Glider",
+    "rarity": "Ultra Rare",
+    "source": "Winter 2026",
+    "image": "/images/toys/Ezo-Flying-Squirrel-Glider-Ultra-Rare-from-Winter-2026.svg",
+    "value": null,
+    "valueUnit": null
+  },
+  {
     "id": "fairground-pogo",
     "category": "toys",
     "name": "Fairground Pogo",
@@ -13680,6 +14000,16 @@
     "valueUnit": null
   },
   {
+    "id": "frost-phoenix-flyer",
+    "category": "toys",
+    "name": "Frost Phoenix Flyer",
+    "rarity": "Ultra Rare",
+    "source": "Winter 2026",
+    "image": "/images/toys/Frost-Phoenix-Flyer-Ultra-Rare-from-Winter-2026.svg",
+    "value": null,
+    "valueUnit": null
+  },
+  {
     "id": "frostbite-grapple",
     "category": "toys",
     "name": "Frostbite Grapple",
@@ -13856,6 +14186,16 @@
     "rarity": "Uncommon",
     "source": "Pride Update 2023",
     "image": "/images/toys/Gender-Queer-Flag-2023-Uncommon-from-Pride-Update-2023.png",
+    "value": null,
+    "valueUnit": null
+  },
+  {
+    "id": "ghost-blaster-grappling-hook",
+    "category": "toys",
+    "name": "Ghost Blaster Grappling Hook",
+    "rarity": "Rare",
+    "source": "Halloween 2026",
+    "image": "/images/toys/Ghost-Blaster-Grappling-Hook-Rare-from-Halloween-2026.svg",
     "value": null,
     "valueUnit": null
   },
@@ -14380,6 +14720,16 @@
     "valueUnit": null
   },
   {
+    "id": "holly-grappling-hook",
+    "category": "toys",
+    "name": "Holly Grappling Hook",
+    "rarity": "Rare",
+    "source": "Winter 2026",
+    "image": "/images/toys/Holly-Grappling-Hook-Rare-from-Winter-2026.svg",
+    "value": null,
+    "valueUnit": null
+  },
+  {
     "id": "holly-leash",
     "category": "toys",
     "name": "Holly Leash",
@@ -14420,6 +14770,16 @@
     "valueUnit": null
   },
   {
+    "id": "hooray-pink-mega-neon-paint",
+    "category": "toys",
+    "name": "Hooray Pink Mega Neon Paint",
+    "rarity": "Legendary",
+    "source": "Gingerbread Mansion Update (Robux)",
+    "image": "/images/toys/Hooray-Pink-Mega-Neon-Paint-Legendary-from-Gingerbread-Mansion-Update-(Robux).svg",
+    "value": null,
+    "valueUnit": null
+  },
+  {
     "id": "horse-plush",
     "category": "toys",
     "name": "Horse Plush",
@@ -14446,6 +14806,16 @@
     "rarity": "Ultra Rare",
     "source": "Robux",
     "image": "/images/toys/Hotdog-Stand-Ultra-Rare-from-Robux.png",
+    "value": null,
+    "valueUnit": null
+  },
+  {
+    "id": "hotel-bell-throw-toy",
+    "category": "toys",
+    "name": "Hotel Bell Throw Toy",
+    "rarity": "Common",
+    "source": "Halloween 2026",
+    "image": "/images/toys/Hotel-Bell-Throw-Toy-Common-from-Halloween-2026.svg",
     "value": null,
     "valueUnit": null
   },
@@ -15570,6 +15940,16 @@
     "valueUnit": null
   },
   {
+    "id": "orbweaver-glider",
+    "category": "toys",
+    "name": "Orbweaver Glider",
+    "rarity": "Ultra Rare",
+    "source": "Halloween 2026",
+    "image": "/images/toys/Orbweaver-Glider-Ultra-Rare-from-Halloween-2026.svg",
+    "value": null,
+    "valueUnit": null
+  },
+  {
     "id": "ornament-balloon",
     "category": "toys",
     "name": "Ornament Balloon",
@@ -15816,6 +16196,16 @@
     "rarity": "Ultra Rare",
     "source": "Summer Festival 2023",
     "image": "/images/toys/Pineapple-Plush-Ultra-Rare-from-Summer-Festival-2023.png",
+    "value": null,
+    "valueUnit": null
+  },
+  {
+    "id": "pinecone-leash",
+    "category": "toys",
+    "name": "Pinecone Leash",
+    "rarity": "Common",
+    "source": "Winter 2026",
+    "image": "/images/toys/Pinecone-Leash-Common-from-Winter-2026.svg",
     "value": null,
     "valueUnit": null
   },
@@ -16106,6 +16496,16 @@
     "rarity": "Uncommon",
     "source": "Gifts",
     "image": "/images/toys/Princess-Rattle-Uncommon-from-Gifts.png",
+    "value": null,
+    "valueUnit": null
+  },
+  {
+    "id": "prop-whip",
+    "category": "toys",
+    "name": "Prop Whip",
+    "rarity": "Uncommon",
+    "source": "Halloween 2026",
+    "image": "/images/toys/Prop-Whip-Uncommon-from-Halloween-2026.svg",
     "value": null,
     "valueUnit": null
   },
@@ -16610,6 +17010,16 @@
     "valueUnit": null
   },
   {
+    "id": "s-mores-pogo-stick",
+    "category": "toys",
+    "name": "S'mores Pogo Stick",
+    "rarity": "Rare",
+    "source": "Summer Camp 2026",
+    "image": "/images/toys/S'mores-Pogo-Stick-Rare-from-Summer-Camp-2026.svg",
+    "value": null,
+    "valueUnit": null
+  },
+  {
     "id": "sai",
     "category": "toys",
     "name": "Sai",
@@ -16936,6 +17346,16 @@
     "rarity": "Ultra Rare",
     "source": "February 2025",
     "image": "/images/toys/Snow-Cone-Stand-Ultra-Rare-from-February-2025.png",
+    "value": null,
+    "valueUnit": null
+  },
+  {
+    "id": "snow-globe-throw-toy",
+    "category": "toys",
+    "name": "Snow Globe Throw Toy",
+    "rarity": "Common",
+    "source": "Winter 2026",
+    "image": "/images/toys/Snow-Globe-Throw-Toy-Common-from-Winter-2026.svg",
     "value": null,
     "valueUnit": null
   },
@@ -18090,6 +18510,16 @@
     "valueUnit": null
   },
   {
+    "id": "wheel-of-animals",
+    "category": "toys",
+    "name": "Wheel of Animals",
+    "rarity": "Ultra Rare",
+    "source": "Winter 2026",
+    "image": "/images/toys/Wheel-of-Animals-Ultra-Rare-from-Winter-2026.svg",
+    "value": null,
+    "valueUnit": null
+  },
+  {
     "id": "whip-grappling-hook",
     "category": "toys",
     "name": "Whip Grappling Hook",
@@ -18460,6 +18890,16 @@
     "valueUnit": null
   },
   {
+    "id": "2027-glasses",
+    "category": "pet_wear",
+    "name": "2027 Glasses",
+    "rarity": "Common",
+    "source": "Winter 2026",
+    "image": "/images/pet_wear/2027-Glasses-Common-from-Winter-2026.svg",
+    "value": null,
+    "valueUnit": null
+  },
+  {
     "id": "2d-glasses",
     "category": "pet_wear",
     "name": "2D Glasses",
@@ -18620,12 +19060,32 @@
     "valueUnit": null
   },
   {
+    "id": "animated-designer-fascinator",
+    "category": "pet_wear",
+    "name": "Animated Designer Fascinator",
+    "rarity": "Legendary",
+    "source": "Winter 2026",
+    "image": "/images/pet_wear/Animated-Designer-Fascinator-Legendary-from-Winter-2026.svg",
+    "value": null,
+    "valueUnit": null
+  },
+  {
     "id": "antenna",
     "category": "pet_wear",
     "name": "Antenna",
     "rarity": "Common",
     "source": "Hat Shop",
     "image": "/images/pet_wear/Antenna-Common-from-Hat-Shop.png",
+    "value": null,
+    "valueUnit": null
+  },
+  {
+    "id": "ar-glasses",
+    "category": "pet_wear",
+    "name": "AR Glasses",
+    "rarity": "Rare",
+    "source": "Stray Case Update 2026",
+    "image": "/images/pet_wear/AR-Glasses-Rare-from-Stray-Case-Update-2026.svg",
     "value": null,
     "valueUnit": null
   },
@@ -18696,6 +19156,36 @@
     "rarity": "Ultra Rare",
     "source": "Aztec Temple Trek Event",
     "image": "/images/pet_wear/Aztec-Mask-Ultra-Rare-from-Aztec-Temple-Trek-Event.png",
+    "value": null,
+    "valueUnit": null
+  },
+  {
+    "id": "back-gift-pile",
+    "category": "pet_wear",
+    "name": "Back Gift Pile",
+    "rarity": "Uncommon",
+    "source": "Winter 2026",
+    "image": "/images/pet_wear/Back-Gift-Pile-Uncommon-from-Winter-2026.svg",
+    "value": null,
+    "valueUnit": null
+  },
+  {
+    "id": "back-luggage",
+    "category": "pet_wear",
+    "name": "Back Luggage",
+    "rarity": "Uncommon",
+    "source": "Halloween 2026",
+    "image": "/images/pet_wear/Back-Luggage-Uncommon-from-Halloween-2026.svg",
+    "value": null,
+    "valueUnit": null
+  },
+  {
+    "id": "back-paddle",
+    "category": "pet_wear",
+    "name": "Back Paddle",
+    "rarity": "Common",
+    "source": "Summer Camp 2026",
+    "image": "/images/pet_wear/Back-Paddle-Common-from-Summer-Camp-2026.svg",
     "value": null,
     "valueUnit": null
   },
@@ -18960,6 +19450,16 @@
     "valueUnit": null
   },
   {
+    "id": "bellhop-hat",
+    "category": "pet_wear",
+    "name": "Bellhop Hat",
+    "rarity": "Uncommon",
+    "source": "Halloween 2026",
+    "image": "/images/pet_wear/Bellhop-Hat-Uncommon-from-Halloween-2026.svg",
+    "value": null,
+    "valueUnit": null
+  },
+  {
     "id": "beluga-badge",
     "category": "pet_wear",
     "name": "Beluga Badge",
@@ -19006,6 +19506,16 @@
     "rarity": "Ultra Rare",
     "source": "Accessory Chest",
     "image": "/images/pet_wear/Bionic-Arms-Ultra-Rare-from-Accessory-Chest.png",
+    "value": null,
+    "valueUnit": null
+  },
+  {
+    "id": "birthday-cake-hat",
+    "category": "pet_wear",
+    "name": "Birthday Cake Hat",
+    "rarity": "Uncommon",
+    "source": "Birthday 2026 Event",
+    "image": "/images/pet_wear/Birthday-Cake-Hat-Uncommon-from-Birthday-2026-Event.svg",
     "value": null,
     "valueUnit": null
   },
@@ -19136,6 +19646,16 @@
     "rarity": "Common",
     "source": "Hat Shop",
     "image": "/images/pet_wear/Black-Sneakers-Common-from-Hat-Shop.png",
+    "value": null,
+    "valueUnit": null
+  },
+  {
+    "id": "black-water-boots",
+    "category": "pet_wear",
+    "name": "Black Water Boots",
+    "rarity": "Uncommon",
+    "source": "Halloween 2026",
+    "image": "/images/pet_wear/Black-Water-Boots-Uncommon-from-Halloween-2026.svg",
     "value": null,
     "valueUnit": null
   },
@@ -19390,6 +19910,16 @@
     "valueUnit": null
   },
   {
+    "id": "bunch-of-balloons",
+    "category": "pet_wear",
+    "name": "Bunch Of Balloons",
+    "rarity": "Rare",
+    "source": "Birthday 2026 Event",
+    "image": "/images/pet_wear/Bunch-Of-Balloons-Rare-from-Birthday-2026-Event.svg",
+    "value": null,
+    "valueUnit": null
+  },
+  {
     "id": "bunny-ear-tiara",
     "category": "pet_wear",
     "name": "Bunny Ear Tiara",
@@ -19406,6 +19936,16 @@
     "rarity": "Uncommon",
     "source": "Accessory Chest",
     "image": "/images/pet_wear/Bunny-Straw-Hat-Uncommon-from-Accessory-Chest.png",
+    "value": null,
+    "valueUnit": null
+  },
+  {
+    "id": "bunting-collar",
+    "category": "pet_wear",
+    "name": "Bunting Collar",
+    "rarity": "Common",
+    "source": "Birthday 2026 Event",
+    "image": "/images/pet_wear/Bunting-Collar-Common-from-Birthday-2026-Event.svg",
     "value": null,
     "valueUnit": null
   },
@@ -19516,6 +20056,16 @@
     "rarity": "Rare",
     "source": "Hat Shop",
     "image": "/images/pet_wear/Buzz-Off!-Skateboard-Rare-from-Hat-Shop.png",
+    "value": null,
+    "valueUnit": null
+  },
+  {
+    "id": "buzzing-honeypot-hat",
+    "category": "pet_wear",
+    "name": "Buzzing Honeypot Hat",
+    "rarity": "Legendary",
+    "source": "Bee Nice Merch",
+    "image": "/images/pet_wear/Buzzing-Honeypot-Hat-Legendary-from-Bee-Nice-Merch.svg",
     "value": null,
     "valueUnit": null
   },
@@ -20450,6 +21000,36 @@
     "valueUnit": null
   },
   {
+    "id": "designer-brooch",
+    "category": "pet_wear",
+    "name": "Designer Brooch",
+    "rarity": "Ultra Rare",
+    "source": "Winter 2026",
+    "image": "/images/pet_wear/Designer-Brooch-Ultra-Rare-from-Winter-2026.svg",
+    "value": null,
+    "valueUnit": null
+  },
+  {
+    "id": "designer-handbag",
+    "category": "pet_wear",
+    "name": "Designer Handbag",
+    "rarity": "Ultra Rare",
+    "source": "Winter 2026",
+    "image": "/images/pet_wear/Designer-Handbag-Ultra-Rare-from-Winter-2026.svg",
+    "value": null,
+    "valueUnit": null
+  },
+  {
+    "id": "designer-sneakers",
+    "category": "pet_wear",
+    "name": "Designer Sneakers",
+    "rarity": "Ultra Rare",
+    "source": "Winter 2026",
+    "image": "/images/pet_wear/Designer-Sneakers-Ultra-Rare-from-Winter-2026.svg",
+    "value": null,
+    "valueUnit": null
+  },
+  {
     "id": "detective-hat",
     "category": "pet_wear",
     "name": "Detective Hat",
@@ -20656,6 +21236,16 @@
     "rarity": "Rare",
     "source": "Easter 2024",
     "image": "/images/pet_wear/Easter-Egg-Friends-Rare-from-Easter-2024.png",
+    "value": null,
+    "valueUnit": null
+  },
+  {
+    "id": "eaten-cookie",
+    "category": "pet_wear",
+    "name": "Eaten Cookie",
+    "rarity": "Rare",
+    "source": "Winter 2026",
+    "image": "/images/pet_wear/Eaten-Cookie-Rare-from-Winter-2026.svg",
     "value": null,
     "valueUnit": null
   },
@@ -22180,12 +22770,32 @@
     "valueUnit": null
   },
   {
+    "id": "gift-bow",
+    "category": "pet_wear",
+    "name": "Gift Bow",
+    "rarity": "Common",
+    "source": "Winter 2026",
+    "image": "/images/pet_wear/Gift-Bow-Common-from-Winter-2026.svg",
+    "value": null,
+    "valueUnit": null
+  },
+  {
     "id": "gingerbread-beard",
     "category": "pet_wear",
     "name": "Gingerbread Beard",
     "rarity": "Uncommon",
     "source": "Winter 2024",
     "image": "/images/pet_wear/Gingerbread-Beard-Uncommon-from-Winter-2024.png",
+    "value": null,
+    "valueUnit": null
+  },
+  {
+    "id": "gingerbread-necklace",
+    "category": "pet_wear",
+    "name": "Gingerbread Necklace",
+    "rarity": "Uncommon",
+    "source": "Winter 2026",
+    "image": "/images/pet_wear/Gingerbread-Necklace-Uncommon-from-Winter-2026.svg",
     "value": null,
     "valueUnit": null
   },
@@ -22286,6 +22896,26 @@
     "rarity": "Common",
     "source": "Rain Weather Update",
     "image": "/images/pet_wear/Glowing-Skull-Key-Common-from-Rain-Weather-Update.png",
+    "value": null,
+    "valueUnit": null
+  },
+  {
+    "id": "glyptodon-shell-shoes",
+    "category": "pet_wear",
+    "name": "Glyptodon Shell Shoes",
+    "rarity": "Uncommon",
+    "source": "Summer Camp 2026",
+    "image": "/images/pet_wear/Glyptodon-Shell-Shoes-Uncommon-from-Summer-Camp-2026.svg",
+    "value": null,
+    "valueUnit": null
+  },
+  {
+    "id": "glyptodons-here-helmet",
+    "category": "pet_wear",
+    "name": "Glyptodons Here Helmet",
+    "rarity": "Common",
+    "source": "Summer Camp 2026",
+    "image": "/images/pet_wear/Glyptodons-Here-Helmet-Common-from-Summer-Camp-2026.svg",
     "value": null,
     "valueUnit": null
   },
@@ -22940,6 +23570,16 @@
     "valueUnit": null
   },
   {
+    "id": "hive-backpack",
+    "category": "pet_wear",
+    "name": "Hive Backpack",
+    "rarity": "Legendary",
+    "source": "Bee Nice Merch",
+    "image": "/images/pet_wear/Hive-Backpack-Legendary-from-Bee-Nice-Merch.svg",
+    "value": null,
+    "valueUnit": null
+  },
+  {
     "id": "holly-crown",
     "category": "pet_wear",
     "name": "Holly Crown",
@@ -23346,6 +23986,16 @@
     "rarity": "Uncommon",
     "source": "Accessory Chest",
     "image": "/images/pet_wear/Joystick-Controller-Uncommon-from-Accessory-Chest.png",
+    "value": null,
+    "valueUnit": null
+  },
+  {
+    "id": "jumpscare-badge",
+    "category": "pet_wear",
+    "name": "Jumpscare Badge",
+    "rarity": "Common",
+    "source": "Halloween 2026",
+    "image": "/images/pet_wear/Jumpscare-Badge-Common-from-Halloween-2026.svg",
     "value": null,
     "valueUnit": null
   },
@@ -24020,6 +24670,16 @@
     "valueUnit": null
   },
   {
+    "id": "mechanical-bolt-mask",
+    "category": "pet_wear",
+    "name": "Mechanical Bolt Mask",
+    "rarity": "Rare",
+    "source": "Halloween 2026",
+    "image": "/images/pet_wear/Mechanical-Bolt-Mask-Rare-from-Halloween-2026.svg",
+    "value": null,
+    "valueUnit": null
+  },
+  {
     "id": "microphone",
     "category": "pet_wear",
     "name": "Microphone",
@@ -24036,6 +24696,16 @@
     "rarity": "Ultra Rare",
     "source": "Halloween 2024",
     "image": "/images/pet_wear/Midnight-Wings-Ultra-Rare-from-Halloween-2024.png",
+    "value": null,
+    "valueUnit": null
+  },
+  {
+    "id": "milk-mustache",
+    "category": "pet_wear",
+    "name": "Milk Mustache",
+    "rarity": "Uncommon",
+    "source": "Winter 2026",
+    "image": "/images/pet_wear/Milk-Mustache-Uncommon-from-Winter-2026.svg",
     "value": null,
     "valueUnit": null
   },
@@ -24920,6 +25590,16 @@
     "valueUnit": null
   },
   {
+    "id": "pro-ghost-blaster",
+    "category": "pet_wear",
+    "name": "Pro Ghost Blaster",
+    "rarity": "Legendary",
+    "source": "Halloween 2026 (Robux)",
+    "image": "/images/pet_wear/Pro-Ghost-Blaster-Legendary-from-Halloween-2026-(Robux).svg",
+    "value": null,
+    "valueUnit": null
+  },
+  {
     "id": "propeller-hat",
     "category": "pet_wear",
     "name": "Propeller Hat",
@@ -25026,6 +25706,16 @@
     "rarity": "Common",
     "source": "Desert Weather Map",
     "image": "/images/pet_wear/Pyramids-Badge-Common-from-Desert-Weather-Map.png",
+    "value": null,
+    "valueUnit": null
+  },
+  {
+    "id": "queen-bee-slippers",
+    "category": "pet_wear",
+    "name": "Queen Bee Slippers",
+    "rarity": "Legendary",
+    "source": "Bee Nice Merch",
+    "image": "/images/pet_wear/Queen-Bee-Slippers-Legendary-from-Bee-Nice-Merch.svg",
     "value": null,
     "valueUnit": null
   },
@@ -25370,6 +26060,16 @@
     "valueUnit": null
   },
   {
+    "id": "reindeer-dragon-antlers",
+    "category": "pet_wear",
+    "name": "Reindeer Dragon Antlers",
+    "rarity": "Ultra Rare",
+    "source": "Winter 2026",
+    "image": "/images/pet_wear/Reindeer-Dragon-Antlers-Ultra-Rare-from-Winter-2026.svg",
+    "value": null,
+    "valueUnit": null
+  },
+  {
     "id": "reindeer-hood",
     "category": "pet_wear",
     "name": "Reindeer Hood",
@@ -25610,6 +26310,16 @@
     "valueUnit": null
   },
   {
+    "id": "s-mores-earrings",
+    "category": "pet_wear",
+    "name": "S'mores Earrings",
+    "rarity": "Uncommon",
+    "source": "Summer Camp 2026",
+    "image": "/images/pet_wear/S'mores-Earrings-Uncommon-from-Summer-Camp-2026.svg",
+    "value": null,
+    "valueUnit": null
+  },
+  {
     "id": "sack-of-cash",
     "category": "pet_wear",
     "name": "Sack of Cash",
@@ -25776,6 +26486,16 @@
     "rarity": "Rare",
     "source": "Summer Festival 2025",
     "image": "/images/pet_wear/Sea-Monster-Friend-Rare-from-Summer-Festival-2025.png",
+    "value": null,
+    "valueUnit": null
+  },
+  {
+    "id": "secret-agent-tie",
+    "category": "pet_wear",
+    "name": "Secret Agent Tie",
+    "rarity": "Uncommon",
+    "source": "Stray Case Update 2026",
+    "image": "/images/pet_wear/Secret-Agent-Tie-Uncommon-from-Stray-Case-Update-2026.svg",
     "value": null,
     "valueUnit": null
   },
@@ -26090,12 +26810,32 @@
     "valueUnit": null
   },
   {
+    "id": "slothula-fangs",
+    "category": "pet_wear",
+    "name": "Slothula Fangs",
+    "rarity": "Rare",
+    "source": "Halloween 2026",
+    "image": "/images/pet_wear/Slothula-Fangs-Rare-from-Halloween-2026.svg",
+    "value": null,
+    "valueUnit": null
+  },
+  {
     "id": "snack-and-beverage-carrier",
     "category": "pet_wear",
     "name": "Snack and Beverage Carrier",
     "rarity": "Uncommon",
     "source": "Accessory Chest",
     "image": "/images/pet_wear/Snack-and-Beverage-Carrier-Uncommon-from-Accessory-Chest.png",
+    "value": null,
+    "valueUnit": null
+  },
+  {
+    "id": "sneaky-newspaper",
+    "category": "pet_wear",
+    "name": "Sneaky Newspaper",
+    "rarity": "Common",
+    "source": "Stray Case Update 2026",
+    "image": "/images/pet_wear/Sneaky-Newspaper-Common-from-Stray-Case-Update-2026.svg",
     "value": null,
     "valueUnit": null
   },
@@ -26470,6 +27210,16 @@
     "valueUnit": null
   },
   {
+    "id": "spy-fedora",
+    "category": "pet_wear",
+    "name": "Spy Fedora",
+    "rarity": "Uncommon",
+    "source": "Stray Case Update 2026",
+    "image": "/images/pet_wear/Spy-Fedora-Uncommon-from-Stray-Case-Update-2026.svg",
+    "value": null,
+    "valueUnit": null
+  },
+  {
     "id": "spyglass-glasses",
     "category": "pet_wear",
     "name": "Spyglass Glasses",
@@ -26646,6 +27396,16 @@
     "rarity": "Rare",
     "source": "Hat Shop",
     "image": "/images/pet_wear/Strawberry-Hat-Rare-from-Hat-Shop.png",
+    "value": null,
+    "valueUnit": null
+  },
+  {
+    "id": "strawberry-pacifier",
+    "category": "pet_wear",
+    "name": "Strawberry Pacifier",
+    "rarity": "Rare",
+    "source": "Winter 2026",
+    "image": "/images/pet_wear/Strawberry-Pacifier-Rare-from-Winter-2026.svg",
     "value": null,
     "valueUnit": null
   },
@@ -26906,6 +27666,16 @@
     "rarity": "Uncommon",
     "source": "Summer State Fair 2024",
     "image": "/images/pet_wear/Target-Board-Uncommon-from-Summer-State-Fair-2024.png",
+    "value": null,
+    "valueUnit": null
+  },
+  {
+    "id": "teddy-bear-hood",
+    "category": "pet_wear",
+    "name": "Teddy Bear Hood",
+    "rarity": "Rare",
+    "source": "Winter 2026",
+    "image": "/images/pet_wear/Teddy-Bear-Hood-Rare-from-Winter-2026.svg",
     "value": null,
     "valueUnit": null
   },
@@ -27890,6 +28660,16 @@
     "valueUnit": null
   },
   {
+    "id": "2026-ornament-sticker",
+    "category": "stickers",
+    "name": "2026 Ornament Sticker",
+    "rarity": "Common",
+    "source": "Christmas 2026 Sticker Pack",
+    "image": "/images/stickers/2026-Ornament-Sticker-Common-from-Christmas-2026-Sticker-Pack.svg",
+    "value": null,
+    "valueUnit": null
+  },
+  {
     "id": "2d-kitty-sticker",
     "category": "stickers",
     "name": "2D Kitty Sticker",
@@ -28016,6 +28796,16 @@
     "rarity": "Common",
     "source": "Fire Dimension Sticker Pack",
     "image": "/images/stickers/Ash-Zebra-Sticker-Common-from-Fire-Dimension-Sticker-Pack.png",
+    "value": null,
+    "valueUnit": null
+  },
+  {
+    "id": "aurelicorn-sticker",
+    "category": "stickers",
+    "name": "Aurelicorn Sticker",
+    "rarity": "Legendary",
+    "source": "Christmas 2026 Sticker Pack",
+    "image": "/images/stickers/Aurelicorn-Sticker-Legendary-from-Christmas-2026-Sticker-Pack.svg",
     "value": null,
     "valueUnit": null
   },
@@ -28150,6 +28940,16 @@
     "valueUnit": null
   },
   {
+    "id": "black-candles-sticker",
+    "category": "stickers",
+    "name": "Black Candles Sticker",
+    "rarity": "Uncommon",
+    "source": "Halloween Sticker Pack",
+    "image": "/images/stickers/Black-Candles-Sticker-Uncommon-from-Halloween-Sticker-Pack.svg",
+    "value": null,
+    "valueUnit": null
+  },
+  {
     "id": "blazing-lion-animated-sticker",
     "category": "stickers",
     "name": "Blazing Lion Animated Sticker",
@@ -28180,12 +28980,42 @@
     "valueUnit": null
   },
   {
+    "id": "bobageist-sticker",
+    "category": "stickers",
+    "name": "Bobageist Sticker",
+    "rarity": "Uncommon",
+    "source": "Halloween 2026 Sticker Pack",
+    "image": "/images/stickers/Bobageist-Sticker-Uncommon-from-Halloween-2026-Sticker-Pack.svg",
+    "value": null,
+    "valueUnit": null
+  },
+  {
+    "id": "boohoo-sticker",
+    "category": "stickers",
+    "name": "Boohoo Sticker",
+    "rarity": "Rare",
+    "source": "Halloween 2026 Sticker Pack",
+    "image": "/images/stickers/Boohoo-Sticker-Rare-from-Halloween-2026-Sticker-Pack.svg",
+    "value": null,
+    "valueUnit": null
+  },
+  {
     "id": "border-collie-sticker",
     "category": "stickers",
     "name": "Border Collie Sticker",
     "rarity": "Ultra Rare",
     "source": "Sugarfest 2026 Sticker Pack",
     "image": "/images/stickers/Border-Collie-Sticker-Ultra-Rare-from-Sugarfest-2026-Sticker-Pack.png",
+    "value": null,
+    "valueUnit": null
+  },
+  {
+    "id": "bow-sticker",
+    "category": "stickers",
+    "name": "Bow Sticker",
+    "rarity": "Uncommon",
+    "source": "Winter Sticker Pack",
+    "image": "/images/stickers/Bow-Sticker-Uncommon-from-Winter-Sticker-Pack.svg",
     "value": null,
     "valueUnit": null
   },
@@ -28200,12 +29030,42 @@
     "valueUnit": null
   },
   {
+    "id": "bubblegeist-sticker",
+    "category": "stickers",
+    "name": "Bubblegeist Sticker",
+    "rarity": "Uncommon",
+    "source": "Halloween 2026 Sticker Pack",
+    "image": "/images/stickers/Bubblegeist-Sticker-Uncommon-from-Halloween-2026-Sticker-Pack.svg",
+    "value": null,
+    "valueUnit": null
+  },
+  {
+    "id": "budgie-witch-sticker",
+    "category": "stickers",
+    "name": "Budgie Witch Sticker",
+    "rarity": "Common",
+    "source": "Halloween 2026 Sticker Pack",
+    "image": "/images/stickers/Budgie-Witch-Sticker-Common-from-Halloween-2026-Sticker-Pack.svg",
+    "value": null,
+    "valueUnit": null
+  },
+  {
     "id": "bullfrog-sticker",
     "category": "stickers",
     "name": "Bullfrog Sticker",
     "rarity": "Common",
     "source": "Standard Sticker Pack",
     "image": "/images/stickers/Bullfrog-Sticker-Common-from-Standard-Sticker-Pack.png",
+    "value": null,
+    "valueUnit": null
+  },
+  {
+    "id": "bunch-of-bats-sticker",
+    "category": "stickers",
+    "name": "Bunch of Bats Sticker",
+    "rarity": "Uncommon",
+    "source": "Halloween Sticker Pack",
+    "image": "/images/stickers/Bunch-of-Bats-Sticker-Uncommon-from-Halloween-Sticker-Pack.svg",
     "value": null,
     "valueUnit": null
   },
@@ -28270,6 +29130,16 @@
     "valueUnit": null
   },
   {
+    "id": "candy-cane-sticker",
+    "category": "stickers",
+    "name": "Candy Cane Sticker",
+    "rarity": "Uncommon",
+    "source": "Winter Sticker Pack",
+    "image": "/images/stickers/Candy-Cane-Sticker-Uncommon-from-Winter-Sticker-Pack.svg",
+    "value": null,
+    "valueUnit": null
+  },
+  {
     "id": "candy-sticker",
     "category": "stickers",
     "name": "Candy Sticker",
@@ -28316,6 +29186,16 @@
     "rarity": "Ultra Rare",
     "source": "Pets Plus Sticker Pack",
     "image": "/images/stickers/Capricorn-Sticker-Ultra-Rare-from-Pets-Plus-Sticker-Pack.png",
+    "value": null,
+    "valueUnit": null
+  },
+  {
+    "id": "caramelgeist-sticker",
+    "category": "stickers",
+    "name": "Caramelgeist Sticker",
+    "rarity": "Common",
+    "source": "Halloween 2026 Sticker Pack",
+    "image": "/images/stickers/Caramelgeist-Sticker-Common-from-Halloween-2026-Sticker-Pack.svg",
     "value": null,
     "valueUnit": null
   },
@@ -28440,6 +29320,16 @@
     "valueUnit": null
   },
   {
+    "id": "christmas-2026-sticker-pack",
+    "category": "stickers",
+    "name": "Christmas 2026 Sticker Pack",
+    "rarity": "Rare",
+    "source": "Winter 2026",
+    "image": "/images/stickers/Christmas-2026-Sticker-Pack-Rare-from-Winter-2026.svg",
+    "value": null,
+    "valueUnit": null
+  },
+  {
     "id": "christmas-dog-sticker",
     "category": "stickers",
     "name": "Christmas Dog Sticker",
@@ -28476,6 +29366,16 @@
     "rarity": "Common",
     "source": "Winter 2024 Sticker Pack",
     "image": "/images/stickers/Christmas-Tree-Sticker-Common-from-Winter-2024-Sticker-Pack.png",
+    "value": null,
+    "valueUnit": null
+  },
+  {
+    "id": "clockwork-mouse-sticker",
+    "category": "stickers",
+    "name": "Clockwork Mouse Sticker",
+    "rarity": "Common",
+    "source": "Christmas 2026 Sticker Pack",
+    "image": "/images/stickers/Clockwork-Mouse-Sticker-Common-from-Christmas-2026-Sticker-Pack.svg",
     "value": null,
     "valueUnit": null
   },
@@ -28626,6 +29526,16 @@
     "rarity": "Ultra Rare",
     "source": "Premium Sticker Pack",
     "image": "/images/stickers/Dalmatian-Sticker-Ultra-Rare-from-Premium-Sticker-Pack.png",
+    "value": null,
+    "valueUnit": null
+  },
+  {
+    "id": "dance-of-hatchlings-sticker",
+    "category": "stickers",
+    "name": "Dance of Hatchlings Sticker",
+    "rarity": "Legendary",
+    "source": "Christmas 2026 Sticker Pack",
+    "image": "/images/stickers/Dance-of-Hatchlings-Sticker-Legendary-from-Christmas-2026-Sticker-Pack.svg",
     "value": null,
     "valueUnit": null
   },
@@ -29150,6 +30060,16 @@
     "valueUnit": null
   },
   {
+    "id": "ghost-wolf-sticker",
+    "category": "stickers",
+    "name": "Ghost Wolf Sticker",
+    "rarity": "Uncommon",
+    "source": "Halloween Sticker Pack",
+    "image": "/images/stickers/Ghost-Wolf-Sticker-Uncommon-from-Halloween-Sticker-Pack.svg",
+    "value": null,
+    "valueUnit": null
+  },
+  {
     "id": "ginger-cat-sticker",
     "category": "stickers",
     "name": "Ginger Cat Sticker",
@@ -29176,6 +30096,16 @@
     "rarity": "Rare",
     "source": "Winter 2025 (Advent Calendar)",
     "image": "/images/stickers/Gingerbread-Reindeer-Sticker-Rare-from-Winter-2025-(Advent-Calendar).png",
+    "value": null,
+    "valueUnit": null
+  },
+  {
+    "id": "gingerbread-sticker",
+    "category": "stickers",
+    "name": "Gingerbread Sticker",
+    "rarity": "Uncommon",
+    "source": "Winter Sticker Pack",
+    "image": "/images/stickers/Gingerbread-Sticker-Uncommon-from-Winter-Sticker-Pack.svg",
     "value": null,
     "valueUnit": null
   },
@@ -29310,6 +30240,26 @@
     "valueUnit": null
   },
   {
+    "id": "halloween-2026-sticker-pack",
+    "category": "stickers",
+    "name": "Halloween 2026 Sticker Pack",
+    "rarity": "Rare",
+    "source": "Halloween 2026",
+    "image": "/images/stickers/Halloween-2026-Sticker-Pack-Rare-from-Halloween-2026.svg",
+    "value": null,
+    "valueUnit": null
+  },
+  {
+    "id": "halloween-sticker-pack",
+    "category": "stickers",
+    "name": "Halloween Sticker Pack",
+    "rarity": "Uncommon",
+    "source": "Halloween 2026",
+    "image": "/images/stickers/Halloween-Sticker-Pack-Uncommon-from-Halloween-2026.svg",
+    "value": null,
+    "valueUnit": null
+  },
+  {
     "id": "hammerhead-shark-sticker",
     "category": "stickers",
     "name": "Hammerhead Shark Sticker",
@@ -29406,6 +30356,36 @@
     "rarity": "Common",
     "source": "State Fair Sticker Pack",
     "image": "/images/stickers/Hermit-Crab-Sticker-Common-from-State-Fair-Sticker-Pack.png",
+    "value": null,
+    "valueUnit": null
+  },
+  {
+    "id": "holly-moth-sticker",
+    "category": "stickers",
+    "name": "Holly Moth Sticker",
+    "rarity": "Rare",
+    "source": "Christmas 2026 Sticker Pack",
+    "image": "/images/stickers/Holly-Moth-Sticker-Rare-from-Christmas-2026-Sticker-Pack.svg",
+    "value": null,
+    "valueUnit": null
+  },
+  {
+    "id": "holly-sticker",
+    "category": "stickers",
+    "name": "Holly Sticker",
+    "rarity": "Uncommon",
+    "source": "Winter Sticker Pack",
+    "image": "/images/stickers/Holly-Sticker-Uncommon-from-Winter-Sticker-Pack.svg",
+    "value": null,
+    "valueUnit": null
+  },
+  {
+    "id": "hot-cocoa-sticker",
+    "category": "stickers",
+    "name": "Hot Cocoa Sticker",
+    "rarity": "Uncommon",
+    "source": "Winter Sticker Pack",
+    "image": "/images/stickers/Hot-Cocoa-Sticker-Uncommon-from-Winter-Sticker-Pack.svg",
     "value": null,
     "valueUnit": null
   },
@@ -29540,6 +30520,26 @@
     "valueUnit": null
   },
   {
+    "id": "jack-o-lantern-sticker",
+    "category": "stickers",
+    "name": "Jack O Lantern Sticker",
+    "rarity": "Uncommon",
+    "source": "Halloween Sticker Pack",
+    "image": "/images/stickers/Jack-O-Lantern-Sticker-Uncommon-from-Halloween-Sticker-Pack.svg",
+    "value": null,
+    "valueUnit": null
+  },
+  {
+    "id": "jacobin-pigeon-cooing-at-shoebill-sticker",
+    "category": "stickers",
+    "name": "Jacobin Pigeon Cooing at Shoebill Sticker",
+    "rarity": "Legendary",
+    "source": "Halloween 2026 Sticker Pack",
+    "image": "/images/stickers/Jacobin-Pigeon-Cooing-at-Shoebill-Sticker-Legendary-from-Halloween-2026-Sticker-Pack.svg",
+    "value": null,
+    "valueUnit": null
+  },
+  {
     "id": "jekyll-hydra-animated-sticker",
     "category": "stickers",
     "name": "Jekyll Hydra Animated Sticker",
@@ -29556,6 +30556,16 @@
     "rarity": "Ultra Rare",
     "source": "Ocean Sticker Pack",
     "image": "/images/stickers/Jellyfish-Sticker-Ultra-Rare-from-Ocean-Sticker-Pack.png",
+    "value": null,
+    "valueUnit": null
+  },
+  {
+    "id": "jester-dragon-sticker",
+    "category": "stickers",
+    "name": "Jester Dragon Sticker",
+    "rarity": "Ultra Rare",
+    "source": "Halloween 2026 Sticker Pack",
+    "image": "/images/stickers/Jester-Dragon-Sticker-Ultra-Rare-from-Halloween-2026-Sticker-Pack.svg",
     "value": null,
     "valueUnit": null
   },
@@ -29606,6 +30616,16 @@
     "rarity": "Rare",
     "source": "Vol 2 Pets Plus Sticker Pack",
     "image": "/images/stickers/Jumping-Banded-Palm-Civet-Sticker-Rare-from-Vol-2-Pets-Plus-Sticker-Pack.png",
+    "value": null,
+    "valueUnit": null
+  },
+  {
+    "id": "jumpscare-sticker",
+    "category": "stickers",
+    "name": "Jumpscare Sticker",
+    "rarity": "Ultra Rare",
+    "source": "Halloween 2026 Sticker Pack",
+    "image": "/images/stickers/Jumpscare-Sticker-Ultra-Rare-from-Halloween-2026-Sticker-Pack.svg",
     "value": null,
     "valueUnit": null
   },
@@ -29806,6 +30826,16 @@
     "rarity": "Ultra Rare",
     "source": "Pets Plus Sticker Pack",
     "image": "/images/stickers/Lavender-Dragon-Sticker-Ultra-Rare-from-Pets-Plus-Sticker-Pack.png",
+    "value": null,
+    "valueUnit": null
+  },
+  {
+    "id": "lebkuchilla-sticker",
+    "category": "stickers",
+    "name": "Lebkuchilla Sticker",
+    "rarity": "Ultra Rare",
+    "source": "Christmas 2026 Sticker Pack",
+    "image": "/images/stickers/Lebkuchilla-Sticker-Ultra-Rare-from-Christmas-2026-Sticker-Pack.svg",
     "value": null,
     "valueUnit": null
   },
@@ -30080,12 +31110,32 @@
     "valueUnit": null
   },
   {
+    "id": "monster-mansion-sticker",
+    "category": "stickers",
+    "name": "Monster Mansion Sticker",
+    "rarity": "Rare",
+    "source": "Halloween 2026 Sticker Pack",
+    "image": "/images/stickers/Monster-Mansion-Sticker-Rare-from-Halloween-2026-Sticker-Pack.svg",
+    "value": null,
+    "valueUnit": null
+  },
+  {
     "id": "moon-rabbit-sticker",
     "category": "stickers",
     "name": "Moon Rabbit Sticker",
     "rarity": "Rare",
     "source": "Sugarfest 2026 Sticker Pack",
     "image": "/images/stickers/Moon-Rabbit-Sticker-Rare-from-Sugarfest-2026-Sticker-Pack.png",
+    "value": null,
+    "valueUnit": null
+  },
+  {
+    "id": "moon-sticker",
+    "category": "stickers",
+    "name": "Moon Sticker",
+    "rarity": "Uncommon",
+    "source": "Halloween Sticker Pack",
+    "image": "/images/stickers/Moon-Sticker-Uncommon-from-Halloween-Sticker-Pack.svg",
     "value": null,
     "valueUnit": null
   },
@@ -30280,6 +31330,16 @@
     "valueUnit": null
   },
   {
+    "id": "patchy-and-bolt-sticker",
+    "category": "stickers",
+    "name": "Patchy and Bolt Sticker",
+    "rarity": "Legendary",
+    "source": "Halloween 2026 Sticker Pack",
+    "image": "/images/stickers/Patchy-and-Bolt-Sticker-Legendary-from-Halloween-2026-Sticker-Pack.svg",
+    "value": null,
+    "valueUnit": null
+  },
+  {
     "id": "patchy-bear-sticker",
     "category": "stickers",
     "name": "Patchy Bear Sticker",
@@ -30430,6 +31490,16 @@
     "valueUnit": null
   },
   {
+    "id": "pom-pom-lemming-sticker",
+    "category": "stickers",
+    "name": "Pom Pom Lemming Sticker",
+    "rarity": "Uncommon",
+    "source": "Christmas 2026 Sticker Pack",
+    "image": "/images/stickers/Pom-Pom-Lemming-Sticker-Uncommon-from-Christmas-2026-Sticker-Pack.svg",
+    "value": null,
+    "valueUnit": null
+  },
+  {
     "id": "poodle-sticker",
     "category": "stickers",
     "name": "Poodle Sticker",
@@ -30456,6 +31526,16 @@
     "rarity": "Legendary",
     "source": "Toy Shop",
     "image": "/images/stickers/Premium-Sticker-Pack-Legendary-from-Toy-Shop.png",
+    "value": null,
+    "valueUnit": null
+  },
+  {
+    "id": "present-pile-sticker",
+    "category": "stickers",
+    "name": "Present Pile Sticker",
+    "rarity": "Uncommon",
+    "source": "Winter Sticker Pack",
+    "image": "/images/stickers/Present-Pile-Sticker-Uncommon-from-Winter-Sticker-Pack.svg",
     "value": null,
     "valueUnit": null
   },
@@ -30630,6 +31710,16 @@
     "valueUnit": null
   },
   {
+    "id": "red-bauble-sticker",
+    "category": "stickers",
+    "name": "Red Bauble Sticker",
+    "rarity": "Uncommon",
+    "source": "Winter Sticker Pack",
+    "image": "/images/stickers/Red-Bauble-Sticker-Uncommon-from-Winter-Sticker-Pack.svg",
+    "value": null,
+    "valueUnit": null
+  },
+  {
     "id": "red-cardinal-sticker",
     "category": "stickers",
     "name": "Red Cardinal Sticker",
@@ -30650,12 +31740,32 @@
     "valueUnit": null
   },
   {
+    "id": "reindeer-dragon-sticker",
+    "category": "stickers",
+    "name": "Reindeer Dragon Sticker",
+    "rarity": "Legendary",
+    "source": "Christmas 2026 Sticker Pack",
+    "image": "/images/stickers/Reindeer-Dragon-Sticker-Legendary-from-Christmas-2026-Sticker-Pack.svg",
+    "value": null,
+    "valueUnit": null
+  },
+  {
     "id": "reindeer-sticker",
     "category": "stickers",
     "name": "Reindeer Sticker",
     "rarity": "Uncommon",
     "source": "Winter 2024 Sticker Pack",
     "image": "/images/stickers/Reindeer-Sticker-Uncommon-from-Winter-2024-Sticker-Pack.png",
+    "value": null,
+    "valueUnit": null
+  },
+  {
+    "id": "rest-in-peace-sticker",
+    "category": "stickers",
+    "name": "Rest in Peace Sticker",
+    "rarity": "Uncommon",
+    "source": "Halloween Sticker Pack",
+    "image": "/images/stickers/Rest-in-Peace-Sticker-Uncommon-from-Halloween-Sticker-Pack.svg",
     "value": null,
     "valueUnit": null
   },
@@ -30706,6 +31816,16 @@
     "rarity": "Legendary",
     "source": "Cherry Blossom 2025 Sticker Pack",
     "image": "/images/stickers/Sakura-Spirit-Sticker-Legendary-from-Cherry-Blossom-2025-Sticker-Pack.png",
+    "value": null,
+    "valueUnit": null
+  },
+  {
+    "id": "santa-hat-sticker",
+    "category": "stickers",
+    "name": "Santa Hat Sticker",
+    "rarity": "Uncommon",
+    "source": "Winter Sticker Pack",
+    "image": "/images/stickers/Santa-Hat-Sticker-Uncommon-from-Winter-Sticker-Pack.svg",
     "value": null,
     "valueUnit": null
   },
@@ -30940,6 +32060,16 @@
     "valueUnit": null
   },
   {
+    "id": "skating-globe-animated-sticker",
+    "category": "stickers",
+    "name": "Skating Globe Animated Sticker",
+    "rarity": "Legendary",
+    "source": "Winter Sticker Pack",
+    "image": "/images/stickers/Skating-Globe-Animated-Sticker-Legendary-from-Winter-Sticker-Pack.svg",
+    "value": null,
+    "valueUnit": null
+  },
+  {
     "id": "skele-rex-sticker",
     "category": "stickers",
     "name": "Skele Rex Sticker",
@@ -30990,6 +32120,16 @@
     "valueUnit": null
   },
   {
+    "id": "slothula-transformation-animated-sticker",
+    "category": "stickers",
+    "name": "Slothula Transformation Animated Sticker",
+    "rarity": "Legendary",
+    "source": "Halloween 2026 Sticker Pack",
+    "image": "/images/stickers/Slothula-Transformation-Animated-Sticker-Legendary-from-Halloween-2026-Sticker-Pack.svg",
+    "value": null,
+    "valueUnit": null
+  },
+  {
     "id": "slug-sticker",
     "category": "stickers",
     "name": "Slug Sticker",
@@ -31006,6 +32146,16 @@
     "rarity": "Uncommon",
     "source": "Sugarfest 2026 Sticker Pack",
     "image": "/images/stickers/Slug-Sticker-Uncommon-from-Sugarfest-2026-Sticker-Pack.png",
+    "value": null,
+    "valueUnit": null
+  },
+  {
+    "id": "small-sip-potion-sticker",
+    "category": "stickers",
+    "name": "Small Sip Potion Sticker",
+    "rarity": "Uncommon",
+    "source": "Halloween Sticker Pack",
+    "image": "/images/stickers/Small-Sip-Potion-Sticker-Uncommon-from-Halloween-Sticker-Pack.svg",
     "value": null,
     "valueUnit": null
   },
@@ -31050,6 +32200,46 @@
     "valueUnit": null
   },
   {
+    "id": "snowshoe-hare-sticker",
+    "category": "stickers",
+    "name": "Snowshoe Hare Sticker",
+    "rarity": "Rare",
+    "source": "Christmas 2026 Sticker Pack",
+    "image": "/images/stickers/Snowshoe-Hare-Sticker-Rare-from-Christmas-2026-Sticker-Pack.svg",
+    "value": null,
+    "valueUnit": null
+  },
+  {
+    "id": "snowy-bear-sticker",
+    "category": "stickers",
+    "name": "Snowy Bear Sticker",
+    "rarity": "Uncommon",
+    "source": "Christmas 2026 Sticker Pack",
+    "image": "/images/stickers/Snowy-Bear-Sticker-Uncommon-from-Christmas-2026-Sticker-Pack.svg",
+    "value": null,
+    "valueUnit": null
+  },
+  {
+    "id": "snowy-cookie-sticker",
+    "category": "stickers",
+    "name": "Snowy Cookie Sticker",
+    "rarity": "Ultra Rare",
+    "source": "Christmas 2026 Sticker Pack",
+    "image": "/images/stickers/Snowy-Cookie-Sticker-Ultra-Rare-from-Christmas-2026-Sticker-Pack.svg",
+    "value": null,
+    "valueUnit": null
+  },
+  {
+    "id": "snowy-fox-sticker",
+    "category": "stickers",
+    "name": "Snowy Fox Sticker",
+    "rarity": "Ultra Rare",
+    "source": "Christmas 2026 Sticker Pack",
+    "image": "/images/stickers/Snowy-Fox-Sticker-Ultra-Rare-from-Christmas-2026-Sticker-Pack.svg",
+    "value": null,
+    "valueUnit": null
+  },
+  {
     "id": "snowy-mammoth-sticker",
     "category": "stickers",
     "name": "Snowy Mammoth Sticker",
@@ -31066,6 +32256,16 @@
     "rarity": "Legendary",
     "source": "Summer Camp 2026 Sticker Pack",
     "image": "/images/stickers/Solaris-Animated-Sticker-Legendary-from-Summer-Camp-2026-Sticker-Pack.png",
+    "value": null,
+    "valueUnit": null
+  },
+  {
+    "id": "soulfire-animated-sticker",
+    "category": "stickers",
+    "name": "Soulfire Animated Sticker",
+    "rarity": "Legendary",
+    "source": "Halloween Sticker Pack",
+    "image": "/images/stickers/Soulfire-Animated-Sticker-Legendary-from-Halloween-Sticker-Pack.svg",
     "value": null,
     "valueUnit": null
   },
@@ -31130,6 +32330,16 @@
     "valueUnit": null
   },
   {
+    "id": "star-sticker",
+    "category": "stickers",
+    "name": "Star Sticker",
+    "rarity": "Uncommon",
+    "source": "Winter Sticker Pack",
+    "image": "/images/stickers/Star-Sticker-Uncommon-from-Winter-Sticker-Pack.svg",
+    "value": null,
+    "valueUnit": null
+  },
+  {
     "id": "starfish-sticker",
     "category": "stickers",
     "name": "Starfish Sticker",
@@ -31176,6 +32386,16 @@
     "rarity": "Common",
     "source": "Ocean Sticker Pack",
     "image": "/images/stickers/Stingray-Sticker-Common-from-Ocean-Sticker-Pack.png",
+    "value": null,
+    "valueUnit": null
+  },
+  {
+    "id": "stitches-sticker",
+    "category": "stickers",
+    "name": "Stitches Sticker",
+    "rarity": "Ultra Rare",
+    "source": "Halloween 2026 Sticker Pack",
+    "image": "/images/stickers/Stitches-Sticker-Ultra-Rare-from-Halloween-2026-Sticker-Pack.svg",
     "value": null,
     "valueUnit": null
   },
@@ -31300,6 +32520,16 @@
     "valueUnit": null
   },
   {
+    "id": "tinsel-sticker",
+    "category": "stickers",
+    "name": "Tinsel Sticker",
+    "rarity": "Uncommon",
+    "source": "Winter Sticker Pack",
+    "image": "/images/stickers/Tinsel-Sticker-Uncommon-from-Winter-Sticker-Pack.svg",
+    "value": null,
+    "valueUnit": null
+  },
+  {
     "id": "toasty-dreams-sticker",
     "category": "stickers",
     "name": "Toasty Dreams Sticker",
@@ -31376,6 +32606,16 @@
     "rarity": "Common",
     "source": "Ocean Sticker Pack",
     "image": "/images/stickers/Treasure-Chest-Sticker-Common-from-Ocean-Sticker-Pack.png",
+    "value": null,
+    "valueUnit": null
+  },
+  {
+    "id": "treats-sticker",
+    "category": "stickers",
+    "name": "Treats Sticker",
+    "rarity": "Uncommon",
+    "source": "Halloween Sticker Pack",
+    "image": "/images/stickers/Treats-Sticker-Uncommon-from-Halloween-Sticker-Pack.svg",
     "value": null,
     "valueUnit": null
   },
@@ -31680,12 +32920,32 @@
     "valueUnit": null
   },
   {
+    "id": "winter-sticker-pack",
+    "category": "stickers",
+    "name": "Winter Sticker Pack",
+    "rarity": "Uncommon",
+    "source": "Winter 2026",
+    "image": "/images/stickers/Winter-Sticker-Pack-Uncommon-from-Winter-2026.svg",
+    "value": null,
+    "valueUnit": null
+  },
+  {
     "id": "wishing-well-sticker",
     "category": "stickers",
     "name": "Wishing Well Sticker",
     "rarity": "Ultra Rare",
     "source": "Ocean Sticker Pack",
     "image": "/images/stickers/Wishing-Well-Sticker-Ultra-Rare-from-Ocean-Sticker-Pack.png",
+    "value": null,
+    "valueUnit": null
+  },
+  {
+    "id": "witch-s-broom-sticker",
+    "category": "stickers",
+    "name": "Witch's Broom Sticker",
+    "rarity": "Uncommon",
+    "source": "Halloween Sticker Pack",
+    "image": "/images/stickers/Witch's-Broom-Sticker-Uncommon-from-Halloween-Sticker-Pack.svg",
     "value": null,
     "valueUnit": null
   },
@@ -32070,6 +33330,16 @@
     "valueUnit": null
   },
   {
+    "id": "fairy-sleigh-stroller",
+    "category": "strollers",
+    "name": "Fairy Sleigh Stroller",
+    "rarity": "Ultra Rare",
+    "source": "Winter 2026 (Advent Calendar)",
+    "image": "/images/strollers/Fairy-Sleigh-Stroller-Ultra-Rare-from-Winter-2026-(Advent-Calendar).svg",
+    "value": null,
+    "valueUnit": null
+  },
+  {
     "id": "fall-wheelbarrow-stroller",
     "category": "strollers",
     "name": "Fall Wheelbarrow Stroller",
@@ -32310,6 +33580,16 @@
     "valueUnit": null
   },
   {
+    "id": "nest-stroller",
+    "category": "strollers",
+    "name": "Nest Stroller",
+    "rarity": "Rare",
+    "source": "Halloween 2026",
+    "image": "/images/strollers/Nest-Stroller-Rare-from-Halloween-2026.svg",
+    "value": null,
+    "valueUnit": null
+  },
+  {
     "id": "old-lump-of-log-stroller",
     "category": "strollers",
     "name": "Old Lump of Log Stroller",
@@ -32486,6 +33766,16 @@
     "rarity": "Rare",
     "source": "Baby Shop",
     "image": "/images/strollers/Rocket-Ship-Stroller-Rare-from-Baby-Shop.png",
+    "value": null,
+    "valueUnit": null
+  },
+  {
+    "id": "s-mores-stroller",
+    "category": "strollers",
+    "name": "S'mores Stroller",
+    "rarity": "Ultra Rare",
+    "source": "Summer Camp 2026",
+    "image": "/images/strollers/S'mores-Stroller-Ultra-Rare-from-Summer-Camp-2026.svg",
     "value": null,
     "valueUnit": null
   },
@@ -32786,6 +34076,26 @@
     "rarity": "Ultra Rare",
     "source": "Gifts",
     "image": "/images/strollers/Woodland-Cradle-Stroller-Ultra-Rare-from-Gifts.png",
+    "value": null,
+    "valueUnit": null
+  },
+  {
+    "id": "wreath-stroller",
+    "category": "strollers",
+    "name": "Wreath Stroller",
+    "rarity": "Rare",
+    "source": "Winter 2026",
+    "image": "/images/strollers/Wreath-Stroller-Rare-from-Winter-2026.svg",
+    "value": null,
+    "valueUnit": null
+  },
+  {
+    "id": "2x-bucks-potion",
+    "category": "foods",
+    "name": "2x Bucks Potion",
+    "rarity": "Ultra Rare",
+    "source": "Shop Menu November 2026 (Robux)",
+    "image": "/images/foods/2x-Bucks-Potion-Ultra-Rare-from-Shop-Menu-November-2026-(Robux).svg",
     "value": null,
     "valueUnit": null
   },
@@ -33186,6 +34496,16 @@
     "rarity": "Rare",
     "source": "Christmas 2019",
     "image": "/images/foods/Cure-All-Potion-Rare-from-Christmas-2019.png",
+    "value": null,
+    "valueUnit": null
+  },
+  {
+    "id": "cyclone-sponge-bait",
+    "category": "foods",
+    "name": "Cyclone Sponge Bait",
+    "rarity": "Common",
+    "source": "Lightning Dimension",
+    "image": "/images/foods/Cyclone-Sponge-Bait-Common-from-Lightning-Dimension.svg",
     "value": null,
     "valueUnit": null
   },
@@ -33936,6 +35256,16 @@
     "rarity": "Uncommon",
     "source": "Easter 2019",
     "image": "/images/foods/Stars-Egg-Uncommon-from-Easter-2019.png",
+    "value": null,
+    "valueUnit": null
+  },
+  {
+    "id": "storm-chip-cookie-bait",
+    "category": "foods",
+    "name": "Storm Chip Cookie Bait",
+    "rarity": "Common",
+    "source": "Lightning Dimension",
+    "image": "/images/foods/Storm-Chip-Cookie-Bait-Common-from-Lightning-Dimension.svg",
     "value": null,
     "valueUnit": null
   },

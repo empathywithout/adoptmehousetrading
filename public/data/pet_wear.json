@@ -110,6 +110,16 @@
     "valueUnit": null
   },
   {
+    "id": "2027-glasses",
+    "category": "pet_wear",
+    "name": "2027 Glasses",
+    "rarity": "Common",
+    "source": "Winter 2026",
+    "image": "/images/pet_wear/2027-Glasses-Common-from-Winter-2026.svg",
+    "value": null,
+    "valueUnit": null
+  },
+  {
     "id": "2d-glasses",
     "category": "pet_wear",
     "name": "2D Glasses",
@@ -270,12 +280,32 @@
     "valueUnit": null
   },
   {
+    "id": "animated-designer-fascinator",
+    "category": "pet_wear",
+    "name": "Animated Designer Fascinator",
+    "rarity": "Legendary",
+    "source": "Winter 2026",
+    "image": "/images/pet_wear/Animated-Designer-Fascinator-Legendary-from-Winter-2026.svg",
+    "value": null,
+    "valueUnit": null
+  },
+  {
     "id": "antenna",
     "category": "pet_wear",
     "name": "Antenna",
     "rarity": "Common",
     "source": "Hat Shop",
     "image": "/images/pet_wear/Antenna-Common-from-Hat-Shop.png",
+    "value": null,
+    "valueUnit": null
+  },
+  {
+    "id": "ar-glasses",
+    "category": "pet_wear",
+    "name": "AR Glasses",
+    "rarity": "Rare",
+    "source": "Stray Case Update 2026",
+    "image": "/images/pet_wear/AR-Glasses-Rare-from-Stray-Case-Update-2026.svg",
     "value": null,
     "valueUnit": null
   },
@@ -346,6 +376,36 @@
     "rarity": "Ultra Rare",
     "source": "Aztec Temple Trek Event",
     "image": "/images/pet_wear/Aztec-Mask-Ultra-Rare-from-Aztec-Temple-Trek-Event.png",
+    "value": null,
+    "valueUnit": null
+  },
+  {
+    "id": "back-gift-pile",
+    "category": "pet_wear",
+    "name": "Back Gift Pile",
+    "rarity": "Uncommon",
+    "source": "Winter 2026",
+    "image": "/images/pet_wear/Back-Gift-Pile-Uncommon-from-Winter-2026.svg",
+    "value": null,
+    "valueUnit": null
+  },
+  {
+    "id": "back-luggage",
+    "category": "pet_wear",
+    "name": "Back Luggage",
+    "rarity": "Uncommon",
+    "source": "Halloween 2026",
+    "image": "/images/pet_wear/Back-Luggage-Uncommon-from-Halloween-2026.svg",
+    "value": null,
+    "valueUnit": null
+  },
+  {
+    "id": "back-paddle",
+    "category": "pet_wear",
+    "name": "Back Paddle",
+    "rarity": "Common",
+    "source": "Summer Camp 2026",
+    "image": "/images/pet_wear/Back-Paddle-Common-from-Summer-Camp-2026.svg",
     "value": null,
     "valueUnit": null
   },
@@ -610,6 +670,16 @@
     "valueUnit": null
   },
   {
+    "id": "bellhop-hat",
+    "category": "pet_wear",
+    "name": "Bellhop Hat",
+    "rarity": "Uncommon",
+    "source": "Halloween 2026",
+    "image": "/images/pet_wear/Bellhop-Hat-Uncommon-from-Halloween-2026.svg",
+    "value": null,
+    "valueUnit": null
+  },
+  {
     "id": "beluga-badge",
     "category": "pet_wear",
     "name": "Beluga Badge",
@@ -656,6 +726,16 @@
     "rarity": "Ultra Rare",
     "source": "Accessory Chest",
     "image": "/images/pet_wear/Bionic-Arms-Ultra-Rare-from-Accessory-Chest.png",
+    "value": null,
+    "valueUnit": null
+  },
+  {
+    "id": "birthday-cake-hat",
+    "category": "pet_wear",
+    "name": "Birthday Cake Hat",
+    "rarity": "Uncommon",
+    "source": "Birthday 2026 Event",
+    "image": "/images/pet_wear/Birthday-Cake-Hat-Uncommon-from-Birthday-2026-Event.svg",
     "value": null,
     "valueUnit": null
   },
@@ -786,6 +866,16 @@
     "rarity": "Common",
     "source": "Hat Shop",
     "image": "/images/pet_wear/Black-Sneakers-Common-from-Hat-Shop.png",
+    "value": null,
+    "valueUnit": null
+  },
+  {
+    "id": "black-water-boots",
+    "category": "pet_wear",
+    "name": "Black Water Boots",
+    "rarity": "Uncommon",
+    "source": "Halloween 2026",
+    "image": "/images/pet_wear/Black-Water-Boots-Uncommon-from-Halloween-2026.svg",
     "value": null,
     "valueUnit": null
   },
@@ -1040,6 +1130,16 @@
     "valueUnit": null
   },
   {
+    "id": "bunch-of-balloons",
+    "category": "pet_wear",
+    "name": "Bunch Of Balloons",
+    "rarity": "Rare",
+    "source": "Birthday 2026 Event",
+    "image": "/images/pet_wear/Bunch-Of-Balloons-Rare-from-Birthday-2026-Event.svg",
+    "value": null,
+    "valueUnit": null
+  },
+  {
     "id": "bunny-ear-tiara",
     "category": "pet_wear",
     "name": "Bunny Ear Tiara",
@@ -1056,6 +1156,16 @@
     "rarity": "Uncommon",
     "source": "Accessory Chest",
     "image": "/images/pet_wear/Bunny-Straw-Hat-Uncommon-from-Accessory-Chest.png",
+    "value": null,
+    "valueUnit": null
+  },
+  {
+    "id": "bunting-collar",
+    "category": "pet_wear",
+    "name": "Bunting Collar",
+    "rarity": "Common",
+    "source": "Birthday 2026 Event",
+    "image": "/images/pet_wear/Bunting-Collar-Common-from-Birthday-2026-Event.svg",
     "value": null,
     "valueUnit": null
   },
@@ -1166,6 +1276,16 @@
     "rarity": "Rare",
     "source": "Hat Shop",
     "image": "/images/pet_wear/Buzz-Off!-Skateboard-Rare-from-Hat-Shop.png",
+    "value": null,
+    "valueUnit": null
+  },
+  {
+    "id": "buzzing-honeypot-hat",
+    "category": "pet_wear",
+    "name": "Buzzing Honeypot Hat",
+    "rarity": "Legendary",
+    "source": "Bee Nice Merch",
+    "image": "/images/pet_wear/Buzzing-Honeypot-Hat-Legendary-from-Bee-Nice-Merch.svg",
     "value": null,
     "valueUnit": null
   },
@@ -2100,6 +2220,36 @@
     "valueUnit": null
   },
   {
+    "id": "designer-brooch",
+    "category": "pet_wear",
+    "name": "Designer Brooch",
+    "rarity": "Ultra Rare",
+    "source": "Winter 2026",
+    "image": "/images/pet_wear/Designer-Brooch-Ultra-Rare-from-Winter-2026.svg",
+    "value": null,
+    "valueUnit": null
+  },
+  {
+    "id": "designer-handbag",
+    "category": "pet_wear",
+    "name": "Designer Handbag",
+    "rarity": "Ultra Rare",
+    "source": "Winter 2026",
+    "image": "/images/pet_wear/Designer-Handbag-Ultra-Rare-from-Winter-2026.svg",
+    "value": null,
+    "valueUnit": null
+  },
+  {
+    "id": "designer-sneakers",
+    "category": "pet_wear",
+    "name": "Designer Sneakers",
+    "rarity": "Ultra Rare",
+    "source": "Winter 2026",
+    "image": "/images/pet_wear/Designer-Sneakers-Ultra-Rare-from-Winter-2026.svg",
+    "value": null,
+    "valueUnit": null
+  },
+  {
     "id": "detective-hat",
     "category": "pet_wear",
     "name": "Detective Hat",
@@ -2306,6 +2456,16 @@
     "rarity": "Rare",
     "source": "Easter 2024",
     "image": "/images/pet_wear/Easter-Egg-Friends-Rare-from-Easter-2024.png",
+    "value": null,
+    "valueUnit": null
+  },
+  {
+    "id": "eaten-cookie",
+    "category": "pet_wear",
+    "name": "Eaten Cookie",
+    "rarity": "Rare",
+    "source": "Winter 2026",
+    "image": "/images/pet_wear/Eaten-Cookie-Rare-from-Winter-2026.svg",
     "value": null,
     "valueUnit": null
   },
@@ -3830,12 +3990,32 @@
     "valueUnit": null
   },
   {
+    "id": "gift-bow",
+    "category": "pet_wear",
+    "name": "Gift Bow",
+    "rarity": "Common",
+    "source": "Winter 2026",
+    "image": "/images/pet_wear/Gift-Bow-Common-from-Winter-2026.svg",
+    "value": null,
+    "valueUnit": null
+  },
+  {
     "id": "gingerbread-beard",
     "category": "pet_wear",
     "name": "Gingerbread Beard",
     "rarity": "Uncommon",
     "source": "Winter 2024",
     "image": "/images/pet_wear/Gingerbread-Beard-Uncommon-from-Winter-2024.png",
+    "value": null,
+    "valueUnit": null
+  },
+  {
+    "id": "gingerbread-necklace",
+    "category": "pet_wear",
+    "name": "Gingerbread Necklace",
+    "rarity": "Uncommon",
+    "source": "Winter 2026",
+    "image": "/images/pet_wear/Gingerbread-Necklace-Uncommon-from-Winter-2026.svg",
     "value": null,
     "valueUnit": null
   },
@@ -3936,6 +4116,26 @@
     "rarity": "Common",
     "source": "Rain Weather Update",
     "image": "/images/pet_wear/Glowing-Skull-Key-Common-from-Rain-Weather-Update.png",
+    "value": null,
+    "valueUnit": null
+  },
+  {
+    "id": "glyptodon-shell-shoes",
+    "category": "pet_wear",
+    "name": "Glyptodon Shell Shoes",
+    "rarity": "Uncommon",
+    "source": "Summer Camp 2026",
+    "image": "/images/pet_wear/Glyptodon-Shell-Shoes-Uncommon-from-Summer-Camp-2026.svg",
+    "value": null,
+    "valueUnit": null
+  },
+  {
+    "id": "glyptodons-here-helmet",
+    "category": "pet_wear",
+    "name": "Glyptodons Here Helmet",
+    "rarity": "Common",
+    "source": "Summer Camp 2026",
+    "image": "/images/pet_wear/Glyptodons-Here-Helmet-Common-from-Summer-Camp-2026.svg",
     "value": null,
     "valueUnit": null
   },
@@ -4590,6 +4790,16 @@
     "valueUnit": null
   },
   {
+    "id": "hive-backpack",
+    "category": "pet_wear",
+    "name": "Hive Backpack",
+    "rarity": "Legendary",
+    "source": "Bee Nice Merch",
+    "image": "/images/pet_wear/Hive-Backpack-Legendary-from-Bee-Nice-Merch.svg",
+    "value": null,
+    "valueUnit": null
+  },
+  {
     "id": "holly-crown",
     "category": "pet_wear",
     "name": "Holly Crown",
@@ -4996,6 +5206,16 @@
     "rarity": "Uncommon",
     "source": "Accessory Chest",
     "image": "/images/pet_wear/Joystick-Controller-Uncommon-from-Accessory-Chest.png",
+    "value": null,
+    "valueUnit": null
+  },
+  {
+    "id": "jumpscare-badge",
+    "category": "pet_wear",
+    "name": "Jumpscare Badge",
+    "rarity": "Common",
+    "source": "Halloween 2026",
+    "image": "/images/pet_wear/Jumpscare-Badge-Common-from-Halloween-2026.svg",
     "value": null,
     "valueUnit": null
   },
@@ -5670,6 +5890,16 @@
     "valueUnit": null
   },
   {
+    "id": "mechanical-bolt-mask",
+    "category": "pet_wear",
+    "name": "Mechanical Bolt Mask",
+    "rarity": "Rare",
+    "source": "Halloween 2026",
+    "image": "/images/pet_wear/Mechanical-Bolt-Mask-Rare-from-Halloween-2026.svg",
+    "value": null,
+    "valueUnit": null
+  },
+  {
     "id": "microphone",
     "category": "pet_wear",
     "name": "Microphone",
@@ -5686,6 +5916,16 @@
     "rarity": "Ultra Rare",
     "source": "Halloween 2024",
     "image": "/images/pet_wear/Midnight-Wings-Ultra-Rare-from-Halloween-2024.png",
+    "value": null,
+    "valueUnit": null
+  },
+  {
+    "id": "milk-mustache",
+    "category": "pet_wear",
+    "name": "Milk Mustache",
+    "rarity": "Uncommon",
+    "source": "Winter 2026",
+    "image": "/images/pet_wear/Milk-Mustache-Uncommon-from-Winter-2026.svg",
     "value": null,
     "valueUnit": null
   },
@@ -6570,6 +6810,16 @@
     "valueUnit": null
   },
   {
+    "id": "pro-ghost-blaster",
+    "category": "pet_wear",
+    "name": "Pro Ghost Blaster",
+    "rarity": "Legendary",
+    "source": "Halloween 2026 (Robux)",
+    "image": "/images/pet_wear/Pro-Ghost-Blaster-Legendary-from-Halloween-2026-(Robux).svg",
+    "value": null,
+    "valueUnit": null
+  },
+  {
     "id": "propeller-hat",
     "category": "pet_wear",
     "name": "Propeller Hat",
@@ -6676,6 +6926,16 @@
     "rarity": "Common",
     "source": "Desert Weather Map",
     "image": "/images/pet_wear/Pyramids-Badge-Common-from-Desert-Weather-Map.png",
+    "value": null,
+    "valueUnit": null
+  },
+  {
+    "id": "queen-bee-slippers",
+    "category": "pet_wear",
+    "name": "Queen Bee Slippers",
+    "rarity": "Legendary",
+    "source": "Bee Nice Merch",
+    "image": "/images/pet_wear/Queen-Bee-Slippers-Legendary-from-Bee-Nice-Merch.svg",
     "value": null,
     "valueUnit": null
   },
@@ -7020,6 +7280,16 @@
     "valueUnit": null
   },
   {
+    "id": "reindeer-dragon-antlers",
+    "category": "pet_wear",
+    "name": "Reindeer Dragon Antlers",
+    "rarity": "Ultra Rare",
+    "source": "Winter 2026",
+    "image": "/images/pet_wear/Reindeer-Dragon-Antlers-Ultra-Rare-from-Winter-2026.svg",
+    "value": null,
+    "valueUnit": null
+  },
+  {
     "id": "reindeer-hood",
     "category": "pet_wear",
     "name": "Reindeer Hood",
@@ -7260,6 +7530,16 @@
     "valueUnit": null
   },
   {
+    "id": "s-mores-earrings",
+    "category": "pet_wear",
+    "name": "S'mores Earrings",
+    "rarity": "Uncommon",
+    "source": "Summer Camp 2026",
+    "image": "/images/pet_wear/S'mores-Earrings-Uncommon-from-Summer-Camp-2026.svg",
+    "value": null,
+    "valueUnit": null
+  },
+  {
     "id": "sack-of-cash",
     "category": "pet_wear",
     "name": "Sack of Cash",
@@ -7426,6 +7706,16 @@
     "rarity": "Rare",
     "source": "Summer Festival 2025",
     "image": "/images/pet_wear/Sea-Monster-Friend-Rare-from-Summer-Festival-2025.png",
+    "value": null,
+    "valueUnit": null
+  },
+  {
+    "id": "secret-agent-tie",
+    "category": "pet_wear",
+    "name": "Secret Agent Tie",
+    "rarity": "Uncommon",
+    "source": "Stray Case Update 2026",
+    "image": "/images/pet_wear/Secret-Agent-Tie-Uncommon-from-Stray-Case-Update-2026.svg",
     "value": null,
     "valueUnit": null
   },
@@ -7740,12 +8030,32 @@
     "valueUnit": null
   },
   {
+    "id": "slothula-fangs",
+    "category": "pet_wear",
+    "name": "Slothula Fangs",
+    "rarity": "Rare",
+    "source": "Halloween 2026",
+    "image": "/images/pet_wear/Slothula-Fangs-Rare-from-Halloween-2026.svg",
+    "value": null,
+    "valueUnit": null
+  },
+  {
     "id": "snack-and-beverage-carrier",
     "category": "pet_wear",
     "name": "Snack and Beverage Carrier",
     "rarity": "Uncommon",
     "source": "Accessory Chest",
     "image": "/images/pet_wear/Snack-and-Beverage-Carrier-Uncommon-from-Accessory-Chest.png",
+    "value": null,
+    "valueUnit": null
+  },
+  {
+    "id": "sneaky-newspaper",
+    "category": "pet_wear",
+    "name": "Sneaky Newspaper",
+    "rarity": "Common",
+    "source": "Stray Case Update 2026",
+    "image": "/images/pet_wear/Sneaky-Newspaper-Common-from-Stray-Case-Update-2026.svg",
     "value": null,
     "valueUnit": null
   },
@@ -8120,6 +8430,16 @@
     "valueUnit": null
   },
   {
+    "id": "spy-fedora",
+    "category": "pet_wear",
+    "name": "Spy Fedora",
+    "rarity": "Uncommon",
+    "source": "Stray Case Update 2026",
+    "image": "/images/pet_wear/Spy-Fedora-Uncommon-from-Stray-Case-Update-2026.svg",
+    "value": null,
+    "valueUnit": null
+  },
+  {
     "id": "spyglass-glasses",
     "category": "pet_wear",
     "name": "Spyglass Glasses",
@@ -8296,6 +8616,16 @@
     "rarity": "Rare",
     "source": "Hat Shop",
     "image": "/images/pet_wear/Strawberry-Hat-Rare-from-Hat-Shop.png",
+    "value": null,
+    "valueUnit": null
+  },
+  {
+    "id": "strawberry-pacifier",
+    "category": "pet_wear",
+    "name": "Strawberry Pacifier",
+    "rarity": "Rare",
+    "source": "Winter 2026",
+    "image": "/images/pet_wear/Strawberry-Pacifier-Rare-from-Winter-2026.svg",
     "value": null,
     "valueUnit": null
   },
@@ -8556,6 +8886,16 @@
     "rarity": "Uncommon",
     "source": "Summer State Fair 2024",
     "image": "/images/pet_wear/Target-Board-Uncommon-from-Summer-State-Fair-2024.png",
+    "value": null,
+    "valueUnit": null
+  },
+  {
+    "id": "teddy-bear-hood",
+    "category": "pet_wear",
+    "name": "Teddy Bear Hood",
+    "rarity": "Rare",
+    "source": "Winter 2026",
+    "image": "/images/pet_wear/Teddy-Bear-Hood-Rare-from-Winter-2026.svg",
     "value": null,
     "valueUnit": null
   },

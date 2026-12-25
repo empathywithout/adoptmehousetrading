@@ -920,6 +920,16 @@
     "valueUnit": null
   },
   {
+    "id": "ghoul-mobile",
+    "category": "vehicles",
+    "name": "Ghoul Mobile",
+    "rarity": "Rare",
+    "source": "Halloween 2026",
+    "image": "/images/vehicles/Ghoul-Mobile-Rare-from-Halloween-2026.svg",
+    "value": null,
+    "valueUnit": null
+  },
+  {
     "id": "giant-cheetah-mount",
     "category": "vehicles",
     "name": "Giant Cheetah Mount",
@@ -986,6 +996,16 @@
     "rarity": "Uncommon",
     "source": "Gifts 2017",
     "image": "/images/vehicles/Glass-Snowboard-Uncommon-from-Gifts-2017.png",
+    "value": null,
+    "valueUnit": null
+  },
+  {
+    "id": "glyptodon-van",
+    "category": "vehicles",
+    "name": "Glyptodon Van",
+    "rarity": "Ultra Rare",
+    "source": "Summer Camp 2026",
+    "image": "/images/vehicles/Glyptodon-Van-Ultra-Rare-from-Summer-Camp-2026.svg",
     "value": null,
     "valueUnit": null
   },
@@ -1436,6 +1456,16 @@
     "rarity": "Legendary",
     "source": "Gifts",
     "image": "/images/vehicles/Micro-Car-Legendary-from-Gifts.png",
+    "value": null,
+    "valueUnit": null
+  },
+  {
+    "id": "mixing-bowl-vehicle",
+    "category": "vehicles",
+    "name": "Mixing Bowl Vehicle",
+    "rarity": "Uncommon",
+    "source": "Winter 2026",
+    "image": "/images/vehicles/Mixing-Bowl-Vehicle-Uncommon-from-Winter-2026.svg",
     "value": null,
     "valueUnit": null
   },
@@ -2086,6 +2116,16 @@
     "rarity": "Legendary",
     "source": "Royal Carriages 2023 (Robux)",
     "image": "/images/vehicles/Royal-Crown-Carriage-Legendary-from-Royal-Carriages-2023-(Robux).png",
+    "value": null,
+    "valueUnit": null
+  },
+  {
+    "id": "ruddy-duck-waddler",
+    "category": "vehicles",
+    "name": "Ruddy Duck Waddler",
+    "rarity": "Ultra Rare",
+    "source": "Summer Camp 2026",
+    "image": "/images/vehicles/Ruddy-Duck-Waddler-Ultra-Rare-from-Summer-Camp-2026.svg",
     "value": null,
     "valueUnit": null
   },

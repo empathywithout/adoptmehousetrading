@@ -290,6 +290,16 @@
     "valueUnit": null
   },
   {
+    "id": "fairy-sleigh-stroller",
+    "category": "strollers",
+    "name": "Fairy Sleigh Stroller",
+    "rarity": "Ultra Rare",
+    "source": "Winter 2026 (Advent Calendar)",
+    "image": "/images/strollers/Fairy-Sleigh-Stroller-Ultra-Rare-from-Winter-2026-(Advent-Calendar).svg",
+    "value": null,
+    "valueUnit": null
+  },
+  {
     "id": "fall-wheelbarrow-stroller",
     "category": "strollers",
     "name": "Fall Wheelbarrow Stroller",
@@ -530,6 +540,16 @@
     "valueUnit": null
   },
   {
+    "id": "nest-stroller",
+    "category": "strollers",
+    "name": "Nest Stroller",
+    "rarity": "Rare",
+    "source": "Halloween 2026",
+    "image": "/images/strollers/Nest-Stroller-Rare-from-Halloween-2026.svg",
+    "value": null,
+    "valueUnit": null
+  },
+  {
     "id": "old-lump-of-log-stroller",
     "category": "strollers",
     "name": "Old Lump of Log Stroller",
@@ -706,6 +726,16 @@
     "rarity": "Rare",
     "source": "Baby Shop",
     "image": "/images/strollers/Rocket-Ship-Stroller-Rare-from-Baby-Shop.png",
+    "value": null,
+    "valueUnit": null
+  },
+  {
+    "id": "s-mores-stroller",
+    "category": "strollers",
+    "name": "S'mores Stroller",
+    "rarity": "Ultra Rare",
+    "source": "Summer Camp 2026",
+    "image": "/images/strollers/S'mores-Stroller-Ultra-Rare-from-Summer-Camp-2026.svg",
     "value": null,
     "valueUnit": null
   },
@@ -1006,6 +1036,16 @@
     "rarity": "Ultra Rare",
     "source": "Gifts",
     "image": "/images/strollers/Woodland-Cradle-Stroller-Ultra-Rare-from-Gifts.png",
+    "value": null,
+    "valueUnit": null
+  },
+  {
+    "id": "wreath-stroller",
+    "category": "strollers",
+    "name": "Wreath Stroller",
+    "rarity": "Rare",
+    "source": "Winter 2026",
+    "image": "/images/strollers/Wreath-Stroller-Rare-from-Winter-2026.svg",
     "value": null,
     "valueUnit": null
   }
