@@ -1,5 +1,15 @@
 [
   {
+    "id": "2d-balloon",
+    "category": "toys",
+    "name": "2D Balloon",
+    "rarity": "Rare",
+    "source": "2D Box",
+    "image": "/images/toys/2D-Balloon-Rare-from-2D-Box.png",
+    "value": null,
+    "valueUnit": null
+  },
+  {
     "id": "2d-bone-chew-toy",
     "category": "toys",
     "name": "2D Bone Chew Toy",
@@ -16,6 +26,16 @@
     "rarity": "Uncommon",
     "source": "2D Box",
     "image": "/images/toys/2D-Pencil-Rattle-Uncommon-from-2D-Box.png",
+    "value": null,
+    "valueUnit": null
+  },
+  {
+    "id": "2d-star-throw-toy",
+    "category": "toys",
+    "name": "2D Star Throw Toy",
+    "rarity": "Rare",
+    "source": "2D Box",
+    "image": "/images/toys/2D-Star-Throw-Toy-Rare-from-2D-Box.png",
     "value": null,
     "valueUnit": null
   },
@@ -2845,7 +2865,7 @@
     "name": "Ghost Blaster Grappling Hook",
     "rarity": "Rare",
     "source": "Halloween 2026",
-    "image": "/images/toys/Ghost-Blaster-Grappling-Hook-Rare-from-Halloween-2026.svg",
+    "image": "/images/toys/Ghost-Blaster-Grappling-Hook-Rare-from-Halloween-2026.png",
     "value": null,
     "valueUnit": null
   },
@@ -3465,7 +3485,7 @@
     "name": "Hotel Bell Throw Toy",
     "rarity": "Common",
     "source": "Halloween 2026",
-    "image": "/images/toys/Hotel-Bell-Throw-Toy-Common-from-Halloween-2026.svg",
+    "image": "/images/toys/Hotel-Bell-Throw-Toy-Common-from-Halloween-2026.png",
     "value": null,
     "valueUnit": null
   },
@@ -4595,7 +4615,7 @@
     "name": "Orbweaver Glider",
     "rarity": "Ultra Rare",
     "source": "Halloween 2026",
-    "image": "/images/toys/Orbweaver-Glider-Ultra-Rare-from-Halloween-2026.svg",
+    "image": "/images/toys/Orbweaver-Glider-Ultra-Rare-from-Halloween-2026.png",
     "value": null,
     "valueUnit": null
   },
@@ -5665,7 +5685,7 @@
     "name": "S'mores Pogo Stick",
     "rarity": "Rare",
     "source": "Summer Camp 2026",
-    "image": "/images/toys/S'mores-Pogo-Stick-Rare-from-Summer-Camp-2026.svg",
+    "image": "/images/toys/S'mores-Pogo-Stick-Rare-from-Summer-Camp-2026.png",
     "value": null,
     "valueUnit": null
   },

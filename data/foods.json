@@ -10,6 +10,16 @@
     "valueUnit": null
   },
   {
+    "id": "9th-birthday-cupcake",
+    "category": "foods",
+    "name": "9th Birthday Cupcake",
+    "rarity": "Common",
+    "source": "Birthday 2026 Event",
+    "image": "/images/foods/9th-Birthday-Cupcake-Common-from-Birthday-2026-Event.png",
+    "value": null,
+    "valueUnit": null
+  },
+  {
     "id": "anti-gravity-potion",
     "category": "foods",
     "name": "Anti Gravity Potion",
@@ -156,6 +166,16 @@
     "rarity": "Legendary",
     "source": "Easter 2019",
     "image": "/images/foods/Broken-Egg-Legendary-from-Easter-2019.png",
+    "value": null,
+    "valueUnit": null
+  },
+  {
+    "id": "brown-sugar-bubble-tea",
+    "category": "foods",
+    "name": "Brown Sugar Bubble Tea",
+    "rarity": "Common",
+    "source": "Cat Cafe",
+    "image": "/images/foods/Brown-Sugar-Bubble-Tea-Common-from-Cat-Cafe.png",
     "value": null,
     "valueUnit": null
   },
@@ -400,12 +420,32 @@
     "valueUnit": null
   },
   {
+    "id": "croissant",
+    "category": "foods",
+    "name": "Croissant",
+    "rarity": "Common",
+    "source": "Cat Cafe",
+    "image": "/images/foods/Croissant-Common-from-Cat-Cafe.png",
+    "value": null,
+    "valueUnit": null
+  },
+  {
     "id": "cure-all-potion",
     "category": "foods",
     "name": "Cure All Potion",
     "rarity": "Rare",
     "source": "Christmas 2019",
     "image": "/images/foods/Cure-All-Potion-Rare-from-Christmas-2019.png",
+    "value": null,
+    "valueUnit": null
+  },
+  {
+    "id": "cutesy-coffee",
+    "category": "foods",
+    "name": "Cutesy Coffee",
+    "rarity": "Common",
+    "source": "Cat Cafe",
+    "image": "/images/foods/Cutesy-Coffee-Common-from-Cat-Cafe.png",
     "value": null,
     "valueUnit": null
   },
@@ -790,6 +830,16 @@
     "valueUnit": null
   },
   {
+    "id": "kitty-biscuit",
+    "category": "foods",
+    "name": "Kitty Biscuit",
+    "rarity": "Legendary",
+    "source": "Cat Cafe (Robux)",
+    "image": "/images/foods/Kitty-Biscuit-Legendary-from-Cat-Cafe-(Robux).png",
+    "value": null,
+    "valueUnit": null
+  },
+  {
     "id": "knafeh",
     "category": "foods",
     "name": "Knafeh",
@@ -890,6 +940,16 @@
     "valueUnit": null
   },
   {
+    "id": "matcha-bubble-tea",
+    "category": "foods",
+    "name": "Matcha Bubble Tea",
+    "rarity": "Common",
+    "source": "Cat Cafe",
+    "image": "/images/foods/Matcha-Bubble-Tea-Common-from-Cat-Cafe.png",
+    "value": null,
+    "valueUnit": null
+  },
+  {
     "id": "milkshake",
     "category": "foods",
     "name": "Milkshake",
@@ -910,6 +970,16 @@
     "valueUnit": null
   },
   {
+    "id": "moody-coffee",
+    "category": "foods",
+    "name": "Moody Coffee",
+    "rarity": "Common",
+    "source": "Cat Cafe",
+    "image": "/images/foods/Moody-Coffee-Common-from-Cat-Cafe.png",
+    "value": null,
+    "valueUnit": null
+  },
+  {
     "id": "mooncake",
     "category": "foods",
     "name": "Mooncake",
@@ -926,6 +996,16 @@
     "rarity": "Legendary",
     "source": "Desert Weather Map (Robux)",
     "image": "/images/foods/Mud-Ball-Legendary-from-Desert-Weather-Map-(Robux).png",
+    "value": null,
+    "valueUnit": null
+  },
+  {
+    "id": "oolong-bubble-tea",
+    "category": "foods",
+    "name": "Oolong Bubble Tea",
+    "rarity": "Common",
+    "source": "Cat Cafe",
+    "image": "/images/foods/Oolong-Bubble-Tea-Common-from-Cat-Cafe.png",
     "value": null,
     "valueUnit": null
   },
@@ -980,6 +1060,16 @@
     "valueUnit": null
   },
   {
+    "id": "pistachio-croissant",
+    "category": "foods",
+    "name": "Pistachio Croissant",
+    "rarity": "Common",
+    "source": "Cat Cafe",
+    "image": "/images/foods/Pistachio-Croissant-Common-from-Cat-Cafe.png",
+    "value": null,
+    "valueUnit": null
+  },
+  {
     "id": "pizza",
     "category": "foods",
     "name": "Pizza",
@@ -1016,6 +1106,26 @@
     "rarity": "Ultra Rare",
     "source": "Potions Update 2026",
     "image": "/images/foods/Preferred-Potion-Ultra-Rare-from-Potions-Update-2026.png",
+    "value": null,
+    "valueUnit": null
+  },
+  {
+    "id": "puppuccino",
+    "category": "foods",
+    "name": "Puppuccino",
+    "rarity": "Common",
+    "source": "Cat Cafe",
+    "image": "/images/foods/Puppuccino-Common-from-Cat-Cafe.png",
+    "value": null,
+    "valueUnit": null
+  },
+  {
+    "id": "raspberry-croissant",
+    "category": "foods",
+    "name": "Raspberry Croissant",
+    "rarity": "Common",
+    "source": "Cat Cafe",
+    "image": "/images/foods/Raspberry-Croissant-Common-from-Cat-Cafe.png",
     "value": null,
     "valueUnit": null
   },
@@ -1176,6 +1286,16 @@
     "rarity": "Common",
     "source": "Lightning Dimension",
     "image": "/images/foods/Storm-Chip-Cookie-Bait-Common-from-Lightning-Dimension.svg",
+    "value": null,
+    "valueUnit": null
+  },
+  {
+    "id": "strawberry-bubble-tea",
+    "category": "foods",
+    "name": "Strawberry Bubble Tea",
+    "rarity": "Common",
+    "source": "Cat Cafe",
+    "image": "/images/foods/Strawberry-Bubble-Tea-Common-from-Cat-Cafe.png",
     "value": null,
     "valueUnit": null
   },
