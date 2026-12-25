@@ -195,7 +195,7 @@
     "name": "Amethyst Penguin",
     "rarity": "Legendary",
     "source": "Gemstone Egg",
-    "image": "/images/adopt_me_pets/Amethyst-Penguin-Legendary-from-Gemstone-Egg.svg",
+    "image": "/images/adopt_me_pets/Amethyst-Penguin-Legendary-from-Gemstone-Egg.png",
     "value": null,
     "valueUnit": null
   },
@@ -225,7 +225,7 @@
     "name": "Angelic Mistletroll",
     "rarity": "Ultra Rare",
     "source": "Winter 2026",
-    "image": "/images/adopt_me_pets/Angelic-Mistletroll-Ultra-Rare-from-Winter-2026.svg",
+    "image": "/images/adopt_me_pets/Angelic-Mistletroll-Ultra-Rare-from-Winter-2026.png",
     "value": null,
     "valueUnit": null
   },
@@ -385,7 +385,7 @@
     "name": "Aurelicorn",
     "rarity": "Legendary",
     "source": "Winter 2026 (Robux)",
-    "image": "/images/adopt_me_pets/Aurelicorn-Legendary-from-Winter-2026-(Robux).svg",
+    "image": "/images/adopt_me_pets/Aurelicorn-Legendary-from-Winter-2026-(Robux).png",
     "value": null,
     "valueUnit": null
   },
@@ -505,7 +505,7 @@
     "name": "Ballet Swan",
     "rarity": "Legendary",
     "source": "Fairytale Castle Update (Robux)",
-    "image": "/images/adopt_me_pets/Ballet-Swan-Legendary-from-Fairytale-Castle-Update-(Robux).svg",
+    "image": "/images/adopt_me_pets/Ballet-Swan-Legendary-from-Fairytale-Castle-Update-(Robux).png",
     "value": null,
     "valueUnit": null
   },
@@ -1305,7 +1305,7 @@
     "name": "Catte",
     "rarity": "Ultra Rare",
     "source": "Cat Cafe 2026",
-    "image": "/images/adopt_me_pets/Catte-Ultra-Rare-from-Cat-Cafe-2026.svg",
+    "image": "/images/adopt_me_pets/Catte-Ultra-Rare-from-Cat-Cafe-2026.png",
     "value": null,
     "valueUnit": null
   },
@@ -1315,7 +1315,7 @@
     "name": "Cattuccino",
     "rarity": "Rare",
     "source": "Cat Cafe 2026",
-    "image": "/images/adopt_me_pets/Cattuccino-Rare-from-Cat-Cafe-2026.svg",
+    "image": "/images/adopt_me_pets/Cattuccino-Rare-from-Cat-Cafe-2026.png",
     "value": null,
     "valueUnit": null
   },
@@ -1575,7 +1575,7 @@
     "name": "Clockwork Mouse",
     "rarity": "Common",
     "source": "Winter 2026",
-    "image": "/images/adopt_me_pets/Clockwork-Mouse-Common-from-Winter-2026.svg",
+    "image": "/images/adopt_me_pets/Clockwork-Mouse-Common-from-Winter-2026.png",
     "value": null,
     "valueUnit": null
   },
@@ -2485,7 +2485,7 @@
     "name": "Ezo Flying Squirrel",
     "rarity": "Ultra Rare",
     "source": "Winter 2026",
-    "image": "/images/adopt_me_pets/Ezo-Flying-Squirrel-Ultra-Rare-from-Winter-2026.svg",
+    "image": "/images/adopt_me_pets/Ezo-Flying-Squirrel-Ultra-Rare-from-Winter-2026.png",
     "value": null,
     "valueUnit": null
   },
@@ -2920,6 +2920,16 @@
     "valueUnit": null
   },
   {
+    "id": "gemstone-egg",
+    "category": "adopt_me_pets",
+    "name": "Gemstone Egg",
+    "rarity": "Legendary",
+    "source": "Star Rewards",
+    "image": "/images/adopt_me_pets/Gemstone-Egg-Legendary-from-Star-Rewards.png",
+    "value": null,
+    "valueUnit": null
+  },
+  {
     "id": "general-sheepdog",
     "category": "adopt_me_pets",
     "name": "General Sheepdog",
@@ -3095,7 +3105,7 @@
     "name": "Gingerbread Friend",
     "rarity": "Rare",
     "source": "Winter 2026",
-    "image": "/images/adopt_me_pets/Gingerbread-Friend-Rare-from-Winter-2026.svg",
+    "image": "/images/adopt_me_pets/Gingerbread-Friend-Rare-from-Winter-2026.png",
     "value": null,
     "valueUnit": null
   },
@@ -3805,7 +3815,7 @@
     "name": "Holly Moth",
     "rarity": "Rare",
     "source": "Winter 2026",
-    "image": "/images/adopt_me_pets/Holly-Moth-Rare-from-Winter-2026.svg",
+    "image": "/images/adopt_me_pets/Holly-Moth-Rare-from-Winter-2026.png",
     "value": null,
     "valueUnit": null
   },
@@ -4505,7 +4515,7 @@
     "name": "Lebkuchilla",
     "rarity": "Ultra Rare",
     "source": "Winter 2026 (Robux)",
-    "image": "/images/adopt_me_pets/Lebkuchilla-Ultra-Rare-from-Winter-2026-(Robux).svg",
+    "image": "/images/adopt_me_pets/Lebkuchilla-Ultra-Rare-from-Winter-2026-(Robux).png",
     "value": null,
     "valueUnit": null
   },
@@ -4815,7 +4825,7 @@
     "name": "Matcha Cat",
     "rarity": "Legendary",
     "source": "Cat Cafe 2026",
-    "image": "/images/adopt_me_pets/Matcha-Cat-Legendary-from-Cat-Cafe-2026.svg",
+    "image": "/images/adopt_me_pets/Matcha-Cat-Legendary-from-Cat-Cafe-2026.png",
     "value": null,
     "valueUnit": null
   },
@@ -5535,7 +5545,7 @@
     "name": "Pain au Chat",
     "rarity": "Ultra Rare",
     "source": "Cat Cafe 2026",
-    "image": "/images/adopt_me_pets/Pain-au-Chat-Ultra-Rare-from-Cat-Cafe-2026.svg",
+    "image": "/images/adopt_me_pets/Pain-au-Chat-Ultra-Rare-from-Cat-Cafe-2026.png",
     "value": null,
     "valueUnit": null
   },
@@ -5885,7 +5895,7 @@
     "name": "Pom Pom Lemming",
     "rarity": "Uncommon",
     "source": "Winter 2026",
-    "image": "/images/adopt_me_pets/Pom-Pom-Lemming-Uncommon-from-Winter-2026.svg",
+    "image": "/images/adopt_me_pets/Pom-Pom-Lemming-Uncommon-from-Winter-2026.png",
     "value": null,
     "valueUnit": null
   },
@@ -6355,7 +6365,7 @@
     "name": "Reindeer Dragon",
     "rarity": "Legendary",
     "source": "Winter 2026",
-    "image": "/images/adopt_me_pets/Reindeer-Dragon-Legendary-from-Winter-2026.svg",
+    "image": "/images/adopt_me_pets/Reindeer-Dragon-Legendary-from-Winter-2026.png",
     "value": null,
     "valueUnit": null
   },
@@ -6596,6 +6606,16 @@
     "rarity": "Legendary",
     "source": "Nursery",
     "image": "/images/adopt_me_pets/Royal-Egg-Legendary-from-Nursery.png",
+    "value": null,
+    "valueUnit": null
+  },
+  {
+    "id": "royal-fairytale-egg",
+    "category": "adopt_me_pets",
+    "name": "Royal Fairytale Egg",
+    "rarity": "Legendary",
+    "source": "Star Rewards",
+    "image": "/images/adopt_me_pets/Royal-Fairytale-Egg-Legendary-from-Star-Rewards.png",
     "value": null,
     "valueUnit": null
   },
@@ -7275,7 +7295,7 @@
     "name": "Snowshoe Hare",
     "rarity": "Rare",
     "source": "Winter 2026",
-    "image": "/images/adopt_me_pets/Snowshoe-Hare-Rare-from-Winter-2026.svg",
+    "image": "/images/adopt_me_pets/Snowshoe-Hare-Rare-from-Winter-2026.png",
     "value": null,
     "valueUnit": null
   },
@@ -7285,7 +7305,7 @@
     "name": "Snowy Bear",
     "rarity": "Uncommon",
     "source": "Snow Globe Box",
-    "image": "/images/adopt_me_pets/Snowy-Bear-Uncommon-from-Snow-Globe-Box.svg",
+    "image": "/images/adopt_me_pets/Snowy-Bear-Uncommon-from-Snow-Globe-Box.png",
     "value": null,
     "valueUnit": null
   },
@@ -7295,7 +7315,7 @@
     "name": "Snowy Cookie",
     "rarity": "Legendary",
     "source": "Snow Globe Box",
-    "image": "/images/adopt_me_pets/Snowy-Cookie-Legendary-from-Snow-Globe-Box.svg",
+    "image": "/images/adopt_me_pets/Snowy-Cookie-Legendary-from-Snow-Globe-Box.png",
     "value": null,
     "valueUnit": null
   },
@@ -7305,7 +7325,7 @@
     "name": "Snowy Fox",
     "rarity": "Legendary",
     "source": "Snow Globe Box",
-    "image": "/images/adopt_me_pets/Snowy-Fox-Legendary-from-Snow-Globe-Box.svg",
+    "image": "/images/adopt_me_pets/Snowy-Fox-Legendary-from-Snow-Globe-Box.png",
     "value": null,
     "valueUnit": null
   },
@@ -7325,7 +7345,7 @@
     "name": "Snowy Walrus",
     "rarity": "Ultra Rare",
     "source": "Snow Globe Box",
-    "image": "/images/adopt_me_pets/Snowy-Walrus-Ultra-Rare-from-Snow-Globe-Box.svg",
+    "image": "/images/adopt_me_pets/Snowy-Walrus-Ultra-Rare-from-Snow-Globe-Box.png",
     "value": null,
     "valueUnit": null
   },
@@ -7495,7 +7515,7 @@
     "name": "Strawberry Hatchlings",
     "rarity": "Legendary",
     "source": "Winter 2026 (Robux)",
-    "image": "/images/adopt_me_pets/Strawberry-Hatchlings-Legendary-from-Winter-2026-(Robux).svg",
+    "image": "/images/adopt_me_pets/Strawberry-Hatchlings-Legendary-from-Winter-2026-(Robux).png",
     "value": null,
     "valueUnit": null
   },
@@ -7545,7 +7565,7 @@
     "name": "Stray Cat Dragon",
     "rarity": "Legendary",
     "source": "Halloween 2026",
-    "image": "/images/adopt_me_pets/Stray-Cat-Dragon-Legendary-from-Halloween-2026.svg",
+    "image": "/images/adopt_me_pets/Stray-Cat-Dragon-Legendary-from-Halloween-2026.png",
     "value": null,
     "valueUnit": null
   },
@@ -7785,7 +7805,7 @@
     "name": "Teddy Bear Friend",
     "rarity": "Uncommon",
     "source": "Winter 2026",
-    "image": "/images/adopt_me_pets/Teddy-Bear-Friend-Uncommon-from-Winter-2026.svg",
+    "image": "/images/adopt_me_pets/Teddy-Bear-Friend-Uncommon-from-Winter-2026.png",
     "value": null,
     "valueUnit": null
   },
@@ -7866,6 +7886,16 @@
     "rarity": "Legendary",
     "source": "Gemstone Egg",
     "image": "/images/adopt_me_pets/Tilcayo-Legendary-from-Gemstone-Egg.png",
+    "value": null,
+    "valueUnit": null
+  },
+  {
+    "id": "tiny-whiskerpips",
+    "category": "adopt_me_pets",
+    "name": "Tiny Whiskerpips",
+    "rarity": "Ultra Rare",
+    "source": "Winter 2026 (Advent Calendar)",
+    "image": "/images/adopt_me_pets/Tiny-Whiskerpips-Ultra-Rare-from-Winter-2026-(Advent-Calendar).png",
     "value": null,
     "valueUnit": null
   },
