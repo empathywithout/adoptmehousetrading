@@ -14,6 +14,12 @@
 // same way AdoptMeValues does it. Nothing is sent to our server. The privacy
 // page has a button that clears it so the question comes back.
 //
+// Google Analytics gets two events: age_question_shown and
+// age_question_closed. They exist to measure how many visitors ignore the
+// question, because ads stay paused until it is closed. Never send which
+// button was used: that would reveal someone's age, and the privacy page
+// promises the answer stays in the browser.
+//
 // If you add hand-placed <ins class="adsbygoogle"> units, give them
 // data-tag-for-age-treatment="1" when window.amhtAdsUnder13 is true.
 (function () {
@@ -29,6 +35,11 @@
   }
   function storedProfile() {
     try { return JSON.parse(localStorage.getItem("amht_profile") || "null"); } catch (e) { return null; }
+  }
+
+  // Takes only an event name, so an answer can't be passed along by accident.
+  function count(eventName) {
+    try { if (typeof window.gtag === "function") window.gtag("event", eventName); } catch (e) { /* counting must never break the question */ }
   }
 
   // Pages marked noindex (a removed or missing listing, build or builder
@@ -84,8 +95,10 @@
       saveAnswer(final);
       apply(final);
       bar.remove();
+      count("age_question_closed");
     });
     document.body.appendChild(bar);
+    count("age_question_shown");
   }
 
   if (document.readyState === "loading") document.addEventListener("DOMContentLoaded", ask);
